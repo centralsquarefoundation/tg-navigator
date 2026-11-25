@@ -24,5 +24,11 @@
     "key_pattern": {"days": "^[0-9]+(-[0-9]+)?$"},
     "sequence": "chapter-days",
     "days_contiguous_within_chapter": true
+  },
+  "print_colors": {
+    "source": "Sampled from the page images: Math G1 pp19, 22; Math G3 p22. Every block band (ब्लॉक 1–4) and the chapter band are printed in the same orange.",
+    "lesson_band": "#f17d29",
+    "sections": [],
+    "default_section": {"color": "#f07e29"}
   }
 }

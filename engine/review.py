@@ -13,21 +13,22 @@ import argparse
 import html
 import json
 
+import theme
 from common import build, load_state, read_json, state_dir, work
 
 CSS = """
 body{font-family:"Noto Sans Devanagari","Noto Sans",system-ui,sans-serif;margin:0;background:#f4f6f9;color:#1d2b3a;line-height:1.5}
-header{background:#00316b;color:#fff;padding:12px 16px;position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-header a{color:#ffd400} main{max-width:1200px;margin:0 auto;padding:12px}
+header{background:__BRAND__;color:__ON_BRAND__;padding:12px 16px;position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header a{color:__ACCENT__} main{max-width:1200px;margin:0 auto;padding:12px}
 h1{font-size:22px;margin:0} h2{font-size:19px;margin:20px 0 8px} table{border-collapse:collapse;width:100%;background:#fff}
 td,th{border:1px solid #d6dde6;padding:6px 8px;vertical-align:top;font-size:14px;text-align:left} th{background:#e6edf6}
 .err{background:#fde8e4}.warn{background:#fff6dc}.ack{background:#eef4ff}.info{color:#5a6878}
 .les{display:grid;grid-template-columns:minmax(260px,1fr) minmax(260px,420px);gap:12px;background:#fff;border:1px solid #d6dde6;border-radius:10px;padding:10px;margin:0 0 12px}
 .les.flag{border-left:6px solid #ff6600} .les.ok{border-left:6px solid #00cc99}
-.where{font-weight:800;color:#00316b} .outline{font-size:14px} .outline li{margin:2px 0}
+.where{font-weight:800;color:__BRAND_INK__} .outline{font-size:14px} .outline li{margin:2px 0}
 .pages img{width:100%;border:1px solid #d6dde6;border-radius:6px} .pages a{display:block;margin-bottom:6px}
 label.tick{display:inline-flex;gap:6px;align-items:center;font-weight:700;margin:6px 0;min-height:40px}
-.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center} button{min-height:40px;font:inherit;padding:4px 12px;border-radius:8px;border:2px solid #00316b;background:#fff;color:#00316b;font-weight:700}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center} button{min-height:40px;font:inherit;padding:4px 12px;border-radius:8px;border:2px solid __BRAND_INK__;background:#fff;color:__BRAND_INK__;font-weight:700}
 @media(max-width:700px){.les{grid-template-columns:1fr}}
 """
 
@@ -82,6 +83,10 @@ def main():
     ap.add_argument('state')
     a = ap.parse_args()
     cfg = load_state(a.state)
+    tokens = theme.resolve_brand(cfg.get('brand'), [])
+    css = CSS
+    for k in ('brand', 'on-brand', 'brand-ink', 'accent'):   # the state's colours (state.json brand)
+        css = css.replace('__' + k.upper().replace('-', '_') + '__', tokens.get(k, 'inherit'))
     out_dir = build(a.state, 'site', 'review', 'x').parent
     reviews = {}
     rdir = state_dir(a.state) / 'reviews'
@@ -140,7 +145,7 @@ def main():
                 f"</div><div class=pages>{imgs}</div></section>")
         (out_dir / f"{g['id']}.html").write_text(
             f"<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Review {e(g['id'])}</title>"
-            f"<style>{CSS}</style><body data-guide='{e(g['id'])}'><header><h1>Review · {e(g['id'])}</h1><a href='index.html'>← all guides</a>"
+            f"<style>{css}</style><body data-guide='{e(g['id'])}'><header><h1>Review · {e(g['id'])}</h1><a href='index.html'>← all guides</a>"
             f"<span class=bar>Confirmed: <b id=done>0</b>/{len(pack['lessons'])} <button id=export>Download my review (JSON)</button></span></header><main>"
             f"<p>Each card: the app's location and outline on the left, the original page(s) on the right. Flagged cards (orange edge) first need a look; "
             f"green ones passed every automatic check. Tick when the location and headings match the page.</p>"
@@ -154,7 +159,7 @@ def main():
     tlm = sum(1 for g, i in flagged if i['code'] == 'textlayer-mismatch')
     (out_dir / 'index.html').write_text(
         f"<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Review · {e(cfg['label']['en'])}</title>"
-        f"<style>{CSS}</style><body><header><h1>Optional review · {e(cfg['label']['en'])}</h1><a href='../'>Open the app</a></header><main>"
+        f"<style>{css}</style><body><header><h1>Optional review · {e(cfg['label']['en'])}</h1><a href='../'>Open the app</a></header><main>"
         "<h2>What was checked automatically</h2><ul>"
         "<li><b>Placement</b>: every lesson's week/day or chapter/day keys are read from the page's own print (tabs, bands, badges), "
         "then checked as a sequence: no missing, repeated or out-of-order days; chapter names must appear in the guide's academic plan.</li>"

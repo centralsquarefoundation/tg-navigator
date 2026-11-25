@@ -5,12 +5,16 @@
 
 Refuses to publish a guide whose checks still have errors (placement/coverage problems) unless
 --allow-errors is given; those lessons are then hidden, never shown in an unknown place.
+Colours come only from data (state.json brand, profile print_colors; see theme.py). Unreadable
+colour combinations stop the build: --allow-errors does not skip them.
 """
 import argparse
 import hashlib
 import json
 import shutil
+import sys
 
+import theme
 from common import ROOT, build, load_state, read_json, state_dir, work, write_json
 
 
@@ -31,6 +35,8 @@ def main():
     data_dir = site / 'data'
     data_dir.mkdir(parents=True, exist_ok=True)
     lock = read_json(state_dir(a.state) / 'sources.lock.json', {})
+    theme_errors = []
+    tokens = theme.resolve_brand(cfg.get('brand'), theme_errors)
     guides, files, blocked = [], [], []
     for g in cfg['guides']:
         pack = read_json(work(a.state, 'packs', f"{g['id']}.json"))
@@ -61,12 +67,20 @@ def main():
             hs = list(dict.fromkeys(heads(l['sections'])))
             rare = [h for h in hs if freq[h] <= max(2, len(pack['lessons']) * 0.15)]
             return ' · '.join((rare or hs)[:3])
+        prof = g['profileData']
+        pr = theme.resolve_print(prof.get('print_colors'), g.get('print_colors'), g['id'], theme_errors)
+        def banded(s):
+            out = slim_section(s)
+            b = theme.band_for(s.get('heading'), pr)
+            if b is not None:
+                out['band'] = b
+            return out
         lessons = []
         for l in pack['lessons']:
             if l['id'] in bad:
                 continue
             lessons.append({'id': l['id'], 'group': l['group'], 'keys': l['keys'], 'intro': l['intro'], 'summary': summary(l),
-                            'sections': [slim_section(s) for s in l['sections']],
+                            'sections': [banded(s) for s in l['sections']],
                             'shared': [slim_section(s) for s in l.get('shared', [])],
                             'doc': l.get('doc', g['doc']), 'pages': l['pages'], 'printed_pages': l['printed_pages'],
                             **({'notice': l['notice']} if l.get('notice') else {}),
@@ -80,7 +94,6 @@ def main():
         name = f"data/{g['id']}.json"
         write_json(site / name, out, compact=True)
         files.append(name)
-        prof = g['profileData']
         sections = [dict(s, doc=s.get('doc', g['doc'])) for s in g.get('sections', [])]
         many = len(g['parts']) > 1
         for n, part in enumerate(g['parts'], start=1):
@@ -96,10 +109,17 @@ def main():
                        'grade': g['grade'], 'gradeLabel': g.get('gradeLabel'), 'labels': prof['hierarchy']['labels'],
                        'keys': prof['hierarchy']['keys'], 'groupBy': prof['hierarchy']['group_by'],
                        'pageCounts': {part['doc']: lock.get(part['doc'], {}).get('pages') for part in g['parts']}, 'sections': sections,
-                       'lessonCount': len(lessons), 'file': name})
+                       'lessonCount': len(lessons), 'file': name,
+                       **({'bands': pr['bands']} if pr['bands'] else {}),
+                       **({'lessonBand': pr['lessonBand']} if pr['lessonBand'] else {})})
+    if theme_errors:
+        print('BLOCKED: colours in the data are not readable or not valid (fix state.json / the profile):')
+        for e in theme_errors:
+            print('  -', e)
+        sys.exit(1)
     # order: subjects as configured, grades ascending
     guides.sort(key=lambda x: (x['grade'], x['subject']))
-    brand = dict(cfg.get('brand', {}))
+    brand = {k: v for k, v in cfg.get('brand', {}).items() if k != 'colors'}
     brand_files = []
     (site / 'brand').mkdir(exist_ok=True)
     for key in ('logos', 'footerLogos'):
@@ -128,6 +148,9 @@ def main():
                 s = f.read_text(encoding='utf-8').replace('__VERSION__', digest)
                 s = s.replace('__DATA_FILES__', ', '.join(json.dumps(x) for x in files))
                 s = s.replace('__BRAND_FILES__', ', '.join(json.dumps(x) for x in brand_files))
+                s = s.replace('__THEME_CSS__', theme.css_root(tokens))
+                s = s.replace('__THEME_COLOR__', tokens['brand'])
+                s = s.replace('__APP_NAME__', (cfg.get('appTitle') or {}).get('hi', ''))
                 dest.write_text(s, encoding='utf-8')
             else:
                 shutil.copy2(f, dest)

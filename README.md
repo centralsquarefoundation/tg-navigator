@@ -23,12 +23,12 @@ PDFs ──render──► page images ──vision transcription (per-state pro
 
 | Path | What |
 |---|---|
-| `engine/` | Generic pipeline (Python 3.11+, PyMuPDF, Pillow). No state knowledge. |
+| `engine/` | Generic pipeline (Python 3.11+, PyMuPDF, Pillow). No state knowledge, no colours (`theme.py` only derives and checks them). |
 | `engine/prompts/transcribe.md` | Shared transcription instructions for vision models |
 | `engine/fonts/` | Legacy Hindi font decoders (Kruti/Chanakya family) |
 | `app/` | The teacher app: buildless HTML/JS/CSS, offline-capable, data-driven |
-| `states/<state>/state.json` | Documents, guides, page ranges, branding |
-| `states/<state>/guides/*.profile.json` | How a guide family prints its keys/headings (+ which checks apply) |
+| `states/<state>/state.json` | Documents, guides, page ranges, branding (colours, logos) |
+| `states/<state>/guides/*.profile.json` | How a guide family prints its keys/headings, its printed colours (+ which checks apply) |
 | `states/<state>/anomalies.json` | Source misprints confirmed on the page image (with evidence) |
 | `states/<state>/work/vision/` | Committed transcriptions (one JSON per PDF page) |
 | `states/<state>/work/packs/`, `checks/` | Assembled lessons and check results |

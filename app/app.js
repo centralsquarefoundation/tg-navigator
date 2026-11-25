@@ -87,8 +87,8 @@ function guideForLesson(lessonId) {
 
 // ---------- header ----------
 function applyBrand() {
+  // colours are not set here: publish.py writes the state's colour tokens into index.html
   const b = INDEX.state.brand || {};
-  for (const [k, v] of Object.entries(b.colors || {})) document.documentElement.style.setProperty(`--${k}`, v);
   const brand = $('.brand');
   const logos = (b.logos || []).map((l) => `<img src="${esc(l.src)}" alt="${esc(L(l.alt))}" width="38" height="38">`).join('');
   brand.innerHTML = `<span class="brand-logos">${logos}</span><span class="brand-name">${esc(L(INDEX.state.appTitle))}<small>${esc(L(b.department))}</small></span>`;
@@ -341,7 +341,7 @@ function viewTeach(id, n) {
     <div class="teach-top"><a class="back" href="#/lesson/${l.id}">← ${t('पूरा पाठ', 'Whole lesson')}</a><span class="muted">${t('चरण', 'Step')} ${n + 1} / ${steps.length}</span></div>
     <div class="progress"><span style="width:${Math.round((100 * (n + 1)) / steps.length)}%"></span></div>
     <div class="mini-clock" hidden></div>
-    <div class="teach-period ${bandClass(s.sec)}">${esc(s.period)}${s.periodMinutes ? ` · ${esc(s.periodMinutes)} ${t('मि', 'min')}` : ''}</div>
+    <div ${bandAttrs(l.sections[s.sec], s.sec).replace('%c', 'teach-period')}>${esc(s.period)}${s.periodMinutes ? ` · ${esc(s.periodMinutes)} ${t('मि', 'min')}` : ''}</div>
     ${head}
     ${mins ? `<div class="timer" data-key="${esc(key)}" data-secs="${mins * 60}" data-label="${esc(label)}">
       ${key.includes(':p') ? `<span class="muted block-note">${t(`पूरे कालांश का समय (${mins} मिनट)`, `Whole period (${mins} min)`)}</span>` : ''}
@@ -482,7 +482,13 @@ function highlight(s, q) {
   return i < 0 ? esc(s) : `${esc(s.slice(0, i))}<mark>${esc(s.slice(i, i + q.length))}</mark>${esc(s.slice(i + q.length))}`;
 }
 
+// a section's colour is the one its guide prints for that heading (profile print_colors, resolved
+// by publish.py into GUIDE.bands); a section with no printed colour falls back to the rotating bands
 const bandClass = (i) => `b${(i % 5) + 1}`;
+function bandAttrs(sec, i) {
+  const b = sec && sec.band != null ? GUIDE.bands?.[sec.band] : null;
+  return b ? `class="%c" style="--band:${b.color};--band-tint:${b.tint};--on-band:${b.on}"` : `class="%c ${bandClass(i)}"`;
+}
 function renderItems(items) {
   if (!items?.length) return '';
   return `<ul class="items">${items.map((it) => {
@@ -499,7 +505,7 @@ function renderStep(s) {
 }
 function renderSection(s, i, idPrefix) {
   const hasHead = s.heading || s.number;
-  return `<section class="section ${bandClass(i)}" id="${idPrefix}${i}">
+  return `<section ${bandAttrs(s, i).replace('%c', 'section')} id="${idPrefix}${i}">
     ${hasHead ? `<header>${s.number ? `<span class="n">${esc(s.number)}.</span>` : ''}<h2>${esc(s.heading || '')}</h2>${s.minutes ? `<span class="min">⏱ ${esc(s.minutes)} ${t('मिनट', 'min')}</span>` : ''}</header>` : `<header><h2>${t('पिछले पृष्ठ से जारी', 'Continued')}</h2></header>`}
     <div class="section-body">${renderItems(s.items)}${(s.sections || []).map(renderStep).join('')}</div></section>`;
 }
@@ -522,7 +528,7 @@ function viewLesson(id) {
     + `<a href="#/lesson/${l.id}?s=note" data-jump="note">${t('मेरा नोट', 'My note')}</a><a href="#/lesson/${l.id}?s=pages" data-jump="pages">${t('मूल पृष्ठ', 'Original pages')}</a>`;
   const nav = `<nav class="prevnext" aria-label="${t('पाठ बदलें', 'Change lesson')}">${prev ? `<a href="#/lesson/${prev.id}">← ${esc(whereLabel(prev))}</a>` : '<span></span>'}${next ? `<a href="#/lesson/${next.id}">${esc(whereLabel(next))} →</a>` : ''}</nav>`;
   return `
-  <section class="banner">
+  <section class="banner"${GUIDE.lessonBand ? ` style="--lesson-band:${GUIDE.lessonBand.color};--on-lesson-band:${GUIDE.lessonBand.on}"` : ''}>
     <span class="where">${esc(gradeOf(GUIDE))} · ${esc(subjectOf(GUIDE))} · ${esc(whereLabel(l))}</span>
     <h1>${esc(isNum(g.key) ? groupShort(g) + ' · ' + unitLabel(l) : g.title)}</h1>
     ${isNum(g.key) ? (g.name ? `<div class="group-title">${esc(g.name)}</div>` : '') : `<div class="group-title">${esc(keyLabel(GUIDE.groupBy))} ${g.ordinal} · ${esc(unitLabel(l))}</div>`}

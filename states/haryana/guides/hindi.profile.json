@@ -66,5 +66,24 @@
     "max_y": 90
    }
   }
- }
+ },
+  "print_colors": {
+    "source": "Sampled from the page images: Hindi G2 pp21, 78; Hindi G1 pp15, 80; Balvatika-3 p20. The week band changes colour from week to week in print, so there is no lesson_band.",
+    "sections": [
+      {"heading": "आज किए जाने वाले कार्य", "color": "#b9d86c"},
+      {"heading": "मौखिक भाषा विकास", "color": "#f8a74c", "tint": "#fdefbb"},
+      {"heading": "डिकोडिंग", "color": "#f38085", "tint": "#fcdee2"},
+      {"heading": "रेमेडियल कार्य", "color": "#f37e86", "tint": "#fcdee2"},
+      {"heading": "पठन", "color": "#8ea2cd", "tint": "#d9dbea"},
+      {"heading": "सावधिक आकलन", "color": "#01b9f1", "tint": "#a9e0f9"},
+      {"heading": "आज के लिए तैयारी सामग्री", "color": "#bbd976"},
+      {"heading": "मॉर्निंग सर्कल टाइम", "color": "#faa74d", "tint": "#ffd2a2"},
+      {"heading": "मुक्त खेल", "color": "#fff20e"},
+      {"heading": "कहानियाँ और निर्देशित खेल", "color": "#e081b3", "tint": "#eec1dc"},
+      {"heading": "गतिविधि और अभ्यास पुस्तिका पर कार्य", "color": "#7eb1e2", "tint": "#bed8ef"},
+      {"heading": "बाहरी खेल", "color": "#bdd876", "tint": "#ddecba"},
+      {"heading": "गुडबाय सर्कल", "color": "#66c18b"}
+    ],
+    "default_section": {"color": "#d6dde6", "tint": "#f4f6f9"}
+  }
 }

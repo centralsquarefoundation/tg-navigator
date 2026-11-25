@@ -15,7 +15,7 @@ its original page, plus a report showing what was checked. Expect every state to
 | Assembly | `engine/assemble.py` (profile-driven: keys, grouping, continuation, restarts) | Nothing, if the profile names the keys correctly |
 | Checks | `engine/verify.py` (sequence, duplicates, numbering, minutes, coverage, plan cross-check) | Set `checks` in the profile (`week-day` or `chapter-days` today; add a new sequence type only if a state uses another calendar) |
 | Source misprints | mechanism in `assemble.py`/`verify.py` | Confirm each flagged anomaly on the page image and record it in `anomalies.json` |
-| App | `app/` (one runtime for all states) | `brand` block in `state.json` (colours, logos), labels in profiles |
+| App | `app/` (one runtime and one layout for all states) | `brand` block in `state.json` (colours, logos), `print_colors` and labels in profiles — see “Colours and logos” |
 | Review report | `engine/review.py` | Optional: a person ticks placements |
 
 ## Steps
@@ -72,6 +72,31 @@ its original page, plus a report showing what was checked. Expect every state to
 9. **Deploy** `build/<state>/site/` (see README).
 10. **Optional human review**: share `…/review/index.html`; reviewers tick lessons and download a
     JSON; drop it in `states/<state>/reviews/` and re-run `engine/review.py`.
+
+## Colours and logos (the guide's look, as data)
+
+Every state uses the same app and the same layout. What changes is data, so teachers see the
+colours and logos they know from the printed guide. No colour is written in `app/` or `engine/`.
+
+- **State brand** — `state.json` → `brand`: `colors.brand` (app header, Today card, buttons),
+  `colors.accent` (current tab, day badge), `logos` (header), `footerLogos`, `department`.
+  Optional: `brand-tint`, `accent-tint`, `brand-ink` (links), `on-brand`/`on-accent` (text on those
+  colours). Anything left out is derived (pale tints, white or dark text, whichever reads better).
+- **Printed colours** — `guides/<family>.profile.json` → `print_colors`, sampled from the page images
+  (a colour picker on `build/<state>/site/pages/<doc>/pNNN.webp`; note the pages in `source`):
+  - `lesson_band`: the band at the top of a lesson page (chapter band). Leave it out if print changes
+    it from week to week; the lesson banner then uses the state brand.
+  - `sections`: `[{"heading": "<printed heading, or its start>", "color": "#…", "tint": "#…"}]` —
+    the period/block band and the pale colour behind its steps. A section takes the entry whose
+    heading its own heading starts with (longest first), so one profile can cover several guides.
+  - `default_section`: for sections that match no heading. Without it they use the app's
+    rotating neutral palette.
+  - A guide in `state.json` can carry its own `print_colors` to override its profile's keys.
+- **Readability is checked, not assumed**: `publish.py` (via `engine/theme.py`) computes text colour on
+  every band and refuses to publish if any text falls below WCAG AA contrast (4.5:1). Fix the data;
+  if the printed text colour is not readable on screen (e.g. white on Haryana's orange), let the app
+  pick dark text — the band colour stays as printed.
+- The browser bar colour, install name and colour (`manifest`) come from the same data.
 
 ## Lessons from Haryana (Nov 2026)
 

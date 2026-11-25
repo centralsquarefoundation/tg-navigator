@@ -1,6 +1,8 @@
 /* Teacher-guide app · one stylesheet for every state.
- * Brand colours come from states/<state>/state.json "brand" and are injected as --brand-* at runtime;
- * the defaults below are CSF (Central Square Foundation) blue and yellow.
+ * No brand colours here. publish.py writes them into index.html as :root tokens from data:
+ *   state.json brand.colors      --brand, --accent (+ derived --brand-tint, --on-brand, --brand-ink …)
+ *   profile print_colors         per-guide lesson band and section band colours, as printed in the guide
+ * The values below are only the app's neutral UI colours and a fallback section palette.
  * Type and touch sizes follow the inspiration project's teacher-tested rules:
  * body 17px/1.65, no text under 13px, controls ≥ 48px, 3px focus ring, no horizontal scroll at 320px. */
 
@@ -10,11 +12,8 @@
   src: url("fonts/noto-sans-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+20B9, U+2122, U+2212, U+FEFF; }
 
 :root {
-  --brand: #00316b;          /* CSF blue */
-  --brand-dark: #001f45;
-  --brand-tint: #e6edf6;
-  --accent: #ffd400;         /* CSF yellow */
-  --accent-tint: #fff7cc;
+  --lesson-band: var(--brand);
+  --on-lesson-band: var(--on-brand);
   --ink: #0f1f33;
   --body: #2b3a4d;
   --muted: #5a6878;
@@ -31,6 +30,7 @@
   --band-3: #00cc99; --band-3-tint: #e6faf4;
   --band-4: #ff6600; --band-4-tint: #fff0e6;
   --band-5: #7030a0; --band-5-tint: #f4ecfa;
+  --on-band-1: var(--ink); --on-band-2: var(--ink); --on-band-3: var(--ink); --on-band-4: var(--ink); --on-band-5: #fff;
   --radius: 12px;
   --radius-s: 8px;
   --shadow: 0 1px 2px rgba(15, 31, 51, .08), 0 2px 8px rgba(15, 31, 51, .06);
@@ -47,16 +47,16 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--body); font-size: var(--fs-body); line-height: 1.65; overflow-x: hidden; }
 img { max-width: 100%; height: auto; }
-a { color: var(--brand); }
+a { color: var(--brand-ink); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--ink); padding: 8px 12px; z-index: 50; }
 .skip:focus { left: 8px; }
 
 /* ---------- header ---------- */
-.top { position: sticky; top: 0; z-index: 20; background: var(--brand); color: #fff; box-shadow: var(--shadow); }
+.top { position: sticky; top: 0; z-index: 20; background: var(--brand); color: var(--on-brand); box-shadow: var(--shadow); }
 .brand-row { display: flex; align-items: center; gap: 8px; padding: 8px 12px 6px; flex-wrap: wrap; max-width: 860px; margin: 0 auto; }
-.brand { display: flex; align-items: center; gap: 8px; color: #fff; text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; flex: 1 1 auto; min-width: 0; }
+.brand { display: flex; align-items: center; gap: 8px; color: var(--on-brand); text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; flex: 1 1 auto; min-width: 0; }
 .brand-logos { display: flex; align-items: center; gap: 6px; flex: none; }
 .brand-logos img { height: 38px; width: auto; background: #fff; border-radius: 8px; padding: 2px; }
 .brand-name { line-height: 1.2; overflow: hidden; text-overflow: ellipsis; }
@@ -65,7 +65,7 @@ a { color: var(--brand); }
 .pickers label { flex: 1 1 0; min-width: 0; }
 .pickers select { width: 100%; min-height: 44px; border: 0; border-radius: var(--radius-s); padding: 4px 8px; font: inherit; font-size: var(--fs-small); font-weight: 600; color: var(--ink); background: #fff; }
 .tabs { display: flex; max-width: 860px; margin: 0 auto; }
-.tabs a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; color: #fff; text-decoration: none; font-weight: 600; font-size: var(--fs-small); border-bottom: 4px solid transparent; }
+.tabs a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; color: var(--on-brand); text-decoration: none; font-weight: 600; font-size: var(--fs-small); border-bottom: 4px solid transparent; }
 .tabs a[aria-current="page"] { border-bottom-color: var(--accent); }
 @media (min-width: 600px) { .pickers { flex: 0 1 380px; } }
 
@@ -79,42 +79,42 @@ p { margin: 0 0 10px; }
 .muted { color: var(--muted); font-size: var(--fs-small); }
 .loading { color: var(--muted); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin: 0 0 12px; box-shadow: var(--shadow); }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 8px 16px; border-radius: var(--radius-s); border: 2px solid var(--brand); background: var(--brand); color: #fff; font: inherit; font-weight: 700; font-size: var(--fs-small); text-decoration: none; cursor: pointer; }
-.btn.secondary { background: #fff; color: var(--brand); }
-.btn.accent { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 8px 16px; border-radius: var(--radius-s); border: 2px solid var(--brand); background: var(--brand); color: var(--on-brand); font: inherit; font-weight: 700; font-size: var(--fs-small); text-decoration: none; cursor: pointer; }
+.btn.secondary { background: #fff; color: var(--brand-ink); border-color: var(--brand-ink); }
+.btn.accent { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn.done { background: var(--ok); border-color: var(--ok); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
-.linklike { background: none; border: 0; color: var(--brand); font: inherit; text-decoration: underline; cursor: pointer; padding: 8px 0; min-height: 44px; }
+.linklike { background: none; border: 0; color: var(--brand-ink); font: inherit; text-decoration: underline; cursor: pointer; padding: 8px 0; min-height: 44px; }
 
 /* ---------- lists of lessons ---------- */
 .group { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 10px; box-shadow: var(--shadow); overflow: hidden; }
 .group > summary { list-style: none; cursor: pointer; padding: 12px 14px; min-height: 52px; display: flex; gap: 10px; align-items: center; }
 .group > summary::-webkit-details-marker { display: none; }
-.group > summary .num { flex: none; min-width: 40px; height: 40px; border-radius: 50%; background: var(--brand-tint); color: var(--brand); font-weight: 800; display: grid; place-items: center; font-size: var(--fs-small); }
+.group > summary .num { flex: none; min-width: 40px; height: 40px; border-radius: 50%; background: var(--brand-tint); color: var(--brand-ink); font-weight: 800; display: grid; place-items: center; font-size: var(--fs-small); }
 .group > summary .title { flex: 1; font-weight: 700; color: var(--ink); line-height: 1.35; }
 .group > summary .count { color: var(--muted); font-size: 13px; white-space: nowrap; }
 .group[open] > summary { border-bottom: 1px solid var(--line); background: var(--brand-tint); }
 .group-body { padding: 10px; display: grid; gap: 8px; }
 .lesson-card { display: block; text-decoration: none; color: inherit; border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: var(--radius-s); padding: 10px 12px; background: #fff; }
 .lesson-card.taught { border-left-color: var(--ok); }
-.lesson-card .kicker { font-size: 13px; font-weight: 700; color: var(--brand); text-transform: none; }
+.lesson-card .kicker { font-size: 13px; font-weight: 700; color: var(--brand-ink); text-transform: none; }
 .lesson-card .summary { color: var(--body); font-size: var(--fs-small); margin-top: 2px; }
-.lesson-card .open { display: block; margin-top: 6px; font-weight: 700; color: var(--brand); font-size: var(--fs-small); }
+.lesson-card .open { display: block; margin-top: 6px; font-weight: 700; color: var(--brand-ink); font-size: var(--fs-small); }
 .badge { display: inline-block; font-size: 13px; font-weight: 700; padding: 0 8px; border-radius: 999px; background: var(--ok-tint); color: var(--ok); margin-left: 6px; }
 .badge.warn { background: var(--warn-tint); color: #9a3d0b; }
 
 /* ---------- today ---------- */
-.hero { background: var(--brand); color: #fff; border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: var(--shadow); }
-.hero h1 { color: #fff; margin: 4px 0 6px; }
+.hero { background: var(--brand); color: var(--on-brand); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: var(--shadow); }
+.hero h1 { color: var(--on-brand); margin: 4px 0 6px; }
 .hero .kicker { color: var(--accent); font-weight: 700; font-size: var(--fs-small); }
-.hero .btn { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.hero .btn { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .progress { height: 10px; background: rgba(255, 255, 255, .25); border-radius: 999px; overflow: hidden; margin: 10px 0 4px; }
 .progress span { display: block; height: 100%; background: var(--accent); }
 
 /* ---------- lesson ---------- */
-.banner { background: var(--brand); color: #fff; border-radius: var(--radius); padding: 14px 16px; margin: 0 0 10px; }
-.banner .where { display: inline-block; background: var(--accent); color: var(--ink); font-weight: 800; border-radius: var(--radius-s); padding: 2px 10px; font-size: var(--fs-small); }
-.banner h1 { color: #fff; margin: 8px 0 4px; font-size: var(--fs-h2); }
+.banner { background: var(--lesson-band); color: var(--on-lesson-band); border-radius: var(--radius); padding: 14px 16px; margin: 0 0 10px; }
+.banner .where { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 800; border-radius: var(--radius-s); padding: 2px 10px; font-size: var(--fs-small); }
+.banner h1 { color: var(--on-lesson-band); margin: 8px 0 4px; font-size: var(--fs-h2); }
 .banner .group-title { opacity: .9; font-size: var(--fs-small); }
 .objectives { margin: 8px 0 0; padding-left: 20px; }
 .prevnext { display: flex; justify-content: space-between; gap: 8px; margin: 8px 0; flex-wrap: wrap; }
@@ -123,21 +123,20 @@ p { margin: 0 0 10px; }
 .chips a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
 .notice { background: var(--warn-tint); border-left: 5px solid var(--band-4); padding: 10px 12px; border-radius: var(--radius-s); margin: 0 0 12px; font-size: var(--fs-small); }
 .section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 12px; overflow: hidden; box-shadow: var(--shadow); scroll-margin-top: calc(var(--header-h, 140px) + 60px); }
-.section > header { display: flex; align-items: baseline; gap: 8px; padding: 10px 14px; background: var(--band); color: var(--ink); }
+.section > header { display: flex; align-items: baseline; gap: 8px; padding: 10px 14px; background: var(--band); color: var(--on-band, var(--ink)); }
 .section > header .n { font-weight: 800; }
 .section > header h2 { margin: 0; font-size: var(--fs-h3); flex: 1; }
 .section > header .min { white-space: nowrap; font-weight: 700; font-size: var(--fs-small); }
 .section-body { padding: 10px 14px; background: var(--band-tint); }
-.b1 { --band: var(--band-1); --band-tint: var(--band-1-tint); }
-.b2 { --band: var(--band-2); --band-tint: var(--band-2-tint); }
-.b3 { --band: var(--band-3); --band-tint: var(--band-3-tint); }
-.b4 { --band: var(--band-4); --band-tint: var(--band-4-tint); }
-.b5 { --band: var(--band-5); --band-tint: var(--band-5-tint); }
-.b5 > header { color: #fff; }
+.b1 { --band: var(--band-1); --band-tint: var(--band-1-tint); --on-band: var(--on-band-1); }
+.b2 { --band: var(--band-2); --band-tint: var(--band-2-tint); --on-band: var(--on-band-2); }
+.b3 { --band: var(--band-3); --band-tint: var(--band-3-tint); --on-band: var(--on-band-3); }
+.b4 { --band: var(--band-4); --band-tint: var(--band-4-tint); --on-band: var(--on-band-4); }
+.b5 { --band: var(--band-5); --band-tint: var(--band-5-tint); --on-band: var(--on-band-5); }
 .step h3 { font-size: var(--fs-body); }
 .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-s); padding: 10px 12px; margin: 0 0 10px; }
 .step h3 { display: flex; gap: 8px; align-items: baseline; margin-bottom: 6px; }
-.step h3 .n { flex: none; background: var(--band); border-radius: 6px; padding: 0 6px; font-size: var(--fs-small); }
+.step h3 .n { flex: none; background: var(--band); color: var(--on-band, var(--ink)); border-radius: 6px; padding: 0 6px; font-size: var(--fs-small); }
 .step h3 .min { margin-left: auto; white-space: nowrap; color: var(--muted); font-size: var(--fs-small); font-weight: 600; }
 .items { margin: 0; padding-left: 22px; }
 .items li { margin: 0 0 6px; }
@@ -176,7 +175,7 @@ mark { background: var(--accent-tint); }
 /* ---------- preparation (तैयारी) ---------- */
 .lesson-card .ready { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 .hero-prep { margin: 10px 0 12px; padding: 10px 12px; border-radius: var(--radius-s); background: rgba(255, 255, 255, .12); border-left: 4px solid var(--accent); font-size: var(--fs-small); display: grid; gap: 4px; }
-.hero-prep a { color: #fff; font-weight: 700; }
+.hero-prep a { color: var(--on-brand); font-weight: 700; }
 .prep h3 { margin: 12px 0 6px; font-size: var(--fs-body); }
 .prep .glance { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 4px; font-size: var(--fs-small); }
 .prep .glance li { background: var(--brand-tint); border-radius: var(--radius-s); padding: 4px 10px; }
@@ -204,16 +203,12 @@ mark { background: var(--accent-tint); }
 .offline-card .progress { background: var(--line); }
 .offline-card .progress span { background: var(--ok); }
 .banner-actions { margin: 12px 0 0; }
-.banner-actions .btn.secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .7); }
+.banner-actions .btn.secondary { background: transparent; color: var(--on-lesson-band); border-color: currentColor; }
 .teach { padding-bottom: 96px; }
 .teach-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; }
 .teach .progress { margin: 6px 0 12px; }
 .teach-period { font-weight: 800; color: var(--ink); padding: 6px 12px; border-radius: var(--radius-s); font-size: var(--fs-small); }
-.teach-period.b1 { background: var(--band-1-tint); border-left: 6px solid var(--band-1); }
-.teach-period.b2 { background: var(--band-2-tint); border-left: 6px solid var(--band-2); }
-.teach-period.b3 { background: var(--band-3-tint); border-left: 6px solid var(--band-3); }
-.teach-period.b4 { background: var(--band-4-tint); border-left: 6px solid var(--band-4); }
-.teach-period.b5 { background: var(--band-5-tint); border-left: 6px solid var(--band-5); }
+.teach-period { background: var(--band-tint); border-left: 6px solid var(--band); }
 .teach h2 { font-size: calc(23px * var(--text-scale)); }
 .teach h2 .n { color: var(--brand); }
 .teach-body { font-size: calc(19px * var(--text-scale)); line-height: 1.7; }
@@ -225,7 +220,7 @@ mark { background: var(--accent-tint); }
 
 /* ---------- usability review fixes ---------- */
 .textsize { display: flex; gap: 4px; flex: none; }
-.textsize button { min-width: 44px; min-height: 44px; border: 1px solid rgba(255, 255, 255, .6); background: transparent; color: #fff; border-radius: var(--radius-s); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
+.textsize button { min-width: 44px; min-height: 44px; border: 1px solid rgba(255, 255, 255, .6); background: transparent; color: var(--on-brand); border-color: currentColor; border-radius: var(--radius-s); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
 body.teach-mode .top { display: none; }
 body.teach-mode .teach { padding-top: 8px; }
 .teach-top .back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 2px solid var(--brand); border-radius: var(--radius-s); text-decoration: none; font-weight: 700; }

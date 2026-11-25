@@ -17,7 +17,9 @@
   "colors": {
    "brand": "#00316b",
    "brand-dark": "#001f45",
-   "accent": "#ffd400"
+   "brand-tint": "#e6edf6",
+   "accent": "#ffd400",
+   "accent-tint": "#fff7cc"
   },
   "logos": [
    {
