@@ -38,7 +38,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "number cards 11 and 20 joined by an arrow; numbers 11 to 20 written forward and 20 to 11 backward with arrows", "text": "11 → 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11"},
+                {"type": "figure", "desc": "number cards 11 and 20 joined by an arrow; numbers 11 to 20 written forward and 20 to 11 backward with arrows", "text": "11 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11"},
                 {"type": "bullet", "text": "11-20 तक के संख्या कार्ड क्रम में दिखाकर गिनती करें।"},
                 {"type": "bullet", "text": "समझाएँ कि संख्या के बढ़ते क्रम को आगे की गिनती कहते हैं।"},
                 {"type": "bullet", "text": "अब बच्चों के साथ 1-20 तक की गिनती बोलकर दोहराएँ।"},

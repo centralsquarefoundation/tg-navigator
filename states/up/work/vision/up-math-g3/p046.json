@@ -50,7 +50,7 @@
             {
               "number": null, "heading": null, "minutes": null,
               "items": [
-                {"type": "figure", "desc": "flow: assessment tracker branching into two groups, arrow to remedial plan", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें → समूह A (50% से कम) / समूह B (50% से बराबर या ज्यादा) → रिमीडियल शिक्षण योजना"}
+                {"type": "figure", "desc": "flow: assessment tracker branching into two groups, arrow to remedial plan", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें → समूह A (50% से कम) समूह B (50% से बराबर या ज्यादा) → रिमीडियल शिक्षण योजना"}
               ],
               "sections": []
             }
@@ -76,7 +76,7 @@
             {
               "number": null, "heading": null, "minutes": null,
               "items": [
-                {"type": "figure", "desc": "flow: two groups joined by arrows to the weekly revision worksheet", "text": "समूह A / समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "figure", "desc": "flow: two groups joined by arrows to the weekly revision worksheet", "text": "समूह A समूह B →साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
                 {"type": "text", "text": "आप स्वयं करो"},
                 {"type": "text", "text": "अगले कालांश में"}
               ],

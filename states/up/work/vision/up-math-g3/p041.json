@@ -39,7 +39,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "teacher pointing at a board showing 127 split into place value cards; children reading below", "text": "127 / 100 / 20 / 7"},
+                {"type": "figure", "desc": "teacher pointing at a board showing 127 split into place value cards; children reading below", "text": "127 100 20 7"},
                 {"type": "bullet", "text": "मैं बोर्ड पर 156 लिखूंगा और सैकड़े, दहाई एवं इकाई के रूप में इसे दिखाऊंगा।"},
                 {"type": "bullet", "text": "एक सैकड़े में कितनी इकाई होंगी?"},
                 {"type": "bullet", "text": "मैं स्थानीय मान कार्ड से 100 का कार्ड उठाऊंगा।"},
@@ -66,7 +66,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "green board with blank boxes for expanded form, teacher pointing", "text": "135= □ + □ + □ / 421= □ + □ + □"},
+                {"type": "figure", "desc": "green board with blank boxes for expanded form, teacher pointing", "text": "135= □ + □ + □ 421= □ + □ + □"},
                 {"type": "bullet", "text": "शिक्षक बोर्ड पर चित्र के अनुसार तीन अंकों की संख्या के आगे तीन खाली बॉक्स बना दें।"},
                 {"type": "bullet", "text": "बच्चों को बोर्ड पर दी गई संख्या के अनुसार खाली जगह भरने को कहें।"},
                 {"type": "bullet", "text": "जरूरत होने पर शिक्षक बच्चों को स्थानीय मान कार्ड की सहायता लेने को कहें।"},

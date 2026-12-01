@@ -30,7 +30,7 @@
               {"type": "bullet", "text": "ट्रेन में सफ़र करते समय आपको सबसे ज़्यादा क्या पसंद आया?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "a clock with labelled hands and a clock showing 7 o'clock with a speech bubble", "text": "बड़ी सुई; छोटी सुई; 7 बज रहे हैं क्योंकि बड़ी सुई 12 पर है और छोटी सुई 7 पर है।"},
+              {"type": "figure", "desc": "a clock with labelled hands and a clock showing 7 o'clock with a speech bubble", "text": "बड़ी सुई छोटी सुई 7 बज रहे हैं क्योंकि बड़ी सुई 12 पर है और छोटी सुई 7 पर है।"},
               {"type": "bullet", "text": "कक्षा में एक घड़ी दिखाएँ और उन्हें छोटी सुई (घंटे की सुई) और बड़ी सुई (मिनट की सुई) के बारे में समझाएँ।"},
               {"type": "bullet", "text": "समझाएँ कि अगर बड़ी सुई12 पर है और छोटी सुई 7 पर है, तो उस समय 7 बज रहे हैं। इसी तरह, अन्य संख्याओं के लिए दोहराएँ।"},
               {"type": "bullet", "text": "समझाएँ कि दिए गए समय के अनुसार घड़ी बनाने में छोटी सुई घंटे वाली संख्या पर बनेगी और बड़ी सुई हमेशा 12 पर बनाई जाएगी। जैसे, 4 बजने के लिए छोटी सुई 4 पर और बड़ी सुई12 पर होगी।"},
@@ -46,7 +46,7 @@
               {"type": "bullet", "text": "छोटी व बड़ी सुई क्या दर्शाती हैं? 12 बजने पर दोनों सुईयाँ कहाँ होंगी?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10", "items": [
-              {"type": "figure", "desc": "teacher beside a green board with two clocks, one with hands and a blank time, one without hands and a time", "text": "__:__; 09:00"},
+              {"type": "figure", "desc": "teacher beside a green board with two clocks, one with hands and a blank time, one without hands and a time", "text": "__:__ 09:00"},
               {"type": "bullet", "text": "बोर्ड पर दो कॉलम बनाएँ—एक तरफ सुई वाली घड़ियाँ और दूसरी तरफ बिना सुई की घड़ियाँ, जिनके नीचे समय लिखा हो।"},
               {"type": "bullet", "text": "कुछ बच्चों को बोर्ड पर बुलाकर दोनों तरह की घड़ियों के प्रश्न हल करने के लिए कहें। बाकी बच्चे वही अभ्यास अपनी कॉपी में करेंगे।"},
               {"type": "bullet", "text": "अगर बड़ी सुई 12 पर और छोटी सुई 1 पर है, तो समय क्या होगा?"},

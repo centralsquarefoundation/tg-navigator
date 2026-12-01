@@ -32,9 +32,9 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "ten frames showing 27 and 27-15 with decomposition", "text": "27 | 27-15 | 27 - 15 = 27 - 7 - 8 | = 20 - 8 | 8 = 12 | 7 | 50 तक की संख्याओं के घटाव को अलग-अलग रणनीति (Ten frame-50 तक) द्वारा समझना"},
-           {"type": "figure", "desc": "tens/ones tables subtracting ones then tens, with bundles", "text": "38 - 5 = 33 | दहाई इकाई | 3 8 | - 1 5 | 3 | पहले इकाई घटाओ | 2 3 | फिर दहाई घटाओ | 50 तक की संख्याओं (ठोस वस्तु, चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-50 तक) को समझना"},
-           {"type": "figure", "desc": "tens/ones tables for 79 - 54 with bundles crossed out", "text": "दहाई इकाई | 7 9 | - 5 4 | 5 | दहाई इकाई | 7 9 | - 5 4 | 2 5 | 99 तक की संख्याओं (चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-99 तक) को समझना"}
+           {"type": "figure", "desc": "ten frames showing 27 and 27-15 with decomposition", "text": "27 27-15 27 - 15 = 27 - 7 - 8 = 20 - 8 8 = 12 7 50 तक की संख्याओं के घटाव को अलग-अलग रणनीति (Ten frame-50 तक) द्वारा समझना"},
+           {"type": "figure", "desc": "tens/ones tables subtracting ones then tens, with bundles", "text": "38 - 5 = 33 दहाई इकाई 3 8 - 1 5 3 पहले इकाई घटाओ 2 3 फिर दहाई घटाओ 50 तक की संख्याओं (ठोस वस्तु, चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-50 तक) को समझना"},
+           {"type": "figure", "desc": "tens/ones tables for 79 - 54 with bundles crossed out", "text": "दहाई इकाई 7 9 - 5 4 5 दहाई इकाई 7 9 - 5 4 2 5 99 तक की संख्याओं (चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-99 तक) को समझना"}
          ],
          "sections": []},
         {"number": "2", "heading": null, "minutes": null,
@@ -62,8 +62,8 @@
            {"number": null, "heading": "समूह A", "minutes": null,
             "items": [
               {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
-              {"type": "figure", "desc": "subtraction cards, an empty ten frame and red and blue counters", "text": "23 - 12 | 28 - 19 | 32 - 22"},
-              {"type": "figure", "desc": "subtraction question cards", "text": "हल करें- | 52 - 12 | 78 - 36 | 65 - 14 | 80 - 50"}
+              {"type": "figure", "desc": "subtraction cards, an empty ten frame and red and blue counters", "text": "23 - 12 28 - 19 32 - 22"},
+              {"type": "figure", "desc": "subtraction question cards", "text": "हल करें- 52 - 12 78 - 36 65 - 14 80 - 50"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

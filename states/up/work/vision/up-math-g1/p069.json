@@ -32,7 +32,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
             "items": [
-              {"type": "figure", "desc": "rows of green triangles and purple squares: one pattern, one non-pattern; repeating units boxed and extended", "text": "यह एक पैटर्न है; यह एक पैटर्न नहीं है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।"},
+              {"type": "figure", "desc": "rows of green triangles and purple squares: one pattern, one non-pattern; repeating units boxed and extended", "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।"},
               {"type": "bullet", "text": "बोर्ड पर रंग, आकार और आकृतियों से एक पैटर्न और एक गैर-पैटर्न बनाएँ।"},
               {"type": "bullet", "text": "रंग और आकृतियों जैसे चौकोर, तिकोन या गोल, को एक निश्चित क्रम में बार-बार दोहराते हुए पैटर्न बनाएँ और बताएँ कि पहला डिज़ाइन पैटर्न क्यों है और दूसरा क्यों नहीं।"},
               {"type": "bullet", "text": "समझाएँ, पहले पैटर्न में तिकोन और चौकोर के क्रम में दोहराव हो रहा है।"},
@@ -42,7 +42,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
             "items": [
-              {"type": "figure", "desc": "red and blue blocks forming a pattern, then extended", "text": "यह एक पैटर्न है; ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना"},
+              {"type": "figure", "desc": "red and blue blocks forming a pattern, then extended", "text": "यह एक पैटर्न है ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना"},
               {"type": "bullet", "text": "3-3 बच्चों के समूह बनाएँ और उन्हें रंगीन ब्लॉक्स दें।"},
               {"type": "bullet", "text": "पहला बच्चा रंगीन ब्लॉक्स से पैटर्न या गैर-पैटर्न बनाएगा, दूसरा पहचानेगा कि यह पैटर्न है या नहीं। अगर यह पैटर्न है तो तीसरा बच्चा पैटर्न को बढ़ाएगा। जैसे, लाल ब्लॉक, नीला ब्लॉक, लाल ब्लॉक, नीला ब्लॉक,..."},
               {"type": "bullet", "text": "पैटर्न में कौन-सा ब्लॉक बार-बार दोहराया जा रहा है?"}

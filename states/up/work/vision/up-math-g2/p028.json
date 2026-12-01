@@ -33,7 +33,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "Two bar models split into parts 8 and 4, the second with the total marked '?'", "text": "8 किताबें थीं, 4 और मिलीं; 8; 4; ?; कुल कितनी किताबें हैं?; 8; 4; 8 किताबें + 4 किताबें = 12 किताबें"},
+               {"type": "figure", "desc": "Two bar models split into parts 8 and 4, the second with the total marked '?'", "text": "8 किताबें थीं, 4 और मिलीं 8 4 ? कुल कितनी किताबें हैं? 8 4 8 किताबें + 4 किताबें = 12 किताबें"},
                {"type": "bullet", "text": "बोर्ड पर लिखें - हरप्रीत के पास 8 किताबें थीं। उसकी दोस्त ने उसे 4 और किताबें दीं। अब हरप्रीत के पास कुल कितनी किताबें हैं?"},
                {"type": "bullet", "text": "बच्चों को प्रश्न समझाएँ कि यहाँ दो भाग दिए गए हैं (8 किताबें और 4 किताबें) और ये दोनों मिलकर कुल संख्या बताएँगे। इसलिए यहाँ जोड़ होगा।"},
                {"type": "bullet", "text": "बताएँ कि एक भाग 8 किताबें और दूसरा भाग 4 किताबें मिलकर कुल 12 किताबें होती हैं।"},
@@ -42,7 +42,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "A word-problem card beside a bar model with parts 7 and 9 and total '?'", "text": "7 रंग थे। फिर 9 रंग और मिल गए,अब कुल कितने रंग हो गए?; ?; 7; 9; 7 रंग + 9 रंग = 16 रंग"},
+               {"type": "figure", "desc": "A word-problem card beside a bar model with parts 7 and 9 and total '?'", "text": "7 रंग थे। फिर 9 रंग और मिल गए,अब कुल कितने रंग हो गए? ? 7 9 7 रंग + 9 रंग = 16 रंग"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ।"},
                {"type": "bullet", "text": "दो तरह की पर्चियाँ तैयार करें - एक पर प्रश्न और दूसरी पर प्रश्नों के उत्तर।"},
                {"type": "bullet", "text": "प्रत्येक जोड़ी को एक प्रश्न वाली पर्ची दें, और उत्तर वाली पर्चियाँ एक जगह रख दें।"},

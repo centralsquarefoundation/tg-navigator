@@ -31,7 +31,7 @@
               {"type": "bullet", "text": "यातायात नियमों के महत्त्व पर चर्चा करें।"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "three boxes of four apples each, with a speech bubble", "text": "4 के 3 समूह; 3 बार 4 = 4 + 4 + 4; बार-बार जोड़ने को गुणा (x) के रूप में ऐसे लिखा जाता है।; 3 x 4 = 4 + 4 + 4 = 12"},
+              {"type": "figure", "desc": "three boxes of four apples each, with a speech bubble", "text": "4 के 3 समूह 3 बार 4 = 4 + 4 + 4 बार-बार जोड़ने को गुणा (x) के रूप में ऐसे लिखा जाता है। 3 x 4 = 4 + 4 + 4 = 12"},
               {"type": "bullet", "text": "बोर्ड पर दिए गए समूह को बनाएँ।"},
               {"type": "bullet", "text": "4 के 3 समूह में कुल सेबों की संख्या निकालने के लिए 3 बार 4 जोड़कर निकालेंगे।"},
               {"type": "bullet", "text": "3 बार 4 का मतलब समझाएँ : 4 + 4 + 4 = 12"},
@@ -41,7 +41,7 @@
               {"type": "bullet", "text": "2 बार 5 को हल करके उत्तर बताओ।"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
-              {"type": "figure", "desc": "speech bubble above four slips to be matched", "text": "उपयुक्त जोड़ी से मिलाकर समान गुणा तथ्यों को एक साथ रखें।; 6 + 6 + 6 + 6; 3 x 7; 3 बार 7; 4 बार 6"},
+              {"type": "figure", "desc": "speech bubble above four slips to be matched", "text": "उपयुक्त जोड़ी से मिलाकर समान गुणा तथ्यों को एक साथ रखें। 6 + 6 + 6 + 6 3 x 7 3 बार 7 4 बार 6"},
               {"type": "bullet", "text": "2-2 बच्चों की जोड़ियाँ बनाएँ और पर्चियों में समान वस्तुओं के गुणा तथ्य अलग-अलग तरीके से लिखे। जैसे, 3 X 5 और 5 + 5 + 5"},
               {"type": "bullet", "text": "जोड़ियाँ समान गुणा तथ्यों को एक साथ रखेगी।"},
               {"type": "bullet", "text": "क्या 3 X 5 का मतलब 5 + 5 + 5 है? क्या यह सही है? समझाएँ।"},
@@ -49,7 +49,7 @@
               {"type": "bullet", "text": "4 बार 2 को हल करके उत्तर बताओ।"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10", "items": [
-              {"type": "figure", "desc": "teacher beside a green board", "text": "3 x 2 = 2 + 2 +2; 2 x 3 = 3 + 3"},
+              {"type": "figure", "desc": "teacher beside a green board", "text": "3 x 2 = 2 + 2 +2 2 x 3 = 3 + 3"},
               {"type": "bullet", "text": "बोर्ड पर बार-बार जोड़कर गुणा करने के कुछ प्रश्न लिखें। जैसे, 3 X 2, 2 X 3"},
               {"type": "bullet", "text": "कुछ बच्चों को बोर्ड पर बुलाकर इनका मतलब बताकर हल करने को कहें। बाकी के बच्चे यही प्रश्न अपनी कॉपी में हल करेंगे।"},
               {"type": "bullet", "text": "4 X 5 को बार-बार जोड़कर कैसे दिखाएँगे?"},
@@ -75,7 +75,7 @@
               {"type": "bullet", "text": "गतिविधि के दौरान बच्चों को सक्रिय सहयोग दें।"}
             ], "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null, "items": [
-              {"type": "figure", "desc": "boxed worksheet question", "text": "हल कीजिए - 5 बार 4 = ? ; 5 X 4 = ?"},
+              {"type": "figure", "desc": "boxed worksheet question", "text": "हल कीजिए - 5 बार 4 = ? 5 X 4 = ?"},
               {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
             ], "sections": []}
           ]

@@ -32,7 +32,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
             "items": [
-              {"type": "figure", "desc": "number card 36 equals 3 bundles plus 6 loose sticks", "text": "36 =; +; 10 के 3 बंडल यानी 30; 6 खुली तीलियाँ; 30 और 6 मिलाकर 36 होते हैं"},
+              {"type": "figure", "desc": "number card 36 equals 3 bundles plus 6 loose sticks", "text": "36 = + 10 के 3 बंडल यानी 30 6 खुली तीलियाँ 30 और 6 मिलाकर 36 होते हैं"},
               {"type": "bullet", "text": "संख्या तोड़ना समझाने के लिए 21 से 50 के बीच की कोई भी संख्या का कार्ड दिखाएँ, जैसे 36।"},
               {"type": "bullet", "text": "36 बनाने में 3 दस के बंडल और 6 खुली तीलियाँ लगती हैं। 3 दस के बंडल यानी 30 और 6 मिलकर 36 बनते हैं।"},
               {"type": "bullet", "text": "इसी तरह बंडल और खुली तीलियों से और संख्या बनाना समझाएँ।"},
@@ -43,7 +43,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
             "items": [
-              {"type": "figure", "desc": "number card 43 and a place-value box with 4 bundles and 4 sticks", "text": "43; 44"},
+              {"type": "figure", "desc": "number card 43 and a place-value box with 4 bundles and 4 sticks", "text": "43 44"},
               {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और प्रत्येक समूह को बंडल, तीलियाँ और 50 तक के संख्या कार्ड दें।"},
               {"type": "bullet", "text": "पहला बच्चा संख्या कार्ड दिखाएगा, दूसरा बच्चा उसी संख्या के अनुसार बंडल और खुली तीलियाँ गिनकर रखेगा। पाँच बार अभ्यास के बाद भूमिकाएँ बदलें।"},
               {"type": "bullet", "text": "अगर संख्या कार्ड पर 35 लिखा हो, तो कितने बंडल और कितनी खुली तीलियाँ चाहिए? क्यों?"}
@@ -51,7 +51,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
             "items": [
-              {"type": "figure", "desc": "teacher beside a blackboard with 35 shown as 3 bundles and a question mark", "text": "35; ?; 10 के 3 बंडल यानी ___ और ___"},
+              {"type": "figure", "desc": "teacher beside a blackboard with 35 shown as 3 bundles and a question mark", "text": "35 ? 10 के 3 बंडल यानी ___ और ___"},
               {"type": "bullet", "text": "बोर्ड पर 21 से 50 के बीच की कोई भी संख्या को चित्र में दिए गए बॉक्स पर बनाएँ। कुछ बच्चों को बुलाकर पूछें यह संख्या कितने 10 के बंडलों और कितनी खुली तीलियों से बन सकती है।"},
               {"type": "bullet", "text": "बाकी बच्चे यही अभ्यास अपनी कॉपी में पूरा करें।"},
               {"type": "bullet", "text": "39 में कितने 10 के बंडल और खुली तीलियाँ हैं? क्यों?"},
@@ -81,7 +81,7 @@
             "sections": []},
            {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
             "items": [
-              {"type": "figure", "desc": "box with a fill-in sentence", "text": "सही संख्या लिखिए -; 25 में ___ दस के बंडल यानी ___ और ___ खुली इकाइयाँ हैं। ___ और ___ मिलाकर 25 होते हैं।"},
+              {"type": "figure", "desc": "box with a fill-in sentence", "text": "सही संख्या लिखिए - 25 में ___ दस के बंडल यानी ___ और ___ खुली इकाइयाँ हैं। ___ और ___ मिलाकर 25 होते हैं।"},
               {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
             ],
             "sections": []}

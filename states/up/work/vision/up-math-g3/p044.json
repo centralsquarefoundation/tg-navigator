@@ -38,7 +38,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "teacher pointing at a board with a poster and sums; children reading below", "text": "3+0=3 / 3-0=3"},
+                {"type": "figure", "desc": "teacher pointing at a board with a poster and sums; children reading below", "text": "3+0=3 3-0=3"},
                 {"type": "bullet", "text": "मैं मेज पर कुछ कंकड रखूंगा।"},
                 {"type": "bullet", "text": "मैं अपने हाथ में तीन कंकड़ लूंगा और दूसरे हाथ में एक भी कंकड़ नहीं लूंगा।"},
                 {"type": "bullet", "text": "मैं बच्चों को अपने दोनों हाथ दिखाते हुए पूछूंगा कि मेरे हाथों में कितने-कितने कंकड़ हैं?"},
@@ -67,7 +67,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "green board with zero sums, teacher pointing", "text": "4 + 0 = ---? / 0 + 4 = ---? / 6 - 0 = ---? / 8 + 0 = ---?"},
+                {"type": "figure", "desc": "green board with zero sums, teacher pointing", "text": "4 + 0 = ---? 0 + 4 = ---? 6 - 0 = ---? 8 + 0 = ---?"},
                 {"type": "bullet", "text": "शिक्षक बोर्ड पर शून्य के साथ जोड़ व घटाव के कुछ सवाल लिखें।"},
                 {"type": "bullet", "text": "बारी-बारी से एक-एक छात्र को बुलाएं तथा बोर्ड पर सवाल हल कराएं।"},
                 {"type": "bullet", "text": "4 + 0 = ---?"},

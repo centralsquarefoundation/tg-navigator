@@ -66,7 +66,7 @@
             "items": [
               {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
               {"type": "figure", "desc": "question slip and part-whole bar model with parts 7 and 9", "text": "7 रंग थे। फिर 9 रंग और मिल गए, अब कुल कितने रंग हो गए? ? 7 9 7 रंग + 9 रंग = 16 रंग"},
-              {"type": "figure", "desc": "two bundles of number cards with 12 and 5 picked", "text": "10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?"}
+              {"type": "figure", "desc": "two bundles of number cards with 12 and 5 picked", "text": "10 12 20 → 12 1 5 9 → 5 12 - 5 = ?"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

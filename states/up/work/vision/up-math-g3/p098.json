@@ -51,7 +51,7 @@
               "number": null, "heading": null, "minutes": null,
               "items": [
                 {"type": "text", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें"},
-                {"type": "figure", "desc": "Arrows from a check icon to two groups, then an arrow to remedial plan", "text": "समूह A (50% से कम) / समूह B (50% से बराबर या ज्यादा) → रिमीडियल शिक्षण योजना"}
+                {"type": "figure", "desc": "Arrows from a check icon to two groups, then an arrow to remedial plan", "text": "समूह A (50% से कम) समूह B (50% से बराबर या ज्यादा) → रिमीडियल शिक्षण योजना"}
               ],
               "sections": []
             }
@@ -77,7 +77,7 @@
             {
               "number": null, "heading": null, "minutes": null,
               "items": [
-                {"type": "figure", "desc": "Lines from two groups joining into an arrow to a worksheet icon", "text": "समूह A / समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "figure", "desc": "Lines from two groups joining into an arrow to a worksheet icon", "text": "समूह A समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
                 {"type": "text", "text": "आप स्वयं करो"},
                 {"type": "text", "text": "अगले कालांश में"}
               ],

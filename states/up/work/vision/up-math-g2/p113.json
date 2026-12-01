@@ -29,7 +29,7 @@
                 {"type": "bullet", "text": "बच्चों को बताने को कहें कि स्कूल से आते समय उन्होंने कौन-कौन से और कितने वाहन देखें?"},
                 {"type": "bullet", "text": "बच्चों के साथ चर्चा करें कि वाहनों का वर्गीकरण कैसे किया जा सकता है। जैसे साइकिल, कार, मोटरसाइकिल, बस, ऑटो आदि के आधार पर।"},
                 {"type": "bullet", "text": "कितनी साइकिलें देखीं?"},
-                {"type": "bullet", "text": "कितनी कारें देखीं?"},
+                {"type": "bullet", "text": "कितनी कारे देखीं?"},
                 {"type": "bullet", "text": "कौन-सा वाहन आपको सबसे ज़्यादा दिखा? सबसे कम कौन-सा?"}
               ],
               "sections": []
@@ -62,7 +62,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "Teacher beside a green board with pictures of chips, toffee, chocolate and another sweet, each with an empty box", "text": "की संख्या, की संख्या, की संख्या, की संख्या"},
+                {"type": "figure", "desc": "Teacher beside a green board with pictures of chips, toffee, chocolate and another sweet, each with an empty box", "text": "की संख्या की संख्या की संख्या की संख्या"},
                 {"type": "bullet", "text": "बोर्ड पर एक तालिका बनाएँ, जो चॉकलेट, टॉफ़ी और चिप्स की संख्या दिखाए।"},
                 {"type": "bullet", "text": "कुछ बच्चों को बोर्ड पर बुलाकर संख्याएँ गिनने और उनकी तुलना करने के लिए कहें। बाकी बच्चे वही अभ्यास अपनी कॉपी में करेंगे।"},
                 {"type": "bullet", "text": "किसकी संख्या सबसे ज़्यादा है -चॉकलेट, टॉफ़ी या चिप्स?"},
@@ -102,7 +102,7 @@
             {
               "number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
               "items": [
-                {"type": "figure", "desc": "Table of boxes A, B, C, D with pencil counts and an empty answer box", "text": "बताओ, किस बॉक्स में सबसे ज्यादा पेंसिलें हैं? A 5, B 3, C 8, D 6"},
+                {"type": "figure", "desc": "Table of boxes A, B, C, D with pencil counts and an empty answer box", "text": "बताओ, किस बॉक्स में सबसे ज्यादा पेंसिलें हैं? A 5 B 3 C 8 D 6"},
                 {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
               ],
               "sections": []

@@ -30,7 +30,7 @@
               {"type": "bullet", "text": "गेंद की ओर इशारा करें और पूछें, ‘क्या यह गेंद गोल है? क्यों?’"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "A ball, a slice of cake and a ruler with speech-bubble labels", "text": "गोल वस्तु | नुकीली वस्तु | लंबी वस्तु"},
+              {"type": "figure", "desc": "A ball, a slice of cake and a ruler with speech-bubble labels", "text": "गोल वस्तु नुकीली वस्तु लंबी वस्तु"},
               {"type": "bullet", "text": "बच्चों को बताएँ कि आज हम कक्षा की अलग-अलग वस्तुओं को पहचानेंगे।"},
               {"type": "bullet", "text": "बच्चों को एक गेंद दिखाएँ और समझाएँ कि यह गोल वस्तु है।"},
               {"type": "bullet", "text": "बच्चों को एक बोतल दिखाएँ और समझाएँ कि यह लम्बी वस्तु है।"},
@@ -40,7 +40,7 @@
               {"type": "bullet", "text": "कक्षा में और कौन-सी वस्तु आपको गोल/लम्बी/नुकीली लगती है? क्यों?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
-              {"type": "figure", "desc": "Eraser, pen, ball, bottle and book above three baskets", "text": "गोल वस्तु | लंबी वस्तु | नुकीली वस्तु"},
+              {"type": "figure", "desc": "Eraser, pen, ball, bottle and book above three baskets", "text": "गोल वस्तु लंबी वस्तु नुकीली वस्तु"},
               {"type": "bullet", "text": "3-3 बच्चों के समूह बनाएँ।"},
               {"type": "bullet", "text": "प्रत्येक समूह को कक्षा में मिलने वाली विभिन्न वस्तुएँ दें (जैसे गेंद, डिब्बा)।"},
               {"type": "bullet", "text": "बच्चों से वस्तुओं को आकृतियों के आधार पर पहचानने को कहें।"},

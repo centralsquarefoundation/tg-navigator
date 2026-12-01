@@ -49,7 +49,7 @@
             {"type": "text", "text": "महीने और दिन के नाम (कैलेंडर के साथ) को घटनाओं से जोड़ते हुए उपयोग कर समझना"},
             {"type": "figure", "desc": "Two clocks with labelled hands, one showing 7 o'clock", "text": "बड़ी सुई छोटी सुई 7 बज रहे हैं क्योंकि बड़ी सुई 12 पर है और छोटी सुई 7 पर है।"},
             {"type": "text", "text": "घड़ी का उपयोग कर समय (घंटा) को समझना"},
-            {"type": "figure", "desc": "Play notes and coins of different values and a ₹50 note beside five matchstick bundles", "text": "₹ 10, ₹ 20, ₹ 50, ₹100, ₹ 500, ₹ 1, ₹ 2, ₹ 5, ₹ 10, ₹ 50"},
+            {"type": "figure", "desc": "Play notes and coins of different values and a ₹50 note beside five matchstick bundles", "text": "₹ 10 ₹ 20 ₹ 50 ₹100 ₹ 500 ₹ 1 ₹ 2 ₹ 5 ₹ 10 ₹ 50"},
             {"type": "text", "text": "100 रुपये तक सिक्कों और नोटों की पहचान और उपयोग को समझना"}
           ],
           "sections": []
@@ -57,7 +57,7 @@
         {
           "number": "2", "heading": null, "minutes": null,
           "items": [
-            {"type": "figure", "desc": "Flow: assessment worksheet and tracker splitting into groups A and B, leading to procedural fluency", "text": "आकलन : कार्यपत्रक मैंने सीख लिया आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+            {"type": "figure", "desc": "Flow: assessment worksheet and tracker splitting into groups A and B, leading to procedural fluency", "text": "आकलन : कार्यपत्रक मैंने सीख लिया आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
             {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
           ],
           "sections": []
@@ -87,7 +87,7 @@
               "items": [
                 {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
                 {"type": "figure", "desc": "Clock showing 4 o'clock with a speech bubble", "text": "कितने बज रहे हैं?"},
-                {"type": "figure", "desc": "Two ₹10 notes and two ₹2 coins shown as two bundles of ten matchsticks and four loose sticks equal to ₹24", "text": "₹ 10, ₹ 10, ₹24"}
+                {"type": "figure", "desc": "Two ₹10 notes and two ₹2 coins shown as two bundles of ten matchsticks and four loose sticks equal to ₹24", "text": "₹ 10 ₹ 10 ₹24"}
               ],
               "sections": []
             },
@@ -103,7 +103,7 @@
         {
           "number": "2", "heading": null, "minutes": null,
           "items": [
-            {"type": "figure", "desc": "Flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+            {"type": "figure", "desc": "Flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
             {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
           ],
           "sections": []

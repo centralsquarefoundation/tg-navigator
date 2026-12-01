@@ -52,7 +52,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
               "items": [
-                {"type": "figure", "desc": "two bundles of number cards with 6 and 7 picked", "text": "1 6 11 → 6; 1 7 9 → 7; 6 + 7 = ?"},
+                {"type": "figure", "desc": "two bundles of number cards with 6 and 7 picked", "text": "1 6 11 → 6 1 7 9 → 7 6 + 7 = ?"},
                 {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और उन्हें दो प्रकार के संख्या कार्डों (1-11 और 1-9) के बंडल दें।"},
                 {"type": "bullet", "text": "दोनों बच्चे एक-एक कार्ड उठाएँगे और कार्ड की दोनों संख्याओं का जोड़ करेंगे।"},
                 {"type": "bullet", "text": "इस प्रक्रिया को 7-8 बार दोहराएँ।"},

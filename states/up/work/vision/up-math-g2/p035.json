@@ -32,7 +32,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
             "items": [
-              {"type": "figure", "desc": "12 coloured blocks counted one by one, then in 2s and 3s", "text": "1 2 3 4 5 6 7 8 9 10 11 12; 2 4 6 8 10 12; 3 6 9 12"},
+              {"type": "figure", "desc": "12 coloured blocks counted one by one, then in 2s and 3s", "text": "1 2 3 4 5 6 7 8 9 10 11 12 2 4 6 8 10 12 3 6 9 12"},
               {"type": "bullet", "text": "मेज़ पर 12 ब्लॉक्स रखें और 12 ब्लॉक्स को पहले एक-एक करके गिनें।"},
               {"type": "bullet", "text": "फिर उन्हीं 12 ब्लॉक्स को पहले 2-2 के समूह में (2, 4, 6..), उसके बाद 3-3 के समूह में (3, 6, 9...)और अंत में 4-4 के समूह में (4, 8, 12...) गिनकर दिखाएँ।"},
               {"type": "bullet", "text": "समझाएँ कि एक-एक करके गिनने में समय लगता है।"},
@@ -43,7 +43,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
             "items": [
-              {"type": "figure", "desc": "number card 5 and bundles of 5 matchsticks", "text": "5; 5; 10; 15; 20; 25; 30; 30 तीलियाँ"},
+              {"type": "figure", "desc": "number card 5 and bundles of 5 matchsticks", "text": "5 5 10 15 20 25 30 30 तीलियाँ"},
               {"type": "bullet", "text": "3-3 बच्चों के समूह बनाएँ।"},
               {"type": "bullet", "text": "हर समूह को 30 तीलियाँ और 2, 3, 4, 5 के संख्या-कार्ड दें।"},
               {"type": "bullet", "text": "एक बच्चा कार्ड दिखाएगा, बाकी बच्चे उतनी तीलियों के बंडल बनाएँगे।"},
@@ -83,7 +83,7 @@
             "sections": []},
            {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
             "items": [
-              {"type": "figure", "desc": "box with two rows of 12 flowers", "text": "चित्र में दिए गए 24 फूलों से बनने वाले बंडलों की संख्या लिखिए -; 2-2 के बंडल; 3-3 के बंडल"},
+              {"type": "figure", "desc": "box with two rows of 12 flowers", "text": "चित्र में दिए गए 24 फूलों से बनने वाले बंडलों की संख्या लिखिए - 2-2 के बंडल 3-3 के बंडल"},
               {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
             ],
             "sections": []}

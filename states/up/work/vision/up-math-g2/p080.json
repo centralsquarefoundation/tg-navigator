@@ -38,7 +38,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "two number lines: 37 to 40 with jump +3 and 26 to 30 with jump +4, then 40 + 30 = 70, with a note box", "text": "37 + 26 | +3: 37 38 39 40 | +4: 26 27 28 29 30 | 40 + 30 = 70 | दोनों संख्याओं में 3 और 4 जोड़ा गया है, इसलिए 37 + 26 का उत्तर 70 से कम होगा।"},
+                {"type": "figure", "desc": "two number lines: 37 to 40 with jump +3 and 26 to 30 with jump +4, then 40 + 30 = 70, with a note box", "text": "37 + 26 +3 37 38 39 40 +4 26 27 28 29 30 40 + 30 = 70 दोनों संख्याओं में 3 और 4 जोड़ा गया है, इसलिए 37 + 26 का उत्तर 70 से कम होगा।"},
                 {"type": "bullet", "text": "जोड़ के प्रश्न देखकर उसका उत्तर किस संख्या के आसपास हो सकता है, यह अनुमान लगाएँगे। जोड़ में, योगफल हमेशा संख्याओं से बड़ा होता है।"},
                 {"type": "bullet", "text": "37 + 26 के उत्तर का अनुमान लगाने के लिए दोनों संख्याओं में सबसे कम कितना जोड़ें कि पूरी 10 –10 के समूह वाली संख्या बने।"},
                 {"type": "bullet", "text": "37 में 3 जोड़कर 40 होगा। इसी तरह 26 में 4 जोड़कर 30 होगा। 40 + 30 = 70।"},
@@ -50,7 +50,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
               "items": [
-                {"type": "figure", "desc": "speech bubble with estimation pairs and a column addition with tens and ones", "text": "अनुमान लगाने के बाद हल करें | 19 + 15 | 90 | 39 + 36 | 40 | 55 + 24 | 80 | दहाई इकाई | 1 | 3 9 | + 3 6 | 7 5 | 80 | 40"},
+                {"type": "figure", "desc": "speech bubble with estimation pairs and a column addition with tens and ones", "text": "अनुमान लगाने के बाद हल करें 19 + 15 90 39 + 36 40 55 + 24 80 दहाई इकाई 1 3 9 + 3 6 7 5 80 40"},
                 {"type": "bullet", "text": "बच्चों को 2 -2 के समूह में बैठाएँ और हर समूह को 10, 20, 30—के संख्या कार्ड दें।"},
                 {"type": "bullet", "text": "दो अंकों के जोड़ के प्रश्न बोर्ड पर लिखें।"},
                 {"type": "bullet", "text": "पहले अनुमान लगाने के लिए निर्देश दें कि उत्तर किस संख्या कार्ड के आसपास होगा।"},
@@ -62,7 +62,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "teacher at a green board with two sums and estimates", "text": "62 + 28 | 70 से अधिक | 33 + 24 | 60 से कम"},
+                {"type": "figure", "desc": "teacher at a green board with two sums and estimates", "text": "62 + 28 70 से अधिक 33 + 24 60 से कम"},
                 {"type": "bullet", "text": "बोर्ड पर जोड़ के प्रश्न लिखें। उसके पास 10, 20, 30 जैसी संख्याएँ लिखकर पूछें कि उत्तर, इनमें से किस संख्या से अधिक है या कम।"},
                 {"type": "bullet", "text": "2-3 बच्चों को बुलाएँ और पूछें कि योगफल उस संख्या से अधिक है या कम। बाकी बच्चे यही अभ्यास अपनी कॉपी में करें।"},
                 {"type": "bullet", "text": "23 + 14 का उत्तर 60 से अधिक होने वाला है या कम? समझाएँ।"},

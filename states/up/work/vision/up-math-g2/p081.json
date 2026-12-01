@@ -32,15 +32,15 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "column addition with regrouping in tens/ones place-value tables with bundle pictures", "text": "दहाई इकाई | 1 | 5 9 | + 3 7 | 9 6 | 99 तक की संख्याओं (चित्रों और प्रतीकों के साथ) के जोड़ (पुनर्समूहन –योगफल 99 तक) को समझना"},
-           {"type": "figure", "desc": "bundles of sticks and loose sticks added, with column sum", "text": "+ | दहाई इकाई | 2 4 | + 1 5 | 3 9 | 99 तक की संख्याओं को दहाई और इकाई में बाँट कर जोड़ (योगफल 99 तक) को समझना"},
-           {"type": "figure", "desc": "number lines rounding 37 to 40 and 26 to 30", "text": "37 + 26 | +3: 37 38 39 40 | +4: 26 27 28 29 30 | 40 + 30 = 70 | संख्याओं में 3 और 4 जोड़ा गया है, इसलिए 37 + 26 का उत्तर 70 से कम होगा। | 99 तक की संख्याओं का अनुमान के माध्यम से जोड़ (योगफल 99 तक) को समझना"}
+           {"type": "figure", "desc": "column addition with regrouping in tens/ones place-value tables with bundle pictures", "text": "दहाई इकाई 1 5 9 + 3 7 9 6 99 तक की संख्याओं (चित्रों और प्रतीकों के साथ) के जोड़ (पुनर्समूहन –योगफल 99 तक) को समझना"},
+           {"type": "figure", "desc": "bundles of sticks and loose sticks added, with column sum", "text": "+ दहाई इकाई 2 4 + 1 5 3 9 99 तक की संख्याओं को दहाई और इकाई में बाँट कर जोड़ (योगफल 99 तक) को समझना"},
+           {"type": "figure", "desc": "number lines rounding 37 to 40 and 26 to 30", "text": "37 + 26 +3 37 38 39 40 +4 26 27 28 29 30 40 + 30 = 70 संख्याओं में 3 और 4 जोड़ा गया है, इसलिए 37 + 26 का उत्तर 70 से कम होगा। 99 तक की संख्याओं का अनुमान के माध्यम से जोड़ (योगफल 99 तक) को समझना"}
          ],
          "sections": []},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
-           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural fluency", "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
          ],
          "sections": []},
@@ -63,8 +63,8 @@
             "items": [
               {"type": "text", "text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -"},
               {"type": "figure", "desc": "ten matchsticks equal one bundle", "text": "10 इकाई = 1 दहाई"},
-              {"type": "figure", "desc": "column addition in tens/ones table", "text": "हल करें - | दहाई इकाई | 3 3 | + 1 7"},
-              {"type": "figure", "desc": "bundles of sticks and loose sticks with speech bubble", "text": "हल करें: 23 + 34 | इकाई: - + - = ? | दहाई: - + - = ?"}
+              {"type": "figure", "desc": "column addition in tens/ones table", "text": "हल करें - दहाई इकाई 3 3 + 1 7"},
+              {"type": "figure", "desc": "bundles of sticks and loose sticks with speech bubble", "text": "हल करें: 23 + 34 इकाई: - + - = ? दहाई: - + - = ?"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,
@@ -73,7 +73,7 @@
          ]},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
-           {"type": "figure", "desc": "flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
          ],
          "sections": []},

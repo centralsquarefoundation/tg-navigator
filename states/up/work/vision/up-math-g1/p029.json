@@ -55,7 +55,7 @@
           "number": "2", "heading": null, "minutes": null,
           "items": [
             {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
-            {"type": "figure", "desc": "flow diagram from assessment tracker to two groups to procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+            {"type": "figure", "desc": "flow diagram from assessment tracker to two groups to procedural fluency", "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
             {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
           ],
           "sections": []

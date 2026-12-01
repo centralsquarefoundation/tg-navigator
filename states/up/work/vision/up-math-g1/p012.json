@@ -11,7 +11,7 @@
       "minutes": null,
       "items": [
         {"type": "text", "text": "एक शिक्षण उद्देश्य के लिए उपलब्ध सामग्री।"},
-        {"type": "figure", "desc": "Four icons joined by arrows, each above a thumbnail of a sample page from the guide or workbook.", "text": "शिक्षण योजना (संदर्शिका) → अभ्यास (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → *गणित खेल व रिमीडियल कार्य (संदर्शिका)"},
+        {"type": "figure", "desc": "Four icons joined by arrows, each above a thumbnail of a sample page from the guide or workbook.", "text": "शिक्षण योजना (संदर्शिका) → अभ्यास (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → ★गणित खेल व रिमीडियल कार्य (संदर्शिका)"},
         {"type": "text", "text": "x3 प्रत्येक सप्ताह के लिए तीन शिक्षण उद्देश्य"}
       ],
       "sections": [
@@ -20,7 +20,7 @@
           "heading": "दिवस 4 (खोजें और जानें)",
           "minutes": null,
           "items": [
-            {"type": "figure", "desc": "Three period icons, each above a thumbnail of a sample page.", "text": "कालांश 1: खोजें और जानें (पाठ्यपुस्तक में अभ्यास कार्य और परियोजना कार्य) | कालांश 2: प्रक्रियात्मक प्रवाह (कार्यपुस्तिका) | कालांश 3: रिक्त कालांश (रिक्त कालांश का उपयोग आवश्यकता अनुसार करें)"}
+            {"type": "figure", "desc": "Three period icons, each above a thumbnail of a sample page.", "text": "कालांश 1\nखोजें और जानें\n(पाठ्यपुस्तक में अभ्यास कार्य और परियोजना कार्य)\nकालांश 2\nप्रक्रियात्मक प्रवाह\n(कार्यपुस्तिका)\nकालांश 3\nरिक्त कालांश\n(रिक्त कालांश का उपयोग आवश्यकता अनुसार करें)"}
           ],
           "sections": []
         }

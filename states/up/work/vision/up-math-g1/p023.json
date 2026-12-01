@@ -31,7 +31,7 @@
               {"type": "bullet", "text": "अगर रास्ता ढलान वाला न होता, तो क्या ढोलक लुढ़क पाती? क्यों / क्यों नहीं?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "A ball rolling down a slope and a book sliding down a slope, with labels and speech bubbles", "text": "घुमावदार सतह | घुमावदार सतह वाली वस्तु लुढ़कती है। | सपाट सतह | सपाट सतह वाली वस्तु सरकती है।"},
+              {"type": "figure", "desc": "A ball rolling down a slope and a book sliding down a slope, with labels and speech bubbles", "text": "घुमावदार सतह घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सपाट सतह वाली वस्तु सरकती है।"},
               {"type": "bullet", "text": "कक्षा में एक सरल ढलान तैयार करें।"},
               {"type": "bullet", "text": "ढलान पर गेंद रखकर दिखाएँ कि वह लुढ़कती है। समझाएँ कि ‘इसके किनारे नहीं है। इसकी सतह/पृष्ठ, घुमावदार, गोल, वक्र है इसलिए लुढ़कती हैं।’"},
               {"type": "bullet", "text": "ढलान पर पुस्तक रखकर दिखाएँ कि वह सरकती है। समझाएँ कि ‘सपाट सतह वाली वस्तुएँ सरकती हैं।’"},
@@ -41,7 +41,7 @@
               {"type": "bullet", "text": "बोतल कभी लुढ़कती और कभी सरकती क्यों है? इसमें कौन-सी विशेषताएँ हैं?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
-              {"type": "figure", "desc": "A pencil box sliding down a slope with two speech bubbles", "text": "एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। | अनुमान लगाएँ"},
+              {"type": "figure", "desc": "A pencil box sliding down a slope with two speech bubbles", "text": "एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। अनुमान लगाएँ"},
               {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ।"},
               {"type": "bullet", "text": "प्रत्येक समूह को कक्षा के परिवेश में मिलने वाली कुछ वस्तुएँ दें।"},
               {"type": "bullet", "text": "एक बच्चा वस्तु दिखाएगा और दूसरा उसकी चाल (लुढ़कना/सरकना/दोनों) बताएगा। 5 बार बाद भूमिकाएँ बदलें।"},
@@ -50,7 +50,7 @@
               {"type": "bullet", "text": "क्या कोई वस्तु कभी लुढ़क भी सकती है और सरक भी? क्यों / कब?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10", "items": [
-              {"type": "figure", "desc": "A teacher beside a board with a three-column table showing a ball and a stick", "text": "वस्तु | लुढ़कती है /सरकती है | लुढ़कती भी है और सरकती भी"},
+              {"type": "figure", "desc": "A teacher beside a board with a three-column table showing a ball and a stick", "text": "वस्तु लुढ़कती है /सरकती है लुढ़कती भी है और सरकती भी"},
               {"type": "bullet", "text": "शिक्षक बोर्ड पर दिए गए कॉलम बनाएँ।"},
               {"type": "bullet", "text": "कुछ बच्चों को बुलाकर उनसे वस्तुओं की चाल (लुढ़कना/सरकना/दोनों) पहचानने को कहें।"},
               {"type": "bullet", "text": "बाकी बच्चे वही अभ्यास अपनी कॉपी में पूरा करेंगे।"},

@@ -30,8 +30,8 @@
  "groups": 15,
  "textcheck": {
   "checked": 3869,
-  "exact": 3599,
-  "close": 259,
+  "exact": 3602,
+  "close": 256,
   "mismatch": 11
  },
  "issues": [

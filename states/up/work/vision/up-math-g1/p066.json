@@ -34,7 +34,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "number 51 shown as five bundles of ten sticks and one loose stick; place-value box", "text": "51 | 51 | 51 | 5 दहाई यानी 50 | 1 इकाई"},
+               {"type": "figure", "desc": "number 51 shown as five bundles of ten sticks and one loose stick; place-value box", "text": "51 51 51 5 दहाई यानी 50 1 इकाई"},
                {"type": "bullet", "text": "51 से 99 तक की गिनती के लिए बोर्ड पर दिए गए चित्र जैसा ही चित्र बनाएँ। संख्या 51 के लिए बॉक्स में 5 दस के बंडल और 1 खुली तीली बनाएँ। इसी तरह 52 के लिए 5 दस के बंडल और 2 खुली तीलियाँ बनाएँ।"},
                {"type": "bullet", "text": "समझाएँ कि 1 दस का बंडल = 1 दहाई।"},
                {"type": "bullet", "text": "6 दस का बंडल = 6 दहाई यानी 60।"},
@@ -45,7 +45,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "number 87 shown as eight bundles of matchsticks and seven loose matchsticks", "text": "87 | 87 | 8 दहाई यानी 80 और 7 = 87"},
+               {"type": "figure", "desc": "number 87 shown as eight bundles of matchsticks and seven loose matchsticks", "text": "87 87 8 दहाई यानी 80 और 7 = 87"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और उन्हें संख्या कार्ड, दस के बंडल और तीलियाँ दें। एक बच्चा 51-99 तक का कोई भी संख्या कार्ड दिखाएगा।"},
                {"type": "bullet", "text": "दूसरा बच्चा उस संख्या को बंडल और तीलियों से दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।"},
                {"type": "bullet", "text": "3 बार के बाद भूमिकाएँ बदलें।"},
@@ -54,7 +54,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
              "items": [
-               {"type": "figure", "desc": "teacher beside a green board showing 63 with a question mark and three sticks", "text": "63 | ?"},
+               {"type": "figure", "desc": "teacher beside a green board showing 63 with a question mark and three sticks", "text": "63 ?"},
                {"type": "bullet", "text": "2-3 उदाहरण दें। बोर्ड पर 51 से 90 के बीच की कोई भी संख्या तीलियों और बंडलों के चित्र की तरह बनाएँ।"},
                {"type": "bullet", "text": "बच्चों से पूछें कि इस संख्या में कितनी दहाई या 10 के बंडल हैं और कितनी खुली इकाइयाँ हैं।"},
                {"type": "bullet", "text": "बच्चे इस संख्या के आगे गिनती करते हुए 99 तक गिनें। बीच-बीच में संख्या भी पूछें।"},
@@ -86,7 +86,7 @@
              "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "boxed question", "text": "संख्याओं को इकाई और दहाई में बाँटिए - | 97 , 56, 68, 82"},
+               {"type": "figure", "desc": "boxed question", "text": "संख्याओं को इकाई और दहाई में बाँटिए - 97 , 56, 68, 82"},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ],
              "sections": []}

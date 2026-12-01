@@ -45,9 +45,9 @@
           "number": "1", "heading": null, "minutes": null,
           "items": [
             {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-            {"type": "figure", "desc": "A table with a book on top, a bottle under it, a chair beside it and a bag further away, with speech-bubble labels.", "text": "किताब मेज़ के ऊपर रखी है। / कुर्सी मेज़ के पास रखी है। / बोतल मेज़ के नीचे रखी है। / बैग मेज़ से दूर रखा है। / दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
-            {"type": "figure", "desc": "Children with bottles and books placed behind/in front and to the left/right of them, with speech-bubble labels.", "text": "पीछे की ओर / आगे की ओर / दाईं ओर / बाईं ओर / दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
-            {"type": "figure", "desc": "A row of flowers with the red ones grouped, and stones ordered from big to small.", "text": "लाल रंग के फूलों का समूह / बड़े से छोटे का क्रम / वर्गीकरण और क्रम को समझना"}
+            {"type": "figure", "desc": "A table with a book on top, a bottle under it, a chair beside it and a bag further away, with speech-bubble labels.", "text": "किताब मेज़ के ऊपर रखी है। कुर्सी मेज़ के पास रखी है। बोतल मेज़ के नीचे रखी है। बैग मेज़ से दूर रखा है। दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
+            {"type": "figure", "desc": "Children with bottles and books placed behind/in front and to the left/right of them, with speech-bubble labels.", "text": "पीछे की ओर आगे की ओर दाई ओर बाई ओर दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
+            {"type": "figure", "desc": "A row of flowers with the red ones grouped, and stones ordered from big to small.", "text": "लाल रंग के फूलों का समूह बड़े से छोटे का क्रम वर्गीकरण और क्रम को समझना"}
           ],
           "sections": []
         },
@@ -55,7 +55,7 @@
           "number": "2", "heading": null, "minutes": null,
           "items": [
             {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
-            {"type": "figure", "desc": "Flow diagram: assessment tracker icon branching to two groups, then arrow to a dark label.", "text": "आकलन ट्रैकर / समूह A / समूह B / प्रक्रियात्मक प्रवाह"},
+            {"type": "figure", "desc": "Flow diagram: assessment tracker icon branching to two groups, then arrow to a dark label.", "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
             {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
           ],
           "sections": []
@@ -93,7 +93,7 @@
         {
           "number": "2", "heading": null, "minutes": null,
           "items": [
-            {"type": "figure", "desc": "Flow diagram: two groups joined by an arrow to a worksheet, then arrow to a dark label.", "text": "समूह A / समूह B / कार्यपत्रक / साप्ताहिक पुनरावृत्ति / प्रक्रियात्मक प्रवाह"},
+            {"type": "figure", "desc": "Flow diagram: two groups joined by an arrow to a worksheet, then arrow to a dark label.", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
             {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
           ],
           "sections": []

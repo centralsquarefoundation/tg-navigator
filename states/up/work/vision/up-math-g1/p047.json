@@ -52,7 +52,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
               "items": [
-                {"type": "figure", "desc": "two bundles of number cards (9 8 6 and 1 4 5) with 8 and 4 picked, forming a subtraction", "text": "9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?"},
+                {"type": "figure", "desc": "two bundles of number cards (9 8 6 and 1 4 5) with 8 and 4 picked, forming a subtraction", "text": "9 8 6 → 8 1 4 5 → 4 8 - 4 = ?"},
                 {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और दो तरह (6-9 व 1-5) के संख्या कार्ड के बंडल दें।"},
                 {"type": "bullet", "text": "दोनों बच्चे एक-एक कार्ड उठाएँ और बड़ी संख्या में से छोटी संख्या का घटाव मिलकर करें।"},
                 {"type": "bullet", "text": "इस प्रक्रिया को 7-8 बार दोहराएँ।"},

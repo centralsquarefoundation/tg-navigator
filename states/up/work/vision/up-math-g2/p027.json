@@ -32,7 +32,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "Two bead strings: the first marks 9, the second shows 7 jumps forward from 9 to 16", "text": "9 + 7; 7 कदम आगे; 7 जोड़ने हैं; 9; 16; 9 + 7 = 16"},
+               {"type": "figure", "desc": "Two bead strings: the first marks 9, the second shows 7 jumps forward from 9 to 16", "text": "9 + 7 7 कदम आगे 7 जोड़ने हैं 9 16 9 + 7 = 16"},
                {"type": "bullet", "text": "बोर्ड पर 9 + 7 = ? लिखें।"},
                {"type": "bullet", "text": "समझाएँ कि जोड़ में हम बड़ी संख्या (9) से शुरू करते हैं और दूसरी संख्या (7) बारी आगे गिनते हैं।"},
                {"type": "bullet", "text": "हम 9 से शुरू कर, 7 कदम आगे बढ़ेंगे। 9 से 7 कदम आगे 10, 11, 12, 13, 14, 15, 16 और रुकें। इस तरह हम 16 पर पहुँचे।"},
@@ -45,7 +45,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "Two number-card bundles (1, 6, 11 and 1, 7, 9) with cards 6 and 7 drawn out", "text": "1 6 11; 6; 1 7 9; 7; 6 + 7 = ?"},
+               {"type": "figure", "desc": "Two number-card bundles (1, 6, 11 and 1, 7, 9) with cards 6 and 7 drawn out", "text": "1 6 11 6 1 7 9 7 6 + 7 = ?"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और उन्हें दो प्रकार के संख्या कार्डो (1-11 और 1-9) के बंडल दें।"},
                {"type": "bullet", "text": "दोनों बच्चे एक-एक कार्ड उठाएँगे और कार्ड की दोनों संख्याओं का जोड़ करेंगे।"},
                {"type": "bullet", "text": "इस प्रक्रिया को 7-8 बार दोहराएँ।"},
@@ -54,7 +54,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
              "items": [
-               {"type": "figure", "desc": "A teacher beside a green board with four addition sums", "text": "10 + 4; 9 + 9; 9 + 2; 5 + 8"},
+               {"type": "figure", "desc": "A teacher beside a green board with four addition sums", "text": "10 + 4 9 + 9 9 + 2 5 + 8"},
                {"type": "bullet", "text": "शिक्षक बोर्ड पर जोड़ के कुछ प्रश्न लिखें। जैसे, 10 + 4, 9 + 2, 9 + 9 आदि।"},
                {"type": "bullet", "text": "कुछ बच्चों को बुलाकर बोर्ड पर उन प्रश्नों को हल करने को कहें।"},
                {"type": "bullet", "text": "बाकी बच्चे यही अभ्यास अपनी कॉपी में पूरा करें।"},
@@ -84,7 +84,7 @@
              ], "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "Boxed sum with an empty answer box", "text": "हल कीजिए -; 15 + 3 ="},
+               {"type": "figure", "desc": "Boxed sum with an empty answer box", "text": "हल कीजिए - 15 + 3 ="},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ], "sections": []}
           ]

@@ -66,7 +66,7 @@
             "items": [
               {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
               {"type": "figure", "desc": "pile of pebbles with addition prompts", "text": "जोड़ें : 4 और 3 जोड़ें : 2 और 1 जोड़ें : 6 और 2"},
-              {"type": "figure", "desc": "two bundles of number cards with 8 and 4 picked", "text": "9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?"}
+              {"type": "figure", "desc": "two bundles of number cards with 8 and 4 picked", "text": "9 8 6 → 8 1 4 5 → 4 8 - 4 = ?"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

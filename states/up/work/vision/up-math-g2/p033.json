@@ -32,7 +32,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
             "items": [
-              {"type": "figure", "desc": "number facts and a tree diagram for 17", "text": "4 + 3 = 7; 9 - 2 = 7; 17; 8 + 9; 19 - 2"},
+              {"type": "figure", "desc": "number facts and a tree diagram for 17", "text": "4 + 3 = 7 9 - 2 = 7 17 8 + 9 19 - 2"},
               {"type": "bullet", "text": "बोर्ड पर 4 + 3 = ? और 9 – 2 लिखें और बच्चों को हल करके समझाएँ कि जब हम संख्याओं को जोड़ते हैं, तो हमें एक बड़ी संख्या मिलती है, और जब हम संख्याओं को घटाते हैं, तो हमें छोटी संख्या मिलती है।"},
               {"type": "bullet", "text": "बोर्ड पर 17 लिखें और बच्चों को बताएँ कि हम किसी भी संख्या को दो संख्याएँ जोड़कर भी बना सकते हैं और दो संख्याएँ घटाकर भी दिखा सकते हैं।"},
               {"type": "bullet", "text": "17 को हम 8 + 9 और 19 – 2 जैसे संख्या तथ्यों से बना सकते हैं।"},
@@ -41,7 +41,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
             "items": [
-              {"type": "figure", "desc": "number card 18 with blank addition and subtraction facts", "text": "18; ____ + ____ = 18; ____ - ____ = 18"},
+              {"type": "figure", "desc": "number card 18 with blank addition and subtraction facts", "text": "18 ____ + ____ = 18 ____ - ____ = 18"},
               {"type": "bullet", "text": "बच्चे 3-3 के समूह में करेंगे।"},
               {"type": "bullet", "text": "पहला बच्चा एक संख्या कार्ड दिखाएगा। दूसरा बच्चा कोई भी दो संख्याएँ खोजेगा जिनका योग पहली संख्या जितना होगा। तीसरा बच्चा ऐसी दो संख्याएँ खोजेगा जिनका अंतर (घटाने का परिणाम) पहली संख्या जितना होगा।"},
               {"type": "bullet", "text": "हम एक संख्या को कितने तरीकों से बना सकते हैं? समझाएँ।"}
@@ -49,7 +49,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
             "items": [
-              {"type": "figure", "desc": "teacher beside a blackboard with fill-in number facts", "text": "5 + ____ = 15 = ____ – 5; 8 + ____ = 17 = ____ – 3"},
+              {"type": "figure", "desc": "teacher beside a blackboard with fill-in number facts", "text": "5 + ____ = 15 = ____ – 5 8 + ____ = 17 = ____ – 3"},
               {"type": "bullet", "text": "पाठ्यपुस्तक के पृष्ठ 70 में दिए मिलान कार्य करें।"},
               {"type": "bullet", "text": "प्रश्न 1 को शिक्षक बोर्ड पर करके दिखाएँ।"},
               {"type": "bullet", "text": "बाकी प्रश्न बच्चें स्वयं करें।"},
@@ -79,7 +79,7 @@
             "sections": []},
            {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
             "items": [
-              {"type": "figure", "desc": "box with a fill-in number fact", "text": "रिक्त स्थान को सही संख्या से पूरा कीजिए -; 9 + ____ = 12 = ____ - 3"},
+              {"type": "figure", "desc": "box with a fill-in number fact", "text": "रिक्त स्थान को सही संख्या से पूरा कीजिए - 9 + ____ = 12 = ____ - 3"},
               {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
             ],
             "sections": []}

@@ -33,8 +33,8 @@
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
            {"type": "figure", "desc": "table with a book on it, chair beside it, bottle under it and a bag away from it, with four small speech bubbles", "text": "दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
-           {"type": "figure", "desc": "children with bottles in front and behind, and books on left and right, with speech bubbles", "text": "पीछे की ओर | आगे की ओर | दाईं ओर | बाईं ओर | दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
-           {"type": "figure", "desc": "row of flowers, a group of red flowers, and stones arranged from big to small", "text": "लाल रंग के फूलों का समूह | बड़े से छोटे का क्रम | वर्गीकरण और क्रम को समझना"}
+           {"type": "figure", "desc": "children with bottles in front and behind, and books on left and right, with speech bubbles", "text": "पीछे की ओर आगे की ओर दाई ओर बाई ओर दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
+           {"type": "figure", "desc": "row of flowers, a group of red flowers, and stones arranged from big to small", "text": "लाल रंग के फूलों का समूह बड़े से छोटे का क्रम वर्गीकरण और क्रम को समझना"}
          ],
          "sections": []},
         {"number": "2", "heading": null, "minutes": null,

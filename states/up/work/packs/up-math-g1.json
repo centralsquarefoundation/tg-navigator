@@ -308,7 +308,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "किताब मेज़ के ऊपर रखी है। | कुर्सी मेज़ के पास रखी है। | बोतल मेज़ के नीचे रखी है। | बैग मेज़ से दूर रखा है।",
+         "text": "किताब मेज़ के ऊपर रखी है। कुर्सी मेज़ के पास रखी है। बोतल मेज़ के नीचे रखी है। बैग मेज़ से दूर रखा है।",
          "desc": "A table with a book on top and a bottle below, a chair beside it and a bag further away, with speech-bubble labels"
         },
         {
@@ -571,7 +571,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "पीछे की ओर | आगे की ओर | दाईं ओर | बाईं ओर",
+         "text": "पीछे की ओर आगे की ओर दाई ओर बाई ओर",
          "desc": "A child with a bottle behind and in front; a child with books on the right and left side, with speech-bubble labels"
         },
         {
@@ -584,7 +584,7 @@
         },
         {
          "type": "bullet",
-         "text": "बच्चों को एक किताब दिखाएँ और उसे अपनी दाईं और बाईं ओर रखकर समझाएँ कि दायां और बायां कैसे पहचानते हैं।"
+         "text": "बच्चों को एक किताब दिखाएँ और उसे अपनी दाई और बाई ओर रखकर समझाएँ कि दायां और बायां कैसे पहचानते हैं।"
         },
         {
          "type": "bullet",
@@ -608,7 +608,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "पेंसिल को दाईं ओर रखो।",
+         "text": "पेंसिल को दाई ओर रखो।",
          "desc": "A boy with a pencil on his right side and a speech bubble"
         },
         {
@@ -826,7 +826,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "लाल रंग के फूलों का समूह | बड़े से छोटे का क्रम",
+         "text": "लाल रंग के फूलों का समूह बड़े से छोटे का क्रम",
          "desc": "A row of mixed flowers; three red flowers grouped; stones arranged from big to small"
         },
         {
@@ -859,7 +859,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ। | रंग | आकार",
+         "text": "रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ। रंग आकार",
          "desc": "Scale, pencil, ball of wool, clock and book beside a two-column table",
          "flags": [
           {
@@ -1125,12 +1125,12 @@
       },
       {
        "type": "figure",
-       "text": "पीछे की ओर | आगे की ओर | दाईं ओर | बाईं ओर | दाएं-बाएं और आगे-पीछे की अवधारणा को समझना",
+       "text": "पीछे की ओर आगे की ओर दाई ओर बाई ओर दाएं-बाएं और आगे-पीछे की अवधारणा को समझना",
        "desc": "children with bottles in front and behind, and books on left and right, with speech bubbles"
       },
       {
        "type": "figure",
-       "text": "लाल रंग के फूलों का समूह | बड़े से छोटे का क्रम | वर्गीकरण और क्रम को समझना",
+       "text": "लाल रंग के फूलों का समूह बड़े से छोटे का क्रम वर्गीकरण और क्रम को समझना",
        "desc": "row of flowers, a group of red flowers, and stones arranged from big to small"
       }
      ],
@@ -1541,7 +1541,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "क्या सभी किताबों के लिए एक-एक पेंसिलें हैं? | हाँ | नहीं",
+         "text": "क्या सभी किताबों के लिए एक-एक पेंसिलें हैं? हाँ नहीं",
          "desc": "Four pencils above four red books joined by dotted lines, with tick boxes"
         },
         {
@@ -1636,7 +1636,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "घुमावदार सतह | घुमावदार सतह वाली वस्तु लुढ़कती है। | सपाट सतह | सपाट सतह वाली वस्तु सरकती है।",
+         "text": "घुमावदार सतह घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सपाट सतह वाली वस्तु सरकती है।",
          "desc": "A ball rolling down a slope and a book sliding down a slope, with labels and speech bubbles",
          "flags": [
           {
@@ -1684,7 +1684,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। | अनुमान लगाएँ",
+         "text": "एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। अनुमान लगाएँ",
          "desc": "A pencil box sliding down a slope with two speech bubbles",
          "flags": [
           {
@@ -1728,7 +1728,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "वस्तु | लुढ़कती है /सरकती है | लुढ़कती भी है और सरकती भी",
+         "text": "वस्तु लुढ़कती है /सरकती है लुढ़कती भी है और सरकती भी",
          "desc": "A teacher beside a board with a three-column table showing a ball and a stick",
          "flags": [
           {
@@ -1934,7 +1934,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "गोल वस्तु | नुकीली वस्तु | लंबी वस्तु",
+         "text": "गोल वस्तु नुकीली वस्तु लंबी वस्तु",
          "desc": "A ball, a slice of cake and a ruler with speech-bubble labels"
         },
         {
@@ -1982,7 +1982,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "गोल वस्तु | लंबी वस्तु | नुकीली वस्तु",
+         "text": "गोल वस्तु लंबी वस्तु नुकीली वस्तु",
          "desc": "Eraser, pen, ball, bottle and book above three baskets"
         },
         {
@@ -2250,17 +2250,24 @@
       },
       {
        "type": "figure",
-       "text": "एक बोतल बिना ढक्कन रह गई | एक-एक की संगति को समझना",
+       "text": "एक बोतल बिना ढक्कन रह गई एक-एक की संगति को समझना",
        "desc": "bottles matched with caps by dotted lines; one bottle circled without a cap"
       },
       {
        "type": "figure",
-       "text": "घुमावदार सतह | सपाट सतह | पृष्ठ के प्रकार (वक्र और समतल) को समझना",
-       "desc": "a ball rolling down a slope and a book sliding down a slope, with small speech bubbles"
+       "text": "घुमावदार सतह घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सपाट सतह वाली वस्तु सरकती है। पृष्ठ के प्रकार (वक्र और समतल) को समझना",
+       "desc": "a ball rolling down a slope and a book sliding down a slope, with small speech bubbles",
+       "flags": [
+        {
+         "field": "text",
+         "textlayer_ratio": 0.84,
+         "textlayer": "घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सरकती है। पृष्ठ के प्रकार (वक्र और समतल) को समझना"
+        }
+       ]
       },
       {
        "type": "figure",
-       "text": "लम्बी वस्तु | गोल वस्तु | नुकीली वस्तु | वस्तुओं की भौतिक आकृति, गुणधर्म और पृष्ठों (सरकना, लुढ़कना आदि) को समझना",
+       "text": "लम्बी वस्तु गोल वस्तु नुकीली वस्तु वस्तुओं की भौतिक आकृति, गुणधर्म और पृष्ठों (सरकना, लुढ़कना आदि) को समझना",
        "desc": "a ruler, a ball and a slice of cake with speech bubbles"
       }
      ],
@@ -2320,8 +2327,8 @@
    ],
    "textcheck": {
     "checked": 8,
-    "exact": 6,
-    "mismatch": 1,
+    "exact": 5,
+    "mismatch": 2,
     "close": 1
    }
   },
@@ -2359,7 +2366,7 @@
         },
         {
          "type": "figure",
-         "text": "गोल वस्तु | लम्बी वस्तु | नुकीली वस्तु",
+         "text": "गोल वस्तु लम्बी वस्तु नुकीली वस्तु",
          "desc": "eraser, pencil, ball and book above three baskets"
         }
        ],
@@ -2495,7 +2502,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "6 → 6 | 1 2 3 4 5 6",
+         "text": "6 → 6 1 2 3 4 5 6",
          "desc": "Number card 6 with an arrow to a tracing box of 6, and six counters numbered 1 to 6",
          "flags": [
           {
@@ -2541,7 +2548,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "7 | 1 2 3 4 5 6 7 | 7",
+         "text": "7 1 2 3 4 5 6 7 → 7",
          "desc": "Circled 7, seven counters numbered 1 to 7 with an arrow to a box with a dotted 7",
          "flags": [
           {
@@ -2917,10 +2924,7 @@
         },
         {
          "type": "bullet",
-         "text": "1-9 के संख्या कार्ड क्रम में रखें। पहला समूह कोई एक स्थान बोलेगा और दूसरा समूह उसका संख्या कार्ड दिखाएगा। 3 बारी के बाद समूह भूमिका बदलेंगे।",
-         "textlayer": {
-          "text": "1-9 के संख्या कार्ड क्रम मे रखें। पहला समूह कोई एक स्थान बोलेगा और दूसरा समूह उसका संख्या कार्ड दिखाएगा। 3 बारी के बाद समूह भूमिका बदलेंगे।"
-         }
+         "text": "1-9 के संख्या कार्ड क्रम मे रखें। पहला समूह कोई एक स्थान बोलेगा और दूसरा समूह उसका संख्या कार्ड दिखाएगा। 3 बारी के बाद समूह भूमिका बदलेंगे।"
         }
        ],
        "sections": [],
@@ -2984,8 +2988,8 @@
    "uncertain": [],
    "textcheck": {
     "checked": 48,
-    "exact": 34,
-    "close": 12,
+    "exact": 35,
+    "close": 11,
     "mismatch": 2
    }
   },
@@ -3372,7 +3376,7 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह",
        "desc": "flow diagram from assessment tracker to two groups to procedural fluency",
        "flags": [
         {
@@ -4492,7 +4496,7 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह",
        "desc": "flow diagram from assessment tracker to two groups to procedural fluency"
       },
       {
@@ -4636,7 +4640,7 @@
    "column": 1,
    "keys_evidence": "calendar badge 'सप्ताह 14' / 'दिवस 1'",
    "intro": [
-    "10 के समूह में गिनती (टेन फ्रेम) को समझना",
+    "10 के समहू में गिनती (टेन फ्रेम) को समझना",
     "संसाधन : कंकड़, 10 फ्रेम, तीलियाँ बोर्ड, चॉक।",
     "नए शब्द : दस, 10 फ्रेम।",
     "आवश्यक पूर्व ज्ञान : 0 से 9 तक के अंकों की मात्रात्मक समझ।",
@@ -4891,8 +4895,8 @@
    ],
    "textcheck": {
     "checked": 47,
-    "close": 5,
-    "exact": 41,
+    "exact": 42,
+    "close": 4,
     "mismatch": 1
    }
   },
@@ -5595,12 +5599,12 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह",
        "desc": "flow: assessment tracker splits into groups A and B, both leading to procedural fluency",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.66,
+         "textlayer_ratio": 0.68,
          "textlayer": "आकलन ट्रैकर समूह A समूह B"
         }
        ]
@@ -5704,12 +5708,12 @@
      "items": [
       {
        "type": "figure",
-       "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह",
+       "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह",
        "desc": "flow: groups A and B lead to worksheet / weekly revision, then to procedural fluency",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.79,
+         "textlayer_ratio": 0.81,
          "textlayer": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति"
         }
        ]
@@ -5815,12 +5819,12 @@
        "items": [
         {
          "type": "figure",
-         "text": "11 → 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11",
+         "text": "11 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11",
          "desc": "number cards 11 and 20 joined by an arrow; numbers 11 to 20 written forward and 20 to 11 backward with arrows",
          "flags": [
           {
            "field": "text",
-           "textlayer_ratio": 0.16,
+           "textlayer_ratio": 0.17,
            "textlayer": "12, 11"
           }
          ]
@@ -6760,12 +6764,12 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह",
        "desc": "flow: assessment tracker splits into groups A and B, both leading to procedural fluency",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.66,
+         "textlayer_ratio": 0.68,
          "textlayer": "आकलन ट्रैकर समूह A समूह B"
         }
        ]
@@ -6862,12 +6866,12 @@
      "items": [
       {
        "type": "figure",
-       "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह",
+       "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह",
        "desc": "flow: groups A and B lead to worksheet / weekly revision, then to procedural fluency",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.79,
+         "textlayer_ratio": 0.81,
          "textlayer": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति"
         }
        ]
@@ -7609,7 +7613,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?",
+         "text": "9 8 6 → 8 1 4 5 → 4 8 - 4 = ?",
          "desc": "two bundles of number cards (9 8 6 and 1 4 5) with 8 and 4 picked, forming a subtraction",
          "flags": [
           {
@@ -8027,7 +8031,7 @@
         },
         {
          "type": "figure",
-         "text": "9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?",
+         "text": "9 8 6 → 8 1 4 5 → 4 8 - 4 = ?",
          "desc": "two bundles of number cards with 8 and 4 picked",
          "flags": [
           {
@@ -8222,7 +8226,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "1 6 11 → 6; 1 7 9 → 7; 6 + 7 = ?",
+         "text": "1 6 11 → 6 1 7 9 → 7 6 + 7 = ?",
          "desc": "two bundles of number cards with 6 and 7 picked",
          "flags": [
           {
@@ -8801,7 +8805,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?",
+         "text": "10 12 20 → 12 1 5 9 → 5 12 - 5 = ?",
          "desc": "two bundles of number cards with 12 and 5 picked",
          "flags": [
           {
@@ -9223,7 +9227,7 @@
         },
         {
          "type": "figure",
-         "text": "10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?",
+         "text": "10 12 20 → 12 1 5 9 → 5 12 - 5 = ?",
          "desc": "two bundles of number cards with 12 and 5 picked",
          "flags": [
           {
@@ -9393,12 +9397,12 @@
        "items": [
         {
          "type": "figure",
-         "text": "7 गेंदें थीं। फिर 3 गेंदें गुम हो गई, अब कितनी गेंदें बचीं? 7 ? 7 गेंदें - 3 गेंदें = 4 गेंदें",
+         "text": "7 गेंदें थीं। फिर 3 गेंदें गुम हो गई, अब कितनी गेंदें बचीं? 7 ? 7 गेंदें - 3 गेंदें = 4 गेदें",
          "desc": "question slip and part-whole bar model with total 7",
          "flags": [
           {
            "field": "text",
-           "textlayer_ratio": 0.63,
+           "textlayer_ratio": 0.64,
            "textlayer": "7 गेंदें थीं। फिर 3 गईं। अब कितनी गेंदें शेष बचीं?"
           }
          ]
@@ -10236,7 +10240,7 @@
       },
       {
        "type": "figure",
-       "text": "19 किताबें थीं | 19 | 4 किताबें दे दीं, अब कितनी बचीं ? | 19 | 4 | ? | 19 किताबें - 4 किताबें = 15 किताबें",
+       "text": "19 किताबें थीं 19 4 किताबें दे दीं, अब कितनी बचीं ? 19 4 ? 19 किताबें - 4 किताबें = 15 किताबें",
        "desc": "speech bubbles with bar model: 19 split into 4 and ?"
       },
       {
@@ -10245,7 +10249,7 @@
       },
       {
        "type": "figure",
-       "text": "पहले | फिर | अभी | 2 + 3 = 5 | पहले | फिर | अभी | 5 - 3 = 2",
+       "text": "पहले फिर अभी 2 + 3 = 5 पहले फिर अभी 5 - 3 = 2",
        "desc": "matchstick bundles showing पहले, फिर, अभी for addition and subtraction",
        "flags": [
         {
@@ -10261,7 +10265,7 @@
       },
       {
        "type": "figure",
-       "text": "4 + 3 = 7 | 9 - 2 = 7 | 17 | 8 + 9 | 19 - 2",
+       "text": "4 + 3 = 7 9 - 2 = 7 17 8 + 9 19 - 2",
        "desc": "equations and number tree: 17 branching to 8 + 9 and 19 - 2",
        "flags": [
         {
@@ -10364,7 +10368,7 @@
         },
         {
          "type": "figure",
-         "text": "7 गेंदें थी | 4 गेंदें गुम हो गईं, अब कितनी बचीं ? | 7 | 7 | ?",
+         "text": "7 गेंदें थी 4 गेंदें गुम हो गईं, अब कितनी बचीं ? 7 7 ?",
          "desc": "speech bubble and bar model: 7 split into a box and ?",
          "textlayer": {
           "text": "7 गेंदें थ ी 4 गेंदें गुम हो गईं, अब कितनी बचीं?"
@@ -10372,7 +10376,7 @@
         },
         {
          "type": "figure",
-         "text": "6 + 3 = 9 | 9 - 3 = ? | +3 | 6 | 9 | -3",
+         "text": "6 + 3 = 9 9 - 3 = ? +3 6 9 -3",
          "desc": "ten-frame strip with 6 + 3 shaded and number arrows between 6 and 9",
          "flags": [
           {
@@ -10513,7 +10517,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "अमानक वस्तुओं से लम्बाई मापना | ब्लैकबोर्ड = 5 बित्ता | टेबल = 4 बित्ता | टेबल = 36 उँगलियाँ",
+         "text": "अमानक वस्तुओं से लम्बाई मापना ब्लैकबोर्ड = 5 बित्ता टेबल = 4 बित्ता टेबल = 36 उँगलियाँ",
          "desc": "hands measuring a blackboard and a table in hand-spans and fingers",
          "textlayer": {
           "text": "अमानक वस्तुओं से लम्बाई मापना ब्लैकबोर्ड = 5 बित्ता टेबल = 4 बित्ता टेबल = 36 उँगलियों"
@@ -10556,7 +10560,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "खिड़की =___बित्ता | वस्तु | लंबाई माप | डेस्क | खिड़की | ब्लैक बोर्ड | नोटबुक | अलमारी",
+         "text": "खिड़की =___बित्ता वस्तु लंबाई माप डेस्क खिड़की ब्लैक बोर्ड नोटबुक अलमारी",
          "desc": "window measured with hand-spans and a two-column table of objects",
          "textlayer": {
           "text": "खिड़की = बित्ता वस्तु लंबाई माप डेस्क ब्लैक बोर्ड नोटबुक अलमारी"
@@ -10799,7 +10803,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "अमानक वस्तुओं से लंबाई मापना | खिड़की से दरवाज़े तक की दूरी = 3 बाहु | खिड़की से दरवाज़े तक की दूरी = 5 कदम",
+         "text": "अमानक वस्तुओं से लंबाई मापना खिड़की से दरवाज़े तक की दूरी = 3 बाहु खिड़की से दरवाज़े तक की दूरी = 5 कदम",
          "desc": "distance from window to a brick wall measured with arms and with footsteps"
         },
         {
@@ -10836,7 +10840,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "दरवाजा =___कदम | वस्तु | लंबाई माप | दीवार | ब्लैक बोर्ड | दरवाजा | अलमारी",
+         "text": "दरवाजा =___कदम वस्तु लंबाई माप दीवार ब्लैक बोर्ड दरवाजा अलमारी",
          "desc": "door measured in footsteps and a two-column table of objects",
          "textlayer": {
           "text": "दरवाजा = कदम वस्तु लंबाई माप दीवार ब्लैक बोर्ड अलमारी"
@@ -10875,7 +10879,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "दीवार की लम्बाई ____बाहु/कदम है। | फर्श से चित्र की ऊँचाई ____बाहु/कदम है। | खिड़की की लम्बाई ____ बाहु/कदम है।",
+         "text": "दीवार की लम्बाई ____बाहु/कदम है। फर्श से चित्र की ऊँचाई ____बाहु/कदम है। खिड़की की लम्बाई ____ बाहु/कदम है।",
          "desc": "teacher beside a green board with fill-in sentences",
          "textlayer": {
           "text": "दीवार की लम्बाई बाहु/कदम है। फर्श से चित्र की ऊँचाई बाहु/कदम है। खिड़की की लम्बाई बाहु/कदम है।"
@@ -11080,7 +11084,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "हल्का: कम वजन | भारी: अधिक वजन",
+         "text": "हल्का: कम वजन भारी: अधिक वजन",
          "desc": "one hand holding a pencil box (higher) and one holding a bottle (lower)",
          "textlayer": {
           "text": "हल्काः कम वजन भारीः अधिक वजन"
@@ -11132,7 +11136,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?",
+         "text": "कौन-सी वस्तु सबसे हल्की है? कौन-सी वस्तु सबसे भारी है?",
          "desc": "speech bubbles above a bottle, pencil, school bag and lunch box",
          "flags": [
           {
@@ -11282,7 +11286,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "बताइए कि इन वस्तुओं में से कौन-सी वस्तु चम्मच से हल्की होगी- | झाड़ु, मेज़, फ़ोन, जूता, माचिस की तीली, सेब",
+         "text": "बताइए कि इन वस्तुओं में से कौन-सी वस्तु चम्मच से हल्की होगी- झाड़ु, मेज़, फ़ोन, जूता, माचिस की तीली, सेब",
          "desc": "boxed question",
          "textlayer": {
           "text": "बताइए कि इन वस्तुओं में से कौन-सी वस्तु चम्मच से हल्की होगी- झाडू, मेज़, फ़ोन, जूता, माचिस की तीली, सेब"
@@ -11414,7 +11418,7 @@
       },
       {
        "type": "figure",
-       "text": "अमानक वस्तुओं से लम्बा मापना | ब्लैकबोर्ड = 5 बित्ता | टेबल = 4 बित्ता | टेबल = 36 उँगलियों",
+       "text": "अमानक वस्तुओं से लम्बा मापना ब्लैकबोर्ड = 5 बित्ता टेबल = 4 बित्ता टेबल = 36 उँगलियों",
        "desc": "hands measuring a blackboard and a table in hand-spans and fingers",
        "textlayer": {
         "text": "अमानक वस्तुओं से लम्बा￿ मापना ब्लैकबोर्ड = 5 बित्ता टेबल = 4 बित्ता टेबल = 36 उँगलियों"
@@ -11426,7 +11430,7 @@
       },
       {
        "type": "figure",
-       "text": "खिड़की से दरवाज़े तक की दूरी = 3 बाहु | खिड़की से दरवाज़े तक की दूरी = 5 कदम",
+       "text": "खिड़की से दरवाज़े तक की दूरी = 3 बाहु खिड़की से दरवाज़े तक की दूरी = 5 कदम",
        "desc": "distance from window to brick wall measured with arms and footsteps"
       },
       {
@@ -11435,7 +11439,7 @@
       },
       {
        "type": "figure",
-       "text": "हल्का: कम वजन | भारी: अधिक वजन",
+       "text": "हल्का: कम वजन भारी: अधिक वजन",
        "desc": "one hand holding a pencil box and one holding a bottle",
        "textlayer": {
         "text": "हल्काः कम वजन भारीः अधिक वजन"
@@ -11536,7 +11540,7 @@
         },
         {
          "type": "figure",
-         "text": "दरवाजा =___कदम | वस्तु | लम्बाई माप | दीवार | ब्लैकबोर्ड | दरवाजा | अलमारी",
+         "text": "दरवाजा =___कदम वस्तु लम्बाई माप दीवार ब्लैकबोर्ड दरवाजा अलमारी",
          "desc": "door measured in footsteps and a two-column table of objects",
          "textlayer": {
           "text": "दरवाजा = कदम वस्तु लम्बाई माप दीवार ब्लैकबोर्ड अलमारी"
@@ -11544,7 +11548,7 @@
         },
         {
          "type": "figure",
-         "text": "कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?",
+         "text": "कौन-सी वस्तु सबसे हल्की है? कौन-सी वस्तु सबसे भारी है?",
          "desc": "speech bubbles above a bottle, pencil, school bag and lunch box"
         }
        ],
@@ -11712,7 +11716,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "धारिता | इकाई | परिणाम | 1 बोतल = 6 छोटे कप",
+         "text": "धारिता इकाई परिणाम 1 बोतल = 6 छोटे कप",
          "desc": "bottle, glasses, mug and cup; bottle filling six cups; empty table with three columns"
         },
         {
@@ -11751,7 +11755,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "=__कटोरी | =__कटोरी | =__कटोरी | =__कटोरी | ←कटोरी",
+         "text": "=__कटोरी =__कटोरी =__कटोरी =__कटोरी ←कटोरी",
          "desc": "teacher beside a green board with pictures of pot, bucket, mug, bottle and a bowl",
          "flags": [
           {
@@ -11956,7 +11960,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "21 | 21 | 21 | 2 दहाई यानी 20 | 1 इकाई",
+         "text": "21 21 21 2 दहाई यानी 20 1 इकाई",
          "desc": "number 21 shown as two bundles of ten sticks and one loose stick; place-value box",
          "flags": [
           {
@@ -12007,7 +12011,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "36 | 36 | 3 दहाई यानी 30 और 6 = 36",
+         "text": "36 36 3 दहाई यानी 30 और 6 = 36",
          "desc": "number 36 shown as three bundles of matchsticks and six loose matchsticks"
         },
         {
@@ -12016,10 +12020,7 @@
         },
         {
          "type": "bullet",
-         "text": "एक बच्चा 21-50 तक का कोई भी संख्या कार्ड दिखाएगा। दूसरा बच्चा उस संख्या को बंडल और तीलियाँ का उपयोग करके दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।",
-         "textlayer": {
-          "text": "एक बच्चा 21-50 तक का कोई भी संख्या कार्ड दिखाएगा। दूसरा बच्चा उस संख्या को बंडल और तीलियों का उपयोग करके दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।"
-         }
+         "text": "एक बच्चा 21-50 तक का कोई भी संख्या कार्ड दिखाएगा। दूसरा बच्चा उस संख्या को बंडल और तीलियों का उपयोग करके दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।"
         },
         {
          "type": "bullet",
@@ -12043,7 +12044,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "29 | ?",
+         "text": "29 ?",
          "desc": "teacher beside a green board showing 29 as two bundles and a question mark"
         },
         {
@@ -12141,7 +12142,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "संख्याओं को इकाई और दहाई में बाँटिए - | 24 , 47, 43, 35",
+         "text": "संख्याओं को इकाई और दहाई में बाँटिए - 24 , 47, 43, 35",
          "desc": "boxed question"
         },
         {
@@ -12166,8 +12167,8 @@
    ],
    "textcheck": {
     "checked": 44,
-    "exact": 34,
-    "close": 8,
+    "exact": 35,
+    "close": 7,
     "mismatch": 2
    }
   },
@@ -12233,7 +12234,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "51 | 51 | 51 | 5 दहाई यानी 50 | 1 इकाई",
+         "text": "51 51 51 5 दहाई यानी 50 1 इकाई",
          "desc": "number 51 shown as five bundles of ten sticks and one loose stick; place-value box",
          "flags": [
           {
@@ -12280,7 +12281,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "87 | 87 | 8 दहाई यानी 80 और 7 = 87",
+         "text": "87 87 8 दहाई यानी 80 और 7 = 87",
          "desc": "number 87 shown as eight bundles of matchsticks and seven loose matchsticks"
         },
         {
@@ -12309,7 +12310,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "63 | ?",
+         "text": "63 ?",
          "desc": "teacher beside a green board showing 63 with a question mark and three sticks"
         },
         {
@@ -12408,7 +12409,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "संख्याओं को इकाई और दहाई में बाँटिए - | 97 , 56, 68, 82",
+         "text": "संख्याओं को इकाई और दहाई में बाँटिए - 97 , 56, 68, 82",
          "desc": "boxed question"
         },
         {
@@ -12533,17 +12534,17 @@
       },
       {
        "type": "figure",
-       "text": "एक कटोरी = 4 कप; गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना",
+       "text": "एक कटोरी = 4 कप गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना",
        "desc": "a bowl filled from cups; one bowl equals four cups"
       },
       {
        "type": "figure",
-       "text": "21; 21; 2 दहाई यानी 20 | 1 इकाई; 21 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना",
+       "text": "21 21 2 दहाई यानी 20 1 इकाई 21 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना",
        "desc": "number card 21 with 2 bundles and 1 stick, and place-value table"
       },
       {
        "type": "figure",
-       "text": "51; 51; 5 दहाई यानी 50 | 1 इकाई; 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना",
+       "text": "51 51 5 दहाई यानी 50 1 इकाई 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना",
        "desc": "number card 51 with 5 bundles and 1 stick, and place-value table"
       }
      ],
@@ -12635,12 +12636,12 @@
         },
         {
          "type": "figure",
-         "text": "धारिता | इकाई | परिणाम; 1 बोतल = 6 छोटे कप",
+         "text": "धारिता इकाई परिणाम 1 बोतल = 6 छोटे कप",
          "desc": "a bottle poured into small cups, with a blank table"
         },
         {
          "type": "figure",
-         "text": "87; 87; 8 दहाई यानी 80 और 7 = 87",
+         "text": "87 87 8 दहाई यानी 80 और 7 = 87",
          "desc": "number card 87 with 8 bundles and 7 sticks"
         }
        ],
@@ -12770,7 +12771,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "यह एक पैटर्न है; यह एक पैटर्न नहीं है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।",
+         "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।",
          "desc": "rows of flowers and leaves: one repeating pattern, one non-pattern; pattern units in boxes with a question mark extended"
         },
         {
@@ -12803,7 +12804,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "यह एक पैटर्न है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।",
+         "text": "यह एक पैटर्न है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।",
          "desc": "bundles and loose matchsticks forming a pattern; repeating units boxed",
          "flags": [
           {
@@ -12898,14 +12899,10 @@
         },
         {
          "type": "bullet",
-         "text": "हर समूह को माचिस की तीलियाँ और ब्लॉक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न बनाएँ, जैसे तीली-तीली-ब्लॉक-ब्लॉक।",
-         "flags": [
-          {
-           "field": "text",
-           "textlayer_ratio": 0.79,
-           "textlayer": "हर समूह को माचिस की तीलियाँ और ब्लाॅक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न"
-          }
-         ]
+         "text": "हर समूह को माचिस की तीलियाँ और ब्लॉक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न बनाएँगे, जैसे तीली-तीली-ब्लॉक-ब्लॉक।",
+         "textlayer": {
+          "text": "हर समूह को माचिस की तीलियाँ और ब्लाॅक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न बनाएँगे, जैसे तीली-तीली-ब्लाॅक-ब्लाॅक।"
+         }
         },
         {
          "type": "bullet",
@@ -12971,8 +12968,8 @@
    "textcheck": {
     "checked": 42,
     "exact": 34,
-    "close": 5,
-    "mismatch": 3
+    "close": 6,
+    "mismatch": 2
    }
   },
   {
@@ -13036,7 +13033,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "यह एक पैटर्न है; यह एक पैटर्न नहीं है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।",
+         "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।",
          "desc": "rows of green triangles and purple squares: one pattern, one non-pattern; repeating units boxed and extended"
         },
         {
@@ -13078,7 +13075,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "यह एक पैटर्न है; ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना",
+         "text": "यह एक पैटर्न है ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना",
          "desc": "red and blue blocks forming a pattern, then extended"
         },
         {
@@ -13311,7 +13308,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 है।; +2 +2 +2 +2 +2; 2 3 4 5 6 7 8 9 10 11 12",
+         "text": "2 4 6 8 10 यह एक पैटर्न है 1 3 4 6 9 यह एक पैटर्न नहीं है दो संख्याओं के बीच का अंतर 2 है। +2 +2 +2 +2 +2 2 3 4 5 6 7 8 9 10 11 12",
          "desc": "number sequences 2 4 6 8 10 (pattern) and 1 3 4 6 9 (not a pattern); number line 2 to 12 with +2 jumps, 10 and 12 circled",
          "flags": [
           {
@@ -13347,7 +13344,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___",
+         "text": "1, 3, 5, 7, ___, ___, ___ +2 +2 +2 3, 6, 9, 12, ___, ___, ___",
          "desc": "two slips with number patterns and blanks",
          "flags": [
           {
@@ -13383,7 +13380,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "5, 10, 15, ___, ___; 2, 6, 10, 15, ___, ___",
+         "text": "5, 10, 15, ___, ___ 2, 6, 10, 15, ___, ___",
          "desc": "teacher beside a board with two number sequences and blanks",
          "flags": [
           {
@@ -13617,17 +13614,17 @@
       },
       {
        "type": "figure",
-       "text": "यह एक पैटर्न है; यह एक पैटर्न नहीं है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।; ठोस वस्तुओं के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
+       "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ। ठोस वस्तुओं के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
        "desc": "flower-leaf pattern and non-pattern, repeating unit extended"
       },
       {
        "type": "figure",
-       "text": "यह एक पैटर्न है; यह एक पैटर्न नहीं है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ।; रंग, आकार और आकृति के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
+       "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ। रंग, आकार और आकृति के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
        "desc": "triangle-square pattern and non-pattern, repeating unit extended"
       },
       {
        "type": "figure",
-       "text": "2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 है।; +2 +2 +2 +2 +2; 2 3 4 5 6 7 8 9 10 11 12; संख्या के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
+       "text": "2 4 6 8 10 यह एक पैटर्न है 1 3 4 6 9 यह एक पैटर्न नहीं है दो संख्याओं के बीच का अंतर 2 है। +2 +2 +2 +2 +2 2 3 4 5 6 7 8 9 10 11 12 संख्या के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना",
        "desc": "number pattern and non-pattern with number line of +2 jumps",
        "flags": [
         {
@@ -13726,12 +13723,12 @@
         },
         {
          "type": "figure",
-         "text": "यह एक पैटर्न है; ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना",
+         "text": "यह एक पैटर्न है ‘दोहराई जाने वाली इकाई’ के दोहराव से पैटर्न बढ़ाना",
          "desc": "red and blue blocks forming a pattern, then extended"
         },
         {
          "type": "figure",
-         "text": "1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___",
+         "text": "1, 3, 5, 7, ___, ___, ___ +2 +2 +2 3, 6, 9, 12, ___, ___, ___",
          "desc": "two slips with number patterns and blanks",
          "flags": [
           {
@@ -13871,7 +13868,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "कैलेंडर दिखाएँ और दिनों के नाम दोहराएँ।; जुलाई; एक सप्ताह में 7 दिन होते हैं",
+         "text": "कैलेंडर दिखाएँ और दिनों के नाम दोहराएँ। जुलाई एक सप्ताह में 7 दिन होते हैं",
          "desc": "July calendar page with speech bubbles"
         },
         {
@@ -13912,7 +13909,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "एक सप्ताह में कितने दिन होते हैं?; सोमवार के बाद कौन-सा दिन आता है?; अगर आज शनिवार है तो कल कौन-सा दिन होगा?",
+         "text": "एक सप्ताह में कितने दिन होते हैं? सोमवार के बाद कौन-सा दिन आता है? अगर आज शनिवार है तो कल कौन-सा दिन होगा?",
          "desc": "three question slips in speech bubbles"
         },
         {
@@ -14150,7 +14147,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "कैलेंडर दिखाएँ और महीनों के नाम दोहराएँ।; 2026; जनवरी फरवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर; एक वर्ष में 12 महीने होते हैं",
+         "text": "कैलेंडर दिखाएँ और महीनों के नाम दोहराएँ। 2026 जनवरी फरवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर एक वर्ष में 12 महीने होते हैं",
          "desc": "2026 wall calendar showing the twelve month names, with speech bubbles"
         },
         {
@@ -14163,7 +14160,7 @@
         },
         {
          "type": "bullet",
-         "text": "समझाएँ कि एक महीने में 28, 29, 30 या 31 दिन हो सकते हैं। 4 से 5 सप्ताह मिलकर एक महीना बनाते हैं, और 12 महीने मिलकर एक वर्ष बनाता है। सभी महीनों के नाम क्रम से दोहराएँ।"
+         "text": "समझाएँ कि एक महीने में 28, 29, 30 या 31 दिन हो सकते हैं। 4 से 5 सप्ताह मिलकर एक महीना बनाते हैं, और 12 महीने मिलकर एक वर्ष बनाता है। सभी महीनों के नाम क्रम में दोहराएँ।"
         },
         {
          "type": "bullet",
@@ -14191,7 +14188,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "एक वर्ष में कितने महीने होते हैं?; एक महीने में कितने सप्ताह होते हैं?; जून महीने से पहले कौन-सा महीना था?",
+         "text": "एक वर्ष में कितने महीने होते हैं? एक महीने में कितने सप्ताह होते हैं? जून महीने से पहले कौन-सा महीना था?",
          "desc": "three question slips in speech bubbles"
         },
         {
@@ -14359,8 +14356,8 @@
    ],
    "textcheck": {
     "checked": 48,
-    "exact": 41,
-    "close": 6,
+    "exact": 42,
+    "close": 5,
     "mismatch": 1
    }
   },
@@ -14431,7 +14428,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12",
+         "text": "3 3 3 3 3 + 3 + 3 + 3 3 के 4 समूह 4 बार 3 3 + 3 + 3 + 3 = 12",
          "desc": "four boxes each with 3 pencils, labelled 3",
          "flags": [
           {
@@ -14470,7 +14467,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20",
+         "text": "5 के 4 समूह या 4 बार 5 5 5 5 5 5 + 5 + 5 + 5 = 20",
          "desc": "four groups of 5 dots, each labelled 5",
          "flags": [
           {
@@ -14510,7 +14507,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "3 के 2 समूह; 4 के 5 समूह; 2 बार 6; 5 बार 3",
+         "text": "3 के 2 समूह 4 के 5 समूह 2 बार 6 5 बार 3",
          "desc": "teacher beside a board with grouping prompts",
          "flags": [
           {
@@ -14755,17 +14752,17 @@
       },
       {
        "type": "figure",
-       "text": "कैलेंडर दिखाएँ और दिनों के नाम दोहराएँ।; जुलाई; एक सप्ताह में 7 दिन होते हैं; सप्ताह के दिनों के नाम बताते हुए समझना",
+       "text": "कैलेंडर दिखाएँ और दिनों के नाम दोहराएँ। जुलाई एक सप्ताह में 7 दिन होते हैं सप्ताह के दिनों के नाम बताते हुए समझना",
        "desc": "July calendar with speech bubbles"
       },
       {
        "type": "figure",
-       "text": "कैलेंडर दिखाएँ और महीनों के नाम दोहराएँ।; 2026; एक वर्ष में 12 महीने होते हैं; वर्ष के महीने के नाम बताते हुए समझना",
+       "text": "कैलेंडर दिखाएँ और महीनों के नाम दोहराएँ। 2026 एक वर्ष में 12 महीने होते हैं वर्ष के महीने के नाम बताते हुए समझना",
        "desc": "2026 calendar of month names with speech bubbles"
       },
       {
        "type": "figure",
-       "text": "3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12; 1 - 9 तक की संख्याओं का बार-बार जोड़ (योग 20) कर गुणा की अवधारणा को समझना",
+       "text": "3 3 3 3 3 + 3 + 3 + 3 3 के 4 समूह 4 बार 3 3 + 3 + 3 + 3 = 12 1 - 9 तक की संख्याओं का बार-बार जोड़ (योग 20) कर गुणा की अवधारणा को समझना",
        "desc": "four boxes of 3 pencils showing repeated addition",
        "flags": [
         {
@@ -14864,12 +14861,12 @@
         },
         {
          "type": "figure",
-         "text": "एक सप्ताह में कितने दिन होते हैं?; सोमवार के बाद कौन-सा दिन आता है?; अगर आज शनिवार है तो कल कौन-सा दिन होगा?",
+         "text": "एक सप्ताह में कितने दिन होते हैं? सोमवार के बाद कौन-सा दिन आता है? अगर आज शनिवार है तो कल कौन-सा दिन होगा?",
          "desc": "three question slips in speech bubbles"
         },
         {
          "type": "figure",
-         "text": "5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20",
+         "text": "5 के 4 समूह या 4 बार 5 5 5 5 5 5 + 5 + 5 + 5 = 20",
          "desc": "four groups of 5 dots, each labelled 5",
          "flags": [
           {
@@ -15102,7 +15099,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "₹10 रुपये ₹5 रुपये = ? | ₹5 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?",
+         "text": "₹10 रुपये ₹5 रुपये = ? ₹5 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?",
          "desc": "शिक्षिका बोर्ड की ओर संकेत करती हुई; बोर्ड पर नोट/सिक्कों के दो समूह",
          "flags": [
           {
@@ -15582,7 +15579,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "सेब 8 | केले 6 | संतरे 6 | अंगूर 5",
+         "text": "सेब केले संतरे अंगूर 8 6 6 5",
          "desc": "फलों से भरी टोकरी (सेब, केले, संतरे, अंगूर) और नीचे फलों की संख्या की तालिका"
         },
         {
@@ -15894,7 +15891,7 @@
       },
       {
        "type": "figure",
-       "text": "5 | 20 रुपये तक सिक्कों और नोटों की पहचान और उपयोग को समझना",
+       "text": "5 20 रुपये तक सिक्कों और नोटों की पहचान और उपयोग को समझना",
        "desc": "₹1, ₹2 के सिक्के, ₹10, ₹20 के नोट; ₹5 का सिक्का → पाँच कंकड़"
       },
       {
@@ -15904,7 +15901,7 @@
       },
       {
        "type": "figure",
-       "text": "सेब 8 | केले 6 | संतरे 6 | अंगूर 5 | परिवेश और चित्र से एकत्रित और वर्गीकृत किए गए सूचनाओं की तुलना को समझना",
+       "text": "सेब केले संतरे अंगूर 8 6 6 5 परिवेश और चित्र से एकत्रित और वर्गीकृत किए गए सूचनाओं की तुलना को समझना",
        "desc": "फलों की टोकरी और फलों की संख्या की तालिका"
       }
      ],
@@ -15921,12 +15918,12 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह",
        "desc": "प्रवाह आरेख: आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.66,
+         "textlayer_ratio": 0.68,
          "textlayer": "आकलन ट्रैकर समूह A समूह B"
         }
        ]
@@ -16034,12 +16031,12 @@
      "items": [
       {
        "type": "figure",
-       "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह",
+       "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह",
        "desc": "प्रवाह आरेख: समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह",
        "flags": [
         {
          "field": "text",
-         "textlayer_ratio": 0.79,
+         "textlayer_ratio": 0.81,
          "textlayer": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति"
         }
        ]
@@ -16137,7 +16134,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "घन: सतह, किनारा, कोना; सतह = 6, किनारा = 12, कोने = 8 | बेलन: घुमावदार, समतल सतह, गोल किनारा, सतह; सतह = 3, किनारा = 2, कोने = 0",
+         "text": "घन सतह किनारा कोना सतह = 6 किनारा = 12 कोने = 8 बेलन घुमावदार समतल सतह गोल किनारा सतह सतह = 3 किनारा = 2 कोने = 0",
          "desc": "घन और बेलन के चित्र, सतह, किनारा, कोना दर्शाते हुए"
         },
         {
@@ -16393,7 +16390,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "घनाभाकार है। | जूते का डब्बा → 8 कोने, 12 किनारे और 6 असमान सतह",
+         "text": "घनाभाकार है। जूते का डब्बा → 8 कोने, 12 किनारे और 6 असमान सतह",
          "desc": "जूते के डब्बे का चित्र और बोलता हुआ बुलबुला"
         },
         {
@@ -16426,7 +16423,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "शंकु | घुमावदार सतह = 1, कोना = 1, किनारा = 1 | कोना, घुमावदार सतह, समतल सतह",
+         "text": "शंकु घुमावदार सतह = 1 कोना = 1 किनारा = 1 कोना घुमावदार सतह समतल सतह",
          "desc": "शंकु: कीप का चित्र और शंकु का चित्र, भाग दर्शाते हुए",
          "flags": [
           {
@@ -16667,7 +16664,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "‘पूरा’ ‘हिस्सा’ | इन्हें बराबर टुकड़ों में बाँटा जा सकता है। | ‘आधा’ ‘आधा’ | ‘हिस्सा’",
+         "text": "‘पूरा’ ‘हिस्सा’ इन्हें बराबर टुंकड़ों में बाँटा जा सकता है। ‘आधा’ ‘आधा’ ‘हिस्सा’",
          "desc": "पूरा रूमाल → मोड़ा हुआ रूमाल; त्रिकोण → दो बराबर भाग; फूल का आधा हिस्सा",
          "textlayer": {
           "text": "‘पूरा’ ‘हिस्सा’ इन्हें बराबर टंुकड़ों में बाँटा जा सकता है। ‘आधा’"
@@ -16973,17 +16970,17 @@
       },
       {
        "type": "figure",
-       "text": "घन: सतह, किनारा, कोना; सतह = 6, किनारा = 12, कोने = 8 | बेलन: घुमावदार, समतल सतह, गोल किनारा, सतह; सतह = 3, किनारा = 2, कोने = 0 | परिवेश के विभिन्न वस्तुओं के माध्यम से 3डी आकृतियों को पहचानना",
+       "text": "घन सतह किनारा कोना सतह = 6 किनारा = 12 कोने = 8 बेलन घुमावदार समतल सतह गोल किनारा सतह सतह = 3 किनारा = 2 कोने = 0 परिवेश के विभिन्न वस्तुओं के माध्यम से 3डी आकृतियों को पहचानना",
        "desc": "घन और बेलन के चित्र, सतह, किनारा, कोना दर्शाते हुए"
       },
       {
        "type": "figure",
-       "text": "घनाभाकार है। | जूते का डब्बा → 8 कोने, 12 किनारे और 6 असमान सतह | परिवेश के विभिन्न वस्तुओं के कोनो, किनारों और पृष्ठों को गिनतीकर 3डी आकृतियों को पहचानना",
+       "text": "घनाभाकार है। जूते का डब्बा → 8 कोने, 12 किनारे और 6 असमान सतह परिवेश के विभिन्न वस्तुओं के कोनो, किनारों और पृष्ठों को गिनतीकर 3डी आकृतियों को पहचानना",
        "desc": "जूते के डब्बे का चित्र और बोलता हुआ बुलबुला"
       },
       {
        "type": "figure",
-       "text": "‘पूरा’ ‘हिस्सा’ | इन्हें बराबर टुंकड़ों में बाँटा जा सकता है। | ‘आधा’ ‘आधा’ | ‘हिस्सा’ | वस्तुओं का उपयोग कर आधा-पूरा और इनके आपसी सम्बन्ध को समझना",
+       "text": "‘पूरा’ ‘हिस्सा’ इन्हें बराबर टुंकड़ों में बाँटा जा सकता है। ‘आधा’ ‘आधा’ ‘हिस्सा’ वस्तुओं का उपयोग कर आधा-पूरा और इनके आपसी सम्बन्ध को समझना",
        "desc": "रूमाल, त्रिकोण और फूल से आधा-पूरा दर्शाते हुए"
       }
      ],
@@ -17000,7 +16997,7 @@
       },
       {
        "type": "figure",
-       "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह",
+       "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह",
        "desc": "प्रवाह आरेख: आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"
       },
       {
@@ -17100,7 +17097,7 @@
      "items": [
       {
        "type": "figure",
-       "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह",
+       "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह",
        "desc": "प्रवाह आरेख: समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"
       },
       {
@@ -17814,7 +17811,7 @@
       },
       {
        "type": "figure",
-       "text": "3 शिक्षण उद्देश्य | दिन 1 | शिक्षण योजना 1 | अभ्यास 1 (कार्यपुस्तिका) | *गणित खेल 1 | शिक्षण योजना 2 | अभ्यास 2 (कार्यपुस्तिका) | *गणित खेल 2 | शिक्षण योजना 3 | अभ्यास 3 (कार्यपुस्तिका) | *गणित खेल 3 | अनुदेशात्मक कार्य | दिन 4 | खोजें और जानें | अभ्यास 4 प्रक्रियात्मक प्रवाह (कार्यपुस्तिका) | समेकन और आकलन | दिन 5 | समेकन शिक्षण योजना | मैंने सीख लिया (कार्यपुस्तिका) | रिमीडियल और पुनरावृत्ति | दिन 6 | रिमीडियल शिक्षण योजना | साप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)",
+       "text": "3 शिक्षण उद्देश्य दिन 1 शिक्षण योजना 1 अभ्यास 1 (कार्यपुस्तिका) *गणित खेल 1 शिक्षण योजना 2 अभ्यास 2 (कार्यपुस्तिका) *गणित खेल 2 शिक्षण योजना 3 अभ्यास 3 (कार्यपुस्तिका) *गणित खेल 3 अनुदेशात्मक कार्य दिन 4 खोजें और जानें अभ्यास 4 प्रक्रियात्मक प्रवाह (कार्यपुस्तिका) समेकन और आकलन दिन 5 समेकन शिक्षण योजना मैंने सीख लिया (कार्यपुस्तिका) रिमीडियल और पुनरावृत्ति दिन 6 रिमीडियल शिक्षण योजना साप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)",
        "desc": "Circular weekly cycle diagram: a blue arc for days 1-4, an orange arc for day 5 and a green arc for day 6, with icons for each activity around it and two children with a die in the centre."
       },
       {
@@ -17842,7 +17839,7 @@
       },
       {
        "type": "figure",
-       "text": "शिक्षण योजना (संदर्शिका) → अभ्यास (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → *गणित खेल व रिमीडियल कार्य (संदर्शिका)",
+       "text": "शिक्षण योजना (संदर्शिका) → अभ्यास (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → ★गणित खेल व रिमीडियल कार्य (संदर्शिका)",
        "desc": "Four icons joined by arrows, each above a thumbnail of a sample page from the guide or workbook."
       },
       {
@@ -17858,7 +17855,7 @@
        "items": [
         {
          "type": "figure",
-         "text": "कालांश 1: खोजें और जानें (पाठ्यपुस्तक में अभ्यास कार्य और परियोजना कार्य) | कालांश 2: प्रक्रियात्मक प्रवाह (कार्यपुस्तिका) | कालांश 3: रिक्त कालांश (रिक्त कालांश का उपयोग आवश्यकता अनुसार करें)",
+         "text": "कालांश 1 खोजें और जानें (पाठ्यपुस्तक में अभ्यास कार्य और परियोजना कार्य) कालांश 2 प्रक्रियात्मक प्रवाह (कार्यपुस्तिका) कालांश 3 रिक्त कालांश (रिक्त कालांश का उपयोग आवश्यकता अनुसार करें)",
          "desc": "Three period icons, each above a thumbnail of a sample page."
         }
        ],
@@ -17896,7 +17893,7 @@
      "items": [
       {
        "type": "figure",
-       "text": "कालांश 1: समेकन शिक्षण योजना (हर सप्ताह में सीखे गए तीनों उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें) → कालांश 2: आकलन (मैंने सीख लिया) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → आकलन ट्रैकर (संदर्शिका)",
+       "text": "कालांश 1 समेकन शिक्षण योजना (हर सप्ताह में सीखे गए तीनों उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें) → कालांश 2 आकलन (मैंने सीख लिया) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → आकलन ट्रैकर (संदर्शिका)",
        "desc": "Four icons joined by arrows, each above a thumbnail of a sample page (consolidation plan, workbook page, procedural flow page, assessment tracker)."
       }
      ],
@@ -17909,7 +17906,7 @@
      "items": [
       {
        "type": "figure",
-       "text": "कालांश 1: रिमीडियल शिक्षण योजना → कालांश 2: पुनरावृत्ति (साप्ताहिक पुनरावृत्ति) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) | समूह A (दिए गए दिवसों की गतिविधि करें।) | समूह B (दिए गए दिवसों के कार्यपत्रक के प्रक्रियात्मक प्रवाह के जैसे प्रश्न बच्चों को अभ्यास के लिए दें।)",
+       "text": "कालांश 1 रिमीडियल शिक्षण योजना → कालांश 2 पुनरावृत्ति (साप्ताहिक पुनरावृत्ति) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) समूह A (दिए गए दिवसों की गतिविधि करें।) समूह B (दिए गए दिवसों के कार्यपत्रक के प्रक्रियात्मक प्रवाह के जैसे प्रश्न बच्चों को अभ्यास के लिए दें।)",
        "desc": "Three icons joined by arrows, each above a thumbnail of a sample page; arrows from the remedial plan thumbnail point to group labels."
       }
      ],
@@ -17956,15 +17953,15 @@
        "items": [
         {
          "type": "text",
-         "text": "दिन: 1, 2, 3, 4"
+         "text": "दिन 1 2 3 4"
         },
         {
          "type": "text",
-         "text": "संसाधन: शिक्षण योजना (शिक्षक संदर्शिका) | अभ्यास (कार्यपुस्तिका) | गणित खेल (शिक्षक संदर्शिका)"
+         "text": "संसाधन शिक्षण योजना (शिक्षक संदर्शिका) अभ्यास (कार्यपुस्तिका) गणित खेल (शिक्षक संदर्शिका)"
         },
         {
          "type": "figure",
-         "text": "कालांश 1 2 3 | 1 | 2 | 3 | 4",
+         "text": "कालांश 1 2 3 1 2 3 4",
          "desc": "Grid of icons for कालांश 1, 2, 3: days 1-3 show teaching plan, workbook exercise 1/2/3 and maths game; day 4 shows procedural flow, workbook sheet 4 and an empty dashed circle."
         },
         {
@@ -17985,7 +17982,7 @@
         },
         {
          "type": "text",
-         "text": "ट्रैकर: वार्षिक ट्रैकर | कार्य पुस्तिका ट्रैकर"
+         "text": "ट्रैकर वार्षिक ट्रैकर कार्य पुस्तिका ट्रैकर"
         }
        ],
        "sections": []
@@ -17997,11 +17994,11 @@
        "items": [
         {
          "type": "text",
-         "text": "दिन: 5"
+         "text": "दिन 5"
         },
         {
          "type": "text",
-         "text": "संसाधन: समेकन शिक्षण योजना (शिक्षक संदर्शिका) | आकलन पत्रक ‘मैंने सीख लिया’ (कार्यपुस्तिका)"
+         "text": "संसाधन समेकन शिक्षण योजना (शिक्षक संदर्शिका) आकलन पत्रक ‘मैंने सीख लिया’ (कार्यपुस्तिका)"
         },
         {
          "type": "figure",
@@ -18025,11 +18022,11 @@
        "items": [
         {
          "type": "text",
-         "text": "दिन: 6"
+         "text": "दिन 6"
         },
         {
          "type": "text",
-         "text": "संसाधन: रिमीडियल शिक्षण योजना (शिक्षक संदर्शिका) | साप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)"
+         "text": "संसाधन रिमीडियल शिक्षण योजना (शिक्षक संदर्शिका) साप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)"
         },
         {
          "type": "figure",
@@ -18073,7 +18070,7 @@
        "items": [
         {
          "type": "text",
-         "text": "संसाधन: सावधिक पुनरावृत्ति (कार्यपुस्तिका)"
+         "text": "संसाधन सावधिक पुनरावृत्ति (कार्यपुस्तिका)"
         },
         {
          "type": "figure",
@@ -19098,9 +19095,9 @@
  "reconcile": {
   "totals": {
    "checked": 2104,
-   "exact": 1593,
+   "exact": 1596,
    "mismatch": 161,
-   "close": 350
+   "close": 347
   },
   "corrections": [
    {
@@ -19119,14 +19116,14 @@
     "count": 11
    },
    {
-    "vision": "बॉक्स",
-    "textlayer": "बाॅक्स",
+    "vision": "ब्लॉक्स",
+    "textlayer": "ब्लाॅक्स",
     "count": 8
    },
    {
-    "vision": "ब्लॉक्स",
-    "textlayer": "ब्लाॅक्स",
-    "count": 7
+    "vision": "बॉक्स",
+    "textlayer": "बाॅक्स",
+    "count": 8
    },
    {
     "vision": "कॉलम",
@@ -19146,11 +19143,6 @@
    {
     "vision": "हैं",
     "textlayer": "हंै",
-    "count": 2
-   },
-   {
-    "vision": "समूह",
-    "textlayer": "समहू",
     "count": 2
    },
    {
@@ -19174,7 +19166,7 @@
     "count": 2
    },
    {
-    "vision": "=___कदम |",
+    "vision": "=___कदम",
     "textlayer": "= कदम",
     "count": 2
    },
@@ -19189,7 +19181,7 @@
     "count": 2
    },
    {
-    "vision": "| भारी:",
+    "vision": "भारी:",
     "textlayer": "भारीः",
     "count": 2
    },
@@ -19264,11 +19256,6 @@
     "count": 1
    },
    {
-    "vision": "में",
-    "textlayer": "मे",
-    "count": 1
-   },
-   {
     "vision": "चौथी",
     "textlayer": "चैथी",
     "count": 1
@@ -19316,6 +19303,11 @@
    {
     "vision": "ब्लॉक्स।",
     "textlayer": "ब्लाॅक्स।",
+    "count": 1
+   },
+   {
+    "vision": "समूह",
+    "textlayer": "समहू",
     "count": 1
    },
    {
@@ -19389,7 +19381,7 @@
     "count": 1
    },
    {
-    "vision": "थी |",
+    "vision": "थी",
     "textlayer": "थ ी",
     "count": 1
    },
@@ -19404,7 +19396,7 @@
     "count": 1
    },
    {
-    "vision": "=___बित्ता |",
+    "vision": "=___बित्ता",
     "textlayer": "= बित्ता",
     "count": 1
    },
@@ -19424,7 +19416,7 @@
     "count": 1
    },
    {
-    "vision": "| झाड़ु,",
+    "vision": "झाड़ु,",
     "textlayer": "झाडू,",
     "count": 1
    },
@@ -19449,13 +19441,13 @@
     "count": 1
    },
    {
-    "vision": "तीलियाँ",
-    "textlayer": "तीलियों",
+    "vision": "गिनें।",
+    "textlayer": "गिनंे।",
     "count": 1
    },
    {
-    "vision": "गिनें।",
-    "textlayer": "गिनंे।",
+    "vision": "तीली-तीली-ब्लॉक-ब्लॉक।",
+    "textlayer": "तीली-तीली-ब्लाॅक-ब्लाॅक।",
     "count": 1
    },
    {
@@ -19519,7 +19511,7 @@
     "count": 1
    },
    {
-    "vision": "टुकड़ों",
+    "vision": "टुंकड़ों",
     "textlayer": "टंुकड़ों",
     "count": 1
    },

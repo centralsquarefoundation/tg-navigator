@@ -18,14 +18,14 @@
           "heading": "अनुदेशात्मक कार्य",
           "minutes": null,
           "items": [
-            {"type": "text", "text": "दिन: 1, 2, 3, 4"},
-            {"type": "text", "text": "संसाधन: शिक्षण योजना (शिक्षक संदर्शिका) | अभ्यास (कार्यपुस्तिका) | गणित खेल (शिक्षक संदर्शिका)"},
-            {"type": "figure", "desc": "Grid of icons for कालांश 1, 2, 3: days 1-3 show teaching plan, workbook exercise 1/2/3 and maths game; day 4 shows procedural flow, workbook sheet 4 and an empty dashed circle.", "text": "कालांश 1 2 3 | 1 | 2 | 3 | 4"},
+            {"type": "text", "text": "दिन\n1\n2\n3\n4"},
+            {"type": "text", "text": "संसाधन\nशिक्षण योजना (शिक्षक संदर्शिका)\nअभ्यास (कार्यपुस्तिका)\nगणित खेल (शिक्षक संदर्शिका)"},
+            {"type": "figure", "desc": "Grid of icons for कालांश 1, 2, 3: days 1-3 show teaching plan, workbook exercise 1/2/3 and maths game; day 4 shows procedural flow, workbook sheet 4 and an empty dashed circle.", "text": "कालांश 1 2 3\n1\n2\n3\n4"},
             {"type": "text", "text": "दिवस 4 में 3 कालांश को रिक्त रखा गया है जिसे आवश्यकता अनुसार दोहराव के लिए उपयोग करें।"},
             {"type": "bullet", "text": "प्रक्रियात्मक प्रवाह-अभ्यास पत्रक के बाद 8-10 प्रश्न बच्चों को हल करने के लिए दें।"},
             {"type": "bullet", "text": "खोजें और जानें (दिवस 4)-बच्चों को पाठ्यपुस्तक परियोजना कार्य करने के लिए निर्देश दें।"},
             {"type": "bullet", "text": "4 प्रक्रियात्मक प्रवाह-अभ्यास पत्रक को हल करने के लिए निर्देश दें।"},
-            {"type": "text", "text": "ट्रैकर: वार्षिक ट्रैकर | कार्य पुस्तिका ट्रैकर"}
+            {"type": "text", "text": "ट्रैकर\nवार्षिक ट्रैकर\nकार्य पुस्तिका ट्रैकर"}
           ],
           "sections": []
         },
@@ -34,8 +34,8 @@
           "heading": "समेकन और आकलन",
           "minutes": null,
           "items": [
-            {"type": "text", "text": "दिन: 5"},
-            {"type": "text", "text": "संसाधन: समेकन शिक्षण योजना (शिक्षक संदर्शिका) | आकलन पत्रक ‘मैंने सीख लिया’ (कार्यपुस्तिका)"},
+            {"type": "text", "text": "दिन\n5"},
+            {"type": "text", "text": "संसाधन\nसमेकन शिक्षण योजना (शिक्षक संदर्शिका)\nआकलन पत्रक ‘मैंने सीख लिया’ (कार्यपुस्तिका)"},
             {"type": "figure", "desc": "Period icons: consolidation plan, assessment, and an empty dashed circle for कालांश 3.", "text": null},
             {"type": "text", "text": "शिक्षक प्रत्येक बच्चे के लिए ट्रैकर में भरें। रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"},
             {"type": "bullet", "text": "प्रक्रियात्मक प्रवाह-आकलन पत्रक के बाद 8-10 प्रश्न बच्चों को हल करने के लिए दें।"}
@@ -47,8 +47,8 @@
           "heading": "रिमीडियल और पुनरावृत्ति",
           "minutes": null,
           "items": [
-            {"type": "text", "text": "दिन: 6"},
-            {"type": "text", "text": "संसाधन: रिमीडियल शिक्षण योजना (शिक्षक संदर्शिका) | साप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)"},
+            {"type": "text", "text": "दिन\n6"},
+            {"type": "text", "text": "संसाधन\nरिमीडियल शिक्षण योजना (शिक्षक संदर्शिका)\nसाप्ताहिक पुनरावृत्ति (कार्यपुस्तिका)"},
             {"type": "figure", "desc": "Period icons: remedial plan, weekly revision, and an empty dashed circle for कालांश 3.", "text": null},
             {"type": "text", "text": "रिमीडियल समूह पर विशेष ध्यान दें। रिक्त कालांश का उपयोग आवश्यकता के अनुसार करें।"},
             {"type": "bullet", "text": "प्रक्रियात्मक प्रवाह-पुनरावृत्ति पत्रक के बाद 8-10 प्रश्न बच्चों को हल करने के लिए दें।"}
@@ -71,7 +71,7 @@
           "heading": "सावधिक पुनरावृत्ति सप्ताह (13 और 20)",
           "minutes": null,
           "items": [
-            {"type": "text", "text": "संसाधन: सावधिक पुनरावृत्ति (कार्यपुस्तिका)"},
+            {"type": "text", "text": "संसाधन\nसावधिक पुनरावृत्ति (कार्यपुस्तिका)"},
             {"type": "figure", "desc": "Period icons: revision, procedural flow, and an empty dashed circle for कालांश 3.", "text": null},
             {"type": "text", "text": "सावधिक पुनरावृत्ति पत्रक कार्य कर आवश्यकता अनुसार बच्चों के साथ रिमीडियल कार्य करें।"}
           ],

@@ -32,15 +32,15 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "balance with 27 + 15 and ? + 19 and equations", "text": "27 + 15 | ? + 19 | = | 27 | 15 | ? | 19 | 27 + 15 = 42 | 42 | 23 + 19 = 42 | 27 + 15 = 23 + 19 | 99 तक की संख्याओं के जोड़ दोनों पक्षों में मात्राओं को बराबर करते हुए को समझना।"},
-           {"type": "figure", "desc": "part-whole bar diagrams for आकाश and नंदिनी with speech bubble and column sum", "text": "आकाश | नंदिनी | 37 | 25 | ? | आकाश | नंदिनी | 37 | 25 | आकाश के पास 37 पेंसिल हैं और नंदिनी के पास 25 पेंसिल। | 37 + 25 | 62 | 99 तक की संख्याओं के जोड़ को शाब्दिक प्रश्नों के माध्यम से समझना।"},
-           {"type": "figure", "desc": "number line backward jumps from 42 to 17", "text": "42 - 25 = ? | 5 कदम पीछे | 1 1 1 1 1 | 10 कदम पीछे | 10 कदम पीछे | 17 18 19 ... 41 42 | 42 - 10 = 32 | 32 - 10 = 22 | 22 - 5 = 17 | 50 तक की संख्याओं के घटाव को अलग-अलग रणनीति (संख्या रेखा-50 तक) द्वारा समझना।"}
+           {"type": "figure", "desc": "balance with 27 + 15 and ? + 19 and equations", "text": "27 + 15 ? + 19 = 27 15 ? 19 27 + 15 = 42 42 23 + 19 = 42 27 + 15 = 23 + 19 99 तक की संख्याओं के जोड़ दोनों पक्षों में मात्राओं को बराबर करते हुए को समझना।"},
+           {"type": "figure", "desc": "part-whole bar diagrams for आकाश and नंदिनी with speech bubble and column sum", "text": "आकाश नंदिनी 37 25 ? आकाश नंदिनी 37 25 आकाश के पास 37 पेंसिल हैं और नंदिनी के पास 25 पेंसिल। 37 + 25 62 99 तक की संख्याओं के जोड़ को शाब्दिक प्रश्नों के माध्यम से समझना।"},
+           {"type": "figure", "desc": "number line backward jumps from 42 to 17", "text": "42 - 25 = ? 5 कदम पीछे 1 1 1 1 1 10 कदम पीछे 10 कदम पीछे 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 42 - 10 = 32 32 - 10 = 22 22 - 5 = 17 50 तक की संख्याओं के घटाव को अलग-अलग रणनीति (संख्या रेखा-50 तक) द्वारा समझना।"}
          ],
          "sections": []},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
-           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural fluency", "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
          ],
          "sections": []},
@@ -62,8 +62,8 @@
            {"number": null, "heading": "समूह A", "minutes": null,
             "items": [
               {"type": "text", "text": "दिवस 2 और 3 की की गतिविधियाँ बच्चों को कराएँ -"},
-              {"type": "figure", "desc": "two speech bubbles with word problems", "text": "अनिता ने 46 रुपये के आम और 28 रुपये की संतरे खरीदे। कुल खर्च कितना हुआ? | सुरेश ने 37 रुपये की किताब और 29 रुपये की पेंसिल खरीदी। कुल खर्च कितना हुआ?"},
-              {"type": "figure", "desc": "subtraction cards", "text": "संख्या रेखा पर हल करें | 46-29 | 43-9 | 32-15 | 29-8"}
+              {"type": "figure", "desc": "two speech bubbles with word problems", "text": "अनिता ने 46 रुपये के आम और 28 रुपये की संतरे खरीदे। कुल खर्च कितना हुआ? सुरेश ने 37 रुपये की किताब और 29 रुपये की पेंसिल खरीदी। कुल खर्च कितना हुआ?"},
+              {"type": "figure", "desc": "subtraction cards", "text": "संख्या रेखा पर हल करें 46-29 43-9 32-15 29-8"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,
@@ -72,7 +72,7 @@
          ]},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
-           {"type": "figure", "desc": "flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
          ],
          "sections": []},
@@ -85,7 +85,7 @@
   "shared": [],
   "uncertain": [
     "दिवस 6 समूह A: 'की की गतिविधियाँ' printed with doubled 'की' — copied as printed.",
-    "दिवस 5 figures: small number-line digits abbreviated '17 18 19 ... 41 42'."
+    "दिवस 5 figures: small number-line digits written out as the consecutive run 17-42."
   ],
   "notes": "दिवस 6 कालांश 1 has 'समूह A' / 'समूह B' side-by-side sub-blocks, recorded as level-2 sections."
 }

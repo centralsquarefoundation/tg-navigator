@@ -30,9 +30,9 @@
  "groups": 15,
  "textcheck": {
   "checked": 2104,
-  "exact": 1593,
+  "exact": 1596,
   "mismatch": 161,
-  "close": 350
+  "close": 347
  },
  "issues": [
   {
@@ -54,7 +54,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.73): «रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ। | रंग | आकार»",
+   "msg": "vision and PDF text differ (similarity 0.73): «रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ। रंग आकार»",
    "lesson": "up-math-g1-w09-d03",
    "page": 20,
    "doc": "up-math-g1"
@@ -110,7 +110,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.76): «घुमावदार सतह | घुमावदार सतह वाली वस्तु लुढ़कती है। | सपाट सतह | सपाट सतह वाली वस्तु सरकती »",
+   "msg": "vision and PDF text differ (similarity 0.76): «घुमावदार सतह घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सपाट सतह वाली वस्तु सरकती है।»",
    "lesson": "up-math-g1-w10-d02",
    "page": 23,
    "doc": "up-math-g1"
@@ -118,7 +118,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.81): «एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। | अनुमान लगाएँ»",
+   "msg": "vision and PDF text differ (similarity 0.81): «एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। अनुमान लगाएँ»",
    "lesson": "up-math-g1-w10-d02",
    "page": 23,
    "doc": "up-math-g1"
@@ -126,7 +126,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.84): «वस्तु | लुढ़कती है /सरकती है | लुढ़कती भी है और सरकती भी»",
+   "msg": "vision and PDF text differ (similarity 0.84): «वस्तु लुढ़कती है /सरकती है लुढ़कती भी है और सरकती भी»",
    "lesson": "up-math-g1-w10-d02",
    "page": 23,
    "doc": "up-math-g1"
@@ -198,6 +198,14 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «घुमावदार सतह घुमावदार सतह वाली वस्तु लुढ़कती है। सपाट सतह सपाट सतह वाली वस्तु सरकती है। पृ»",
+   "lesson": "up-math-g1-w10-d05",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
    "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w10-d05",
    "page": 25,
@@ -230,7 +238,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «6 → 6 | 1 2 3 4 5 6»",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 → 6 1 2 3 4 5 6»",
    "lesson": "up-math-g1-w11-d01",
    "page": 26,
    "doc": "up-math-g1"
@@ -238,7 +246,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «7 | 1 2 3 4 5 6 7 | 7»",
+   "msg": "vision and PDF text differ (similarity 0.0): «7 1 2 3 4 5 6 7 → 7»",
    "lesson": "up-math-g1-w11-d01",
    "page": 26,
    "doc": "up-math-g1"
@@ -278,7 +286,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w11-d05",
    "page": 29,
    "doc": "up-math-g1"
@@ -462,7 +470,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.68): «आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w14-d05",
    "page": 39,
    "doc": "up-math-g1"
@@ -478,7 +486,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.79): «समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.81): «समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w14-d06",
    "page": 39,
    "doc": "up-math-g1"
@@ -494,7 +502,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.16): «11 → 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11»",
+   "msg": "vision and PDF text differ (similarity 0.17): «11 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11»",
    "lesson": "up-math-g1-w15-d01",
    "page": 41,
    "doc": "up-math-g1"
@@ -614,7 +622,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.68): «आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w15-d05",
    "page": 44,
    "doc": "up-math-g1"
@@ -622,7 +630,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.79): «समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.81): «समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w15-d06",
    "page": 44,
    "doc": "up-math-g1"
@@ -710,7 +718,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?»",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8 1 4 5 → 4 8 - 4 = ?»",
    "lesson": "up-math-g1-w16-d03",
    "page": 47,
    "doc": "up-math-g1"
@@ -790,7 +798,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?»",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8 1 4 5 → 4 8 - 4 = ?»",
    "lesson": "up-math-g1-w16-d06",
    "page": 48,
    "doc": "up-math-g1"
@@ -814,7 +822,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «1 6 11 → 6; 1 7 9 → 7; 6 + 7 = ?»",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 6 11 → 6 1 7 9 → 7 6 + 7 = ?»",
    "lesson": "up-math-g1-w17-d01",
    "page": 49,
    "doc": "up-math-g1"
@@ -870,7 +878,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?»",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12 1 5 9 → 5 12 - 5 = ?»",
    "lesson": "up-math-g1-w17-d03",
    "page": 51,
    "doc": "up-math-g1"
@@ -934,7 +942,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?»",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12 1 5 9 → 5 12 - 5 = ?»",
    "lesson": "up-math-g1-w17-d06",
    "page": 52,
    "doc": "up-math-g1"
@@ -958,7 +966,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.63): «7 गेंदें थीं। फिर 3 गेंदें गुम हो गई, अब कितनी गेंदें बचीं? 7 ? 7 गेंदें - 3 गेंदें = 4 गे»",
+   "msg": "vision and PDF text differ (similarity 0.64): «7 गेंदें थीं। फिर 3 गेंदें गुम हो गई, अब कितनी गेंदें बचीं? 7 ? 7 गेंदें - 3 गेंदें = 4 गे»",
    "lesson": "up-math-g1-w18-d01",
    "page": 54,
    "doc": "up-math-g1"
@@ -1070,7 +1078,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.51): «पहले | फिर | अभी | 2 + 3 = 5 | पहले | फिर | अभी | 5 - 3 = 2»",
+   "msg": "vision and PDF text differ (similarity 0.51): «पहले फिर अभी 2 + 3 = 5 पहले फिर अभी 5 - 3 = 2»",
    "lesson": "up-math-g1-w18-d05",
    "page": 57,
    "doc": "up-math-g1"
@@ -1078,7 +1086,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «4 + 3 = 7 | 9 - 2 = 7 | 17 | 8 + 9 | 19 - 2»",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 + 3 = 7 9 - 2 = 7 17 8 + 9 19 - 2»",
    "lesson": "up-math-g1-w18-d05",
    "page": 57,
    "doc": "up-math-g1"
@@ -1094,7 +1102,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «6 + 3 = 9 | 9 - 3 = ? | +3 | 6 | 9 | -3»",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 + 3 = 9 9 - 3 = ? +3 6 9 -3»",
    "lesson": "up-math-g1-w18-d06",
    "page": 57,
    "doc": "up-math-g1"
@@ -1134,7 +1142,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.75): «कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?»",
+   "msg": "vision and PDF text differ (similarity 0.75): «कौन-सी वस्तु सबसे हल्की है? कौन-सी वस्तु सबसे भारी है?»",
    "lesson": "up-math-g1-w19-d03",
    "page": 60,
    "doc": "up-math-g1"
@@ -1198,7 +1206,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.23): «=__कटोरी | =__कटोरी | =__कटोरी | =__कटोरी | ←कटोरी»",
+   "msg": "vision and PDF text differ (similarity 0.23): «=__कटोरी =__कटोरी =__कटोरी =__कटोरी ←कटोरी»",
    "lesson": "up-math-g1-w21-d01",
    "page": 64,
    "doc": "up-math-g1"
@@ -1222,7 +1230,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.84): «21 | 21 | 21 | 2 दहाई यानी 20 | 1 इकाई»",
+   "msg": "vision and PDF text differ (similarity 0.84): «21 21 21 2 दहाई यानी 20 1 इकाई»",
    "lesson": "up-math-g1-w21-d02",
    "page": 65,
    "doc": "up-math-g1"
@@ -1238,7 +1246,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.84): «51 | 51 | 51 | 5 दहाई यानी 50 | 1 इकाई»",
+   "msg": "vision and PDF text differ (similarity 0.84): «51 51 51 5 दहाई यानी 50 1 इकाई»",
    "lesson": "up-math-g1-w21-d03",
    "page": 66,
    "doc": "up-math-g1"
@@ -1278,7 +1286,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.75): «यह एक पैटर्न है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।»",
+   "msg": "vision and PDF text differ (similarity 0.75): «यह एक पैटर्न है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।»",
    "lesson": "up-math-g1-w22-d01",
    "page": 68,
    "doc": "up-math-g1"
@@ -1287,14 +1295,6 @@
    "level": "warn",
    "code": "textlayer-mismatch",
    "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
-   "lesson": "up-math-g1-w22-d01",
-   "page": 68,
-   "doc": "up-math-g1"
-  },
-  {
-   "level": "warn",
-   "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.79): «हर समूह को माचिस की तीलियाँ और ब्लॉक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न बनाएँ, जैसे तीली-ती»",
    "lesson": "up-math-g1-w22-d01",
    "page": 68,
    "doc": "up-math-g1"
@@ -1310,7 +1310,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.65): «2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 ह»",
+   "msg": "vision and PDF text differ (similarity 0.65): «2 4 6 8 10 यह एक पैटर्न है 1 3 4 6 9 यह एक पैटर्न नहीं है दो संख्याओं के बीच का अंतर 2 है।»",
    "lesson": "up-math-g1-w22-d03",
    "page": 70,
    "doc": "up-math-g1"
@@ -1318,7 +1318,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___»",
+   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ +2 +2 +2 3, 6, 9, 12, ___, ___, ___»",
    "lesson": "up-math-g1-w22-d03",
    "page": 70,
    "doc": "up-math-g1"
@@ -1326,7 +1326,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «5, 10, 15, ___, ___; 2, 6, 10, 15, ___, ___»",
+   "msg": "vision and PDF text differ (similarity 0.0): «5, 10, 15, ___, ___ 2, 6, 10, 15, ___, ___»",
    "lesson": "up-math-g1-w22-d03",
    "page": 70,
    "doc": "up-math-g1"
@@ -1350,7 +1350,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.78): «2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 ह»",
+   "msg": "vision and PDF text differ (similarity 0.78): «2 4 6 8 10 यह एक पैटर्न है 1 3 4 6 9 यह एक पैटर्न नहीं है दो संख्याओं के बीच का अंतर 2 है।»",
    "lesson": "up-math-g1-w22-d05",
    "page": 71,
    "doc": "up-math-g1"
@@ -1366,7 +1366,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___»",
+   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ +2 +2 +2 3, 6, 9, 12, ___, ___, ___»",
    "lesson": "up-math-g1-w22-d06",
    "page": 71,
    "doc": "up-math-g1"
@@ -1414,7 +1414,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.42): «3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12»",
+   "msg": "vision and PDF text differ (similarity 0.42): «3 3 3 3 3 + 3 + 3 + 3 3 के 4 समूह 4 बार 3 3 + 3 + 3 + 3 = 12»",
    "lesson": "up-math-g1-w23-d03",
    "page": 74,
    "doc": "up-math-g1"
@@ -1422,7 +1422,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20»",
+   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5 5 5 5 5 5 + 5 + 5 + 5 = 20»",
    "lesson": "up-math-g1-w23-d03",
    "page": 74,
    "doc": "up-math-g1"
@@ -1430,7 +1430,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.63): «3 के 2 समूह; 4 के 5 समूह; 2 बार 6; 5 बार 3»",
+   "msg": "vision and PDF text differ (similarity 0.63): «3 के 2 समूह 4 के 5 समूह 2 बार 6 5 बार 3»",
    "lesson": "up-math-g1-w23-d03",
    "page": 74,
    "doc": "up-math-g1"
@@ -1462,7 +1462,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.83): «3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12; 1 - 9 तक की संख्याओं का »",
+   "msg": "vision and PDF text differ (similarity 0.83): «3 3 3 3 3 + 3 + 3 + 3 3 के 4 समूह 4 बार 3 3 + 3 + 3 + 3 = 12 1 - 9 तक की संख्याओं का बार-ब»",
    "lesson": "up-math-g1-w23-d05",
    "page": 75,
    "doc": "up-math-g1"
@@ -1478,7 +1478,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20»",
+   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5 5 5 5 5 5 + 5 + 5 + 5 = 20»",
    "lesson": "up-math-g1-w23-d06",
    "page": 75,
    "doc": "up-math-g1"
@@ -1518,7 +1518,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.2): «₹10 रुपये ₹5 रुपये = ? | ₹5 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?»",
+   "msg": "vision and PDF text differ (similarity 0.2): «₹10 रुपये ₹5 रुपये = ? ₹5 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?»",
    "lesson": "up-math-g1-w24-d01",
    "page": 77,
    "doc": "up-math-g1"
@@ -1574,7 +1574,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.68): «आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w24-d05",
    "page": 80,
    "doc": "up-math-g1"
@@ -1590,7 +1590,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "msg": "vision and PDF text differ (similarity 0.81): «समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह»",
    "lesson": "up-math-g1-w24-d06",
    "page": 80,
    "doc": "up-math-g1"
@@ -1622,7 +1622,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.8): «शंकु | घुमावदार सतह = 1, कोना = 1, किनारा = 1 | कोना, घुमावदार सतह, समतल सतह»",
+   "msg": "vision and PDF text differ (similarity 0.8): «शंकु घुमावदार सतह = 1 कोना = 1 किनारा = 1 कोना घुमावदार सतह समतल सतह»",
    "lesson": "up-math-g1-w25-d02",
    "page": 82,
    "doc": "up-math-g1"

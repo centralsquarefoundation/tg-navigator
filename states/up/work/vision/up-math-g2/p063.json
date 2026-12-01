@@ -33,7 +33,7 @@
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
            {"type": "figure", "desc": "number sequences and number line with +4 jumps (day 1 activity)", "text": "28 32 36 40 44 यह एक पैटर्न है। 54 58 59 60 61 यह एक पैटर्न नहीं है। दो संख्याओं के बीच का अंतर 4 है। +4 +4 +4 +4 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 संख्या के आधार पर बने पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
-           {"type": "figure", "desc": "flower-leaf pattern and non-pattern with repeating unit boxes (day 2 activity)", "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है ? पैटर्न को आगे बढ़ाने के लिए 'दोहराई जाने वाली इकाई' को पहचानकर उसे आगे दोहराएँ। ठोस वस्तुओं और चित्रों के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
+           {"type": "figure", "desc": "flower-leaf pattern and non-pattern with repeating unit boxes (day 2 activity)", "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है ? पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ। ठोस वस्तुओं और चित्रों के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
            {"type": "figure", "desc": "cuboid and cylinder traced on paper and cut out (day 3 activity)", "text": "परिवेश की विभिन्न वस्तुओं और चित्रों में 2डी आकृतियों (आयत, वर्ग, त्रिभुज, अंडाकार और वृत्त) को पहचानकर समझना"}
          ],
          "sections": []},
@@ -62,7 +62,7 @@
             "items": [
               {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
               {"type": "figure", "desc": "two number sequences with blanks to fill", "text": "16, 18, 20, ___, ___, ___ +2 +2 +2 68, 63, 58, ___, ___, ___"},
-              {"type": "figure", "desc": "matchstick bundle pattern and its repeating unit in boxes", "text": "यह एक पैटर्न है पैटर्न को आगे बढ़ाने के लिए 'दोहराई जाने वाली इकाई' का दोहराव।"}
+              {"type": "figure", "desc": "matchstick bundle pattern and its repeating unit in boxes", "text": "यह एक पैटर्न है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

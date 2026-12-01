@@ -8,7 +8,7 @@
     {"number": null, "heading": "सावधिक पुनरावृत्ति", "minutes": null,
      "items": [
        {"type": "text", "text": "सप्ताह 20"},
-       {"type": "figure", "desc": "three icons: revision pencil, lesson plan, empty dashed circle", "text": "सावधिक पुनरावृत्ति (कार्यपुस्तिका) | रिमीडियल कार्य | रिक्त कालांश"},
+       {"type": "figure", "desc": "three icons: revision pencil, lesson plan, empty dashed circle", "text": "सावधिक पुनरावृत्ति (कार्यपुस्तिका) रिमीडियल कार्य रिक्त कालांश"},
        {"type": "text", "text": "शिक्षक आवश्यकता अनुसार बच्चों के साथ रिमीडियल कार्य करें और अवधारणा को स्पष्ट करें।"}
      ],
      "sections": [

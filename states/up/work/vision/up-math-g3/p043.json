@@ -39,7 +39,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "teacher pointing at a board with a bead string and a number line; children reading below", "text": "100 / 109"},
+                {"type": "figure", "desc": "teacher pointing at a board with a bead string and a number line; children reading below", "text": "100 109"},
                 {"type": "bullet", "text": "मैं गिनती माला के साथ बोर्ड पर संख्या रेखा बनाऊंगा।"},
                 {"type": "bullet", "text": "मैं संख्या रेखा पर संख्या 100, 101 और 102 को गिनती माला की सहायता से चिह्नित करूंगा।"},
                 {"type": "bullet", "text": "अब मैं संख्या रेखा पर 110, 120, 130, 140, 150 ........ 200 को संख्या रेखा पर चिह्नित करके दिखाऊंगा।"},
@@ -62,7 +62,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "green board with a number line, teacher pointing", "text": "110 112 / 130"},
+                {"type": "figure", "desc": "green board with a number line, teacher pointing", "text": "110 112 130"},
                 {"type": "bullet", "text": "पाठ 3, पृष्ठ संख्या 28।"},
                 {"type": "bullet", "text": "बोर्ड पर संख्या रेखा बनाएं।"},
                 {"type": "bullet", "text": "दी गई संख्या रेखा पर संख्या 109, 112, 124, 134, 146 को प्रदर्शित करें।"},

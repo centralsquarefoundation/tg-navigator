@@ -32,7 +32,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
             "items": [
-              {"type": "figure", "desc": "matchstick boxes showing 2 + 3 = 5 and 5 - 3 = 2", "text": "पहले; फिर; अभी; 2 + 3 = 5; पहले; फिर; अभी; 5 - 3 = 2"},
+              {"type": "figure", "desc": "matchstick boxes showing 2 + 3 = 5 and 5 - 3 = 2", "text": "पहले फिर अभी 2 + 3 = 5 पहले फिर अभी 5 - 3 = 2"},
               {"type": "bullet", "text": "बच्चों को 2 तीलियों के साथ 3 तीलियाँ जोड़कर दिखाएँ। बताएँ, कुल मिलाकर 2 + 3 = 5 तीलियाँ।"},
               {"type": "bullet", "text": "अब बच्चों को 5 तीलियों में से 3 घटाकर दिखाएँ।"},
               {"type": "bullet", "text": "तो फिर 5 - 3 = 2 तीलियाँ बचीं।"},
@@ -42,7 +42,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
             "items": [
-              {"type": "figure", "desc": "blocks and arrows between 6 and 9", "text": "6 + 3 = 9; 9 - 3 = ?; +3; 6; 9; -3"},
+              {"type": "figure", "desc": "blocks and arrows between 6 and 9", "text": "6 + 3 = 9 9 - 3 = ? +3 6 9 -3"},
               {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ, फिर हर समूह को कुछ कंकड़ दें।"},
               {"type": "bullet", "text": "बोर्ड पर जोड़-घटाव के सम्बन्ध के कुछ प्रश्न हल करने को दें।"},
               {"type": "bullet", "text": "बच्चों को कंकड़ से प्रश्न हल करने को कहें।"},
@@ -53,7 +53,7 @@
             "sections": []},
            {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
             "items": [
-              {"type": "figure", "desc": "teacher beside a blackboard with blocks and blanks", "text": "4 + 2 = □; 6 - □ = 4"},
+              {"type": "figure", "desc": "teacher beside a blackboard with blocks and blanks", "text": "4 + 2 = □ 6 - □ = 4"},
               {"type": "bullet", "text": "शिक्षक बोर्ड पर जोड़-घटाव के सम्बन्ध में चित्र में दिए गए प्रश्न जैसे प्रश्न लिखें।"},
               {"type": "bullet", "text": "कुछ बच्चों को बुलाकर प्रश्नों में जोड़ और घटाव की संख्याओं को पहचानकर बोलने को कहें।"},
               {"type": "bullet", "text": "बाकी बच्चे यही अभ्यास अपनी कॉपी में पूरा करें।"},
@@ -82,7 +82,7 @@
             "sections": []},
            {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
             "items": [
-              {"type": "figure", "desc": "arrow diagram between 4 and 7 with a blank box", "text": "रिक्त बॉक्स भरिए -; +□; 4; 7; - 3"},
+              {"type": "figure", "desc": "arrow diagram between 4 and 7 with a blank box", "text": "रिक्त बॉक्स भरिए - +□ 4 7 - 3"},
               {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
             ],
             "sections": []}

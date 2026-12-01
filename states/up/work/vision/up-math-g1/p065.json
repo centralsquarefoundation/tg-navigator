@@ -33,7 +33,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "number 21 shown as two bundles of ten sticks and one loose stick; place-value box", "text": "21 | 21 | 21 | 2 दहाई यानी 20 | 1 इकाई"},
+               {"type": "figure", "desc": "number 21 shown as two bundles of ten sticks and one loose stick; place-value box", "text": "21 21 21 2 दहाई यानी 20 1 इकाई"},
                {"type": "bullet", "text": "1 से 50 तक की गिनती के लिए बोर्ड पर दिए गए चित्र जैसा ही चित्र बनाएँ। संख्या 20 के लिए बॉक्स में 2 दस के बंडल बनाएँ। दूसरा बॉक्स खाली छोड़ें।"},
                {"type": "bullet", "text": "इसी तरह 21 के लिए 2 दस के बंडल और 1 खुली तीली बनाएँ।"},
                {"type": "bullet", "text": "1 दस का बंडल = 1 दहाई।"},
@@ -45,9 +45,9 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "number 36 shown as three bundles of matchsticks and six loose matchsticks", "text": "36 | 36 | 3 दहाई यानी 30 और 6 = 36"},
+               {"type": "figure", "desc": "number 36 shown as three bundles of matchsticks and six loose matchsticks", "text": "36 36 3 दहाई यानी 30 और 6 = 36"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाकर संख्या कार्ड, दस के बंडल और तीलियाँ दें।"},
-               {"type": "bullet", "text": "एक बच्चा 21-50 तक का कोई भी संख्या कार्ड दिखाएगा। दूसरा बच्चा उस संख्या को बंडल और तीलियाँ का उपयोग करके दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।"},
+               {"type": "bullet", "text": "एक बच्चा 21-50 तक का कोई भी संख्या कार्ड दिखाएगा। दूसरा बच्चा उस संख्या को बंडल और तीलियों का उपयोग करके दस के समूह और खुली इकाइयों में बाँटकर लिखेगा।"},
                {"type": "bullet", "text": "5 बार के बाद भूमिकाएँ बदलें।"},
                {"type": "bullet", "text": "10 के 3 बंडल मतलब कितनी दहाई हैं?"},
                {"type": "bullet", "text": "ऐसी संख्याएँ बताएँ जिनमें दहाई का मान 40 हो।"}
@@ -55,7 +55,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
              "items": [
-               {"type": "figure", "desc": "teacher beside a green board showing 29 as two bundles and a question mark", "text": "29 | ?"},
+               {"type": "figure", "desc": "teacher beside a green board showing 29 as two bundles and a question mark", "text": "29 ?"},
                {"type": "bullet", "text": "2-3 उदाहरण दें। बोर्ड पर 21 से 50 के बीच की कोई भी संख्या तीलियों और बंडलों के चित्र के रूप में बनाएँ।"},
                {"type": "bullet", "text": "बच्चों से पूछें कि इस संख्या में कितनी दहाई या 10 के बंडल हैं और कितनी खुली इकाइयाँ हैं।"},
                {"type": "bullet", "text": "बच्चे इस सांख्य से आगे गिनती करते हुए 50 तक गिनें। बीच-बीच में संख्या भी पूछे।"},
@@ -86,7 +86,7 @@
              "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "boxed question", "text": "संख्याओं को इकाई और दहाई में बाँटिए - | 24 , 47, 43, 35"},
+               {"type": "figure", "desc": "boxed question", "text": "संख्याओं को इकाई और दहाई में बाँटिए - 24 , 47, 43, 35"},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ],
              "sections": []}

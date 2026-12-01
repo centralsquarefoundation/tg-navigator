@@ -34,7 +34,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "A bowl of pebbles labelled 10 and a second bowl with 1 pebble", "text": "10; 1; 10 और 1 = 11"},
+               {"type": "figure", "desc": "A bowl of pebbles labelled 10 and a second bowl with 1 pebble", "text": "10 1 10 और 1 = 11"},
                {"type": "bullet", "text": "बच्चों को एक कहानी सुनाएँ। एक बार एक कौआ बहुत प्यासा था। उसे घड़े में थोड़ा पानी दिखा। पानी नीचे था। कौए ने एक-एक करके घड़े में कंकड़ डालने शुरू किए। 1, 2, 3....उसने 14 कंकड़ डाल दिए। पानी ऊपर आ गया। कौए ने पानी पिया।"},
                {"type": "bullet", "text": "17 का संख्या कार्ड दिखाकर संख्या बताएँ"},
                {"type": "bullet", "text": "एक कटोरे में 10 कंकड़ गिनकर रखे। उस पर ‘10’ का संख्या कार्ड लगाएँ। दूसरे कटोरे में 1 कंकड़ ले। बताएँ, ‘10 और 1 मिलकर 11’। 11 का संख्या कार्ड दिखाएँ।"},
@@ -43,7 +43,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "A dotted circle with a group of 10 pebbles and 4 pebbles, pointing to the number 14", "text": "10; 4; 14"},
+               {"type": "figure", "desc": "A dotted circle with a group of 10 pebbles and 4 pebbles, pointing to the number 14", "text": "10 4 14"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ, फिर प्रत्येक समूह को 20-20 कंकड़ दें।"},
                {"type": "bullet", "text": "शिक्षक संख्या बोलेंगे। फिर बच्चे उतने कंकड़ गिनकर निकालेंगे और संख्या लिखेंगे।"},
                {"type": "bullet", "text": "14 कंकड़ दिखाकर पूछें कि मेरे पास 14 कंकड़ हैं, क्या मैं सही हूँ?"},

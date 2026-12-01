@@ -38,7 +38,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "A square paper folded into half and then quarter; and a paper torn into two halves and then four quarters", "text": "‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’; ‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’"},
+                {"type": "figure", "desc": "A square paper folded into half and then quarter; and a paper torn into two halves and then four quarters", "text": "‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’ ‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’"},
                 {"type": "bullet", "text": "एक चौकोर कागज़ दिखाएँ और आधा मोड़कर कहें : ‘यह भाग पूरे कागज़ का आधा हिस्सा है।’"},
                 {"type": "bullet", "text": "फिर एक बार और मोड़कर कहें, ‘यह भाग पूरे कागज़ का एक-चौथाई हिस्सा है।’"},
                 {"type": "bullet", "text": "अब पूरे कागज़ को दो बराबर भागों में फाड़ें और समझाएँ, ‘दो आधे हिस्से मिलकर एक पूरा बनाते हैं।’"},

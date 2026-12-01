@@ -32,11 +32,11 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "hands measuring a blackboard and a table in hand-spans and fingers", "text": "अमानक वस्तुओं से लम्बा मापना | ब्लैकबोर्ड = 5 बित्ता | टेबल = 4 बित्ता | टेबल = 36 उँगलियों"},
+           {"type": "figure", "desc": "hands measuring a blackboard and a table in hand-spans and fingers", "text": "अमानक वस्तुओं से लम्बा मापना ब्लैकबोर्ड = 5 बित्ता टेबल = 4 बित्ता टेबल = 36 उँगलियों"},
            {"type": "bullet", "text": "गैर मानक - गैर समान इकाइयों (उँगली, बित्ता आदि) का उपयोग कर मापन को समझना"},
-           {"type": "figure", "desc": "distance from window to brick wall measured with arms and footsteps", "text": "खिड़की से दरवाज़े तक की दूरी = 3 बाहु | खिड़की से दरवाज़े तक की दूरी = 5 कदम"},
+           {"type": "figure", "desc": "distance from window to brick wall measured with arms and footsteps", "text": "खिड़की से दरवाज़े तक की दूरी = 3 बाहु खिड़की से दरवाज़े तक की दूरी = 5 कदम"},
            {"type": "bullet", "text": "गैर मानक - गैर समान इकाइयों (बाहु, कदम आदि) का उपयोग कर मापन को समझना"},
-           {"type": "figure", "desc": "one hand holding a pencil box and one holding a bottle", "text": "हल्का: कम वजन | भारी: अधिक वजन"},
+           {"type": "figure", "desc": "one hand holding a pencil box and one holding a bottle", "text": "हल्का: कम वजन भारी: अधिक वजन"},
            {"type": "bullet", "text": "हल्का-भारी, सबसे हल्का और सबसे भारी की तुलना करते हुए समझना"}
          ],
          "sections": []},
@@ -65,8 +65,8 @@
            {"number": null, "heading": "समूह A", "minutes": null,
             "items": [
               {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
-              {"type": "figure", "desc": "door measured in footsteps and a two-column table of objects", "text": "दरवाजा =___कदम | वस्तु | लम्बाई माप | दीवार | ब्लैकबोर्ड | दरवाजा | अलमारी"},
-              {"type": "figure", "desc": "speech bubbles above a bottle, pencil, school bag and lunch box", "text": "कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?"}
+              {"type": "figure", "desc": "door measured in footsteps and a two-column table of objects", "text": "दरवाजा =___कदम वस्तु लम्बाई माप दीवार ब्लैकबोर्ड दरवाजा अलमारी"},
+              {"type": "figure", "desc": "speech bubbles above a bottle, pencil, school bag and lunch box", "text": "कौन-सी वस्तु सबसे हल्की है? कौन-सी वस्तु सबसे भारी है?"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

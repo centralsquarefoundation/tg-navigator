@@ -32,9 +32,9 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "a bowl filled from cups; one bowl equals four cups", "text": "एक कटोरी = 4 कप; गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना"},
-           {"type": "figure", "desc": "number card 21 with 2 bundles and 1 stick, and place-value table", "text": "21; 21; 2 दहाई यानी 20 | 1 इकाई; 21 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"},
-           {"type": "figure", "desc": "number card 51 with 5 bundles and 1 stick, and place-value table", "text": "51; 51; 5 दहाई यानी 50 | 1 इकाई; 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"}
+           {"type": "figure", "desc": "a bowl filled from cups; one bowl equals four cups", "text": "एक कटोरी = 4 कप गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना"},
+           {"type": "figure", "desc": "number card 21 with 2 bundles and 1 stick, and place-value table", "text": "21 21 2 दहाई यानी 20 1 इकाई 21 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"},
+           {"type": "figure", "desc": "number card 51 with 5 bundles and 1 stick, and place-value table", "text": "51 51 5 दहाई यानी 50 1 इकाई 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"}
          ],
          "sections": []},
         {"number": "2", "heading": null, "minutes": null,
@@ -62,8 +62,8 @@
            {"number": null, "heading": "समूह A", "minutes": null,
             "items": [
               {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
-              {"type": "figure", "desc": "a bottle poured into small cups, with a blank table", "text": "धारिता | इकाई | परिणाम; 1 बोतल = 6 छोटे कप"},
-              {"type": "figure", "desc": "number card 87 with 8 bundles and 7 sticks", "text": "87; 87; 8 दहाई यानी 80 और 7 = 87"}
+              {"type": "figure", "desc": "a bottle poured into small cups, with a blank table", "text": "धारिता इकाई परिणाम 1 बोतल = 6 छोटे कप"},
+              {"type": "figure", "desc": "number card 87 with 8 bundles and 7 sticks", "text": "87 87 8 दहाई यानी 80 और 7 = 87"}
             ],
             "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,

@@ -33,7 +33,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "A full 10 frame; a 10 frame with 5 dots; a 10 frame with 5 black and 5 red dots", "text": "10 फ्रेम; यह 10 नहीं है।; अब यह 10 है।"},
+               {"type": "figure", "desc": "A full 10 frame; a 10 frame with 5 dots; a 10 frame with 5 black and 5 red dots", "text": "10 फ्रेम यह 10 नहीं है। अब यह 10 है।"},
                {"type": "bullet", "text": "10 तीलियों को एक-एक गिनकर दिखाएँ और बताएँ कि ‘यह 10 का समूह हैं।’"},
                {"type": "bullet", "text": "10 फ्रेम बनाकर समझाएँ कि ‘यह 10 को दर्शाता है।’"},
                {"type": "bullet", "text": "फ्रेम में 5 बिंदु बनाएँ और बताएँ कि ‘10 बनाने के लिए 5 और बिंदु चाहिए।’"},
@@ -83,7 +83,7 @@
              ], "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "Boxed question with two rows of five dots", "text": "क्या यह 10 का समूह है? सही उत्तर पर (✓) लगाइए -; हाँ / नहीं"},
+               {"type": "figure", "desc": "Boxed question with two rows of five dots", "text": "क्या यह 10 का समूह है? सही उत्तर पर (✓) लगाइए - हाँ / नहीं"},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ], "sections": []}
           ]

@@ -35,17 +35,17 @@
         {"number": "1", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
-           {"type": "figure", "desc": "10 frames: a full frame, a frame with 5 dots, and a frame with 5 black and 5 red dots", "text": "10 फ्रेम; यह 10 नहीं है; अब यह 10 है"},
+           {"type": "figure", "desc": "10 frames: a full frame, a frame with 5 dots, and a frame with 5 black and 5 red dots", "text": "10 फ्रेम यह 10 नहीं है अब यह 10 है"},
            {"type": "text", "text": "10 के समहू में गिनती (टेन फ्रेम) को समझना"},
-           {"type": "figure", "desc": "A bowl of 10 pebbles and a bowl with 1 pebble", "text": "10; 1; 10 और 1 = 11"},
+           {"type": "figure", "desc": "A bowl of 10 pebbles and a bowl with 1 pebble", "text": "10 1 10 और 1 = 11"},
            {"type": "text", "text": "1 - 20 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की गिनती (कविता /कहानी का निर्माण)को समझना"},
-           {"type": "figure", "desc": "Two arrangements of 15 numbered coloured blocks with a speech bubble", "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; स्थान बदलने से कुल संख्या नहीं बदलती"},
+           {"type": "figure", "desc": "Two arrangements of 15 numbered coloured blocks with a speech bubble", "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 स्थान बदलने से कुल संख्या नहीं बदलती"},
            {"type": "text", "text": "1 - 20 तक के संख्याओं की गिनती को गिनने के सिद्धांत (Order irrelevency and abstraction) के साथ समझना"}
          ], "sections": []},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
-           {"type": "figure", "desc": "Flow: assessment tracker splits into two groups, both leading to procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "Flow: assessment tracker splits into two groups, both leading to procedural fluency", "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
          ], "sections": []},
         {"number": "3", "heading": null, "minutes": null,
@@ -68,7 +68,7 @@
             "items": [
               {"type": "text", "text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -"},
               {"type": "figure", "desc": "Ten pebbles in two rows with a speech bubble", "text": "10 हैं!"},
-              {"type": "figure", "desc": "A dotted circle with a group of 10 pebbles and 4 pebbles, pointing to 14", "text": "10; 4; 14"}
+              {"type": "figure", "desc": "A dotted circle with a group of 10 pebbles and 4 pebbles, pointing to 14", "text": "10 4 14"}
             ], "sections": []},
            {"number": null, "heading": "समूह B", "minutes": null,
             "items": [
@@ -77,7 +77,7 @@
          ]},
         {"number": "2", "heading": null, "minutes": null,
          "items": [
-           {"type": "figure", "desc": "Flow: both groups lead to worksheet and weekly revision, then to procedural fluency", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "figure", "desc": "Flow: both groups lead to worksheet and weekly revision, then to procedural fluency", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
          ], "sections": []},
         {"number": "3", "heading": null, "minutes": null,

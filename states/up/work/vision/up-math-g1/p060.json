@@ -33,7 +33,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "one hand holding a pencil box (higher) and one holding a bottle (lower)", "text": "हल्का: कम वजन | भारी: अधिक वजन"},
+               {"type": "figure", "desc": "one hand holding a pencil box (higher) and one holding a bottle (lower)", "text": "हल्का: कम वजन भारी: अधिक वजन"},
                {"type": "bullet", "text": "समझाएँ कि वस्तुओं को उठाते समय हम उनका भार/वज़न महसूस करते हैं।"},
                {"type": "bullet", "text": "एक हाथ में पेंसिल बॉक्स और दूसरे हाथ में भरी हुई बोतल रखें। समझाएँ, जिस हाथ में अधिक वज़न महसूस हो, वह वस्तु भारी है।"},
                {"type": "bullet", "text": "भरी हुई बोतल का वजन पेंसिल बॉक्स से अधिक है, इसलिए बोतल भारी है।"},
@@ -44,7 +44,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "speech bubbles above a bottle, pencil, school bag and lunch box", "text": "कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?"},
+               {"type": "figure", "desc": "speech bubbles above a bottle, pencil, school bag and lunch box", "text": "कौन-सी वस्तु सबसे हल्की है? कौन-सी वस्तु सबसे भारी है?"},
                {"type": "bullet", "text": "3-3 बच्चों के समूह बनाएँ और उन्हें कक्षा में उपलब्ध वस्तुओं को अपने पास रखने को कहें।"},
                {"type": "bullet", "text": "पहला बच्चा वस्तुओं की संख्या बताएगा, दूसरा बच्चा क्रम अनुसार वस्तुएँ देगा और तीसरा बच्चा बताएगा कौन-सी वस्तु सबसे भारी और कौन-सी सबसे हल्की है।"},
                {"type": "bullet", "text": "सबसे भारी वस्तु कौन-सी है?"},
@@ -88,7 +88,7 @@
              "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "boxed question", "text": "बताइए कि इन वस्तुओं में से कौन-सी वस्तु चम्मच से हल्की होगी- | झाड़ु, मेज़, फ़ोन, जूता, माचिस की तीली, सेब"},
+               {"type": "figure", "desc": "boxed question", "text": "बताइए कि इन वस्तुओं में से कौन-सी वस्तु चम्मच से हल्की होगी- झाड़ु, मेज़, फ़ोन, जूता, माचिस की तीली, सेब"},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ],
              "sections": []}

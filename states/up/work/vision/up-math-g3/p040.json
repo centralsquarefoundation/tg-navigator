@@ -26,7 +26,7 @@
             {
               "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "three concentric circles drawn on the floor", "text": "सौ / दस / खुले"},
+                {"type": "figure", "desc": "three concentric circles drawn on the floor", "text": "सौ दस खुले"},
                 {"type": "bullet", "text": "शिक्षक फर्श पर प्रदर्शित चित्र बनाएं।"},
                 {"type": "bullet", "text": "बारी-बारी से एक-एक बच्चे को आगे बुलाएं।"},
                 {"type": "bullet", "text": "बच्चे को कुछ कंकड़ देकर चित्र पर उछालने को कहें।"},

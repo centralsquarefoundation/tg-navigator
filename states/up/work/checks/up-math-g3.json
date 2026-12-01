@@ -30,8 +30,8 @@
  "groups": 23,
  "textcheck": {
   "checked": 3872,
-  "exact": 2350,
-  "close": 1468,
+  "exact": 2351,
+  "close": 1467,
   "mismatch": 54
  },
  "issues": [
@@ -230,7 +230,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.58): «○ ○ ○ → 3 बार एक → 3 X 1 = 3; ○○ ○○ ○○ → 3 बार दो → =; ○○○ ○○○ ○○○ → =»",
+   "msg": "vision and PDF text differ (similarity 0.58): «○ ○ ○ → 3 बार एक → 3 X 1 = 3 ○○ ○○ ○○ → 3 बार दो → = ○○○ ○○○ ○○○ → =»",
    "lesson": "up-math-g3-w02-d03",
    "page": 25,
    "doc": "up-math-g3"
@@ -622,7 +622,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.67): «सौ / दस / खुले»",
+   "msg": "vision and PDF text differ (similarity 0.67): «सौ दस खुले»",
    "lesson": "up-math-g3-w06-d02",
    "page": 40,
    "doc": "up-math-g3"
@@ -678,7 +678,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.8): «127 / 100 / 20 / 7»",
+   "msg": "vision and PDF text differ (similarity 0.8): «127 100 20 7»",
    "lesson": "up-math-g3-w06-d03",
    "page": 41,
    "doc": "up-math-g3"
@@ -694,7 +694,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «135= □ + □ + □ / 421= □ + □ + □»",
+   "msg": "vision and PDF text differ (similarity 0.0): «135= □ + □ + □ 421= □ + □ + □»",
    "lesson": "up-math-g3-w06-d03",
    "page": 41,
    "doc": "up-math-g3"
@@ -790,7 +790,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.33): «4 + 0 = ---? / 0 + 4 = ---? / 6 - 0 = ---? / 8 + 0 = ---?»",
+   "msg": "vision and PDF text differ (similarity 0.33): «4 + 0 = ---? 0 + 4 = ---? 6 - 0 = ---? 8 + 0 = ---?»",
    "lesson": "up-math-g3-w07-d02",
    "page": 44,
    "doc": "up-math-g3"
@@ -1878,7 +1878,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.8): «256, 200, 50, 6»",
+   "msg": "vision and PDF text differ (similarity 0.8): «256 200 50 6»",
    "lesson": "up-math-g3-w18-d01",
    "page": 85,
    "doc": "up-math-g3"
@@ -1886,7 +1886,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.0): «582 = --- + -- +-, --- = 800 + 30 + 4»",
+   "msg": "vision and PDF text differ (similarity 0.0): «582 = --- + -- +- --- = 800 + 30 + 4»",
    "lesson": "up-math-g3-w18-d01",
    "page": 85,
    "doc": "up-math-g3"

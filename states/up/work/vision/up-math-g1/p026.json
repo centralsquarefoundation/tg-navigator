@@ -30,7 +30,7 @@
               {"type": "bullet", "text": "अगर 8 बोला जाए, तो क्या 7 वस्तु रखना सही होगा? क्यों?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "Number card 6 with an arrow to a tracing box of 6, and six counters numbered 1 to 6", "text": "6 → 6 | 1 2 3 4 5 6"},
+              {"type": "figure", "desc": "Number card 6 with an arrow to a tracing box of 6, and six counters numbered 1 to 6", "text": "6 → 6 1 2 3 4 5 6"},
               {"type": "bullet", "text": "बच्चों को एक कहानी सुनाएँ। गर्मी के दिन थे। जंगल में जानवरों को बहुत प्यास लगी थी। वे तालाब की ओर गए। सबसे पहले 1 हिरण आया। उसने पानी पिया। फिर 2 खरगोश, 3 बंदर, 4 चिड़ियाँ और 5 भालू आए।"},
               {"type": "bullet", "text": "कहानी को 9 तक बढ़ाएँ।"},
               {"type": "bullet", "text": "समझाएँ कि जितने जानवर हैं उतनी ही संख्या बोली जाती है। अब 6 कंकड़ उठाकर एक-एक गिनें और कहें, ‘ये 6 कंकड़ हैं।’ ऐसा 1 से 9 के लिए दोहराएँ।"},
@@ -38,7 +38,7 @@
               {"type": "bullet", "text": "संख्या 5 के लिए कितने कंकड़ दिखाओगे?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
-              {"type": "figure", "desc": "Circled 7, seven counters numbered 1 to 7 with an arrow to a box with a dotted 7", "text": "7 | 1 2 3 4 5 6 7 | 7"},
+              {"type": "figure", "desc": "Circled 7, seven counters numbered 1 to 7 with an arrow to a box with a dotted 7", "text": "7 1 2 3 4 5 6 7 → 7"},
               {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और प्रत्येक समूह को 9-9 कंकड़ दें।"},
               {"type": "bullet", "text": "शिक्षक संख्या बोलेंगे और बच्चे कंकड़ गिनकर संख्या लिखेंगे।"},
               {"type": "bullet", "text": "4 कंकड़ दिखाकर पूछें कि मेरे पास 4 कंकड़ हैं, क्या मैं सही हूँ?"},

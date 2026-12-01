@@ -29,7 +29,7 @@
               {"type": "bullet", "text": "मेरे एक हाथ में एक किताब और दूसरे में एक माचिस की डिब्बी है। मेरे कौन से हाथ में ज़्यादा भार है?"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
-              {"type": "figure", "desc": "a simple balance with two pans, then the balance tipped with a book on one pan and a pencil on the other", "text": "पलड़ा; पलड़ा"},
+              {"type": "figure", "desc": "a simple balance with two pans, then the balance tipped with a book on one pan and a pencil on the other", "text": "पलड़ा पलड़ा"},
               {"type": "bullet", "text": "कक्षा में एक सरल तराजू लाएँ और बच्चों को इसकी कार्यप्रणाली समझाएँ।"},
               {"type": "bullet", "text": "दोनों पलड़ों में अलग-अलग वस्तुएँ रखें। जो पलड़ा नीचे जाएगा, वह भारी वस्तु का संकेत देता है।"},
               {"type": "bullet", "text": "एक पलड़े में पुस्तक और दूसरे पलड़े में पेंसिल रखें। पुस्तक वाला पलड़ा नीचे जाएगा, यानी पुस्तक भारी है। पेंसिल वाला पलड़ा ऊपर जाएगा, यानी पेंसिल हल्की हैं।"},
@@ -38,7 +38,7 @@
               {"type": "bullet", "text": "हल्की वस्तु रखने पर तराजू किस तरफ अधिक झुकता है? क्यों।"}
             ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
-              {"type": "figure", "desc": "pairs of objects (pencil and book, small ball and big ball, full and empty bottle, glue bottle and clay lump) beside an empty two-column table", "text": "हल्का | भारी"},
+              {"type": "figure", "desc": "pairs of objects (pencil and book, small ball and big ball, full and empty bottle, glue bottle and clay lump) beside an empty two-column table", "text": "हल्का भारी"},
               {"type": "bullet", "text": "2-2 बच्चों की जोड़ियाँ बनाएँ।"},
               {"type": "bullet", "text": "जोड़ियों को कुछ वस्तुओं की तुलना करने को कहें। जैसे - किताब और पेंसिल, रबर की गेंद और कागज़ की गेंद, पानी की बोतल - भरी और खाली, गोंद की बोतल और मिट्टी का टुकड़ा।"},
               {"type": "bullet", "text": "बच्चों से चर्चा कराएँ कि कौन-सी वस्तु भारी है और क्यों।"},

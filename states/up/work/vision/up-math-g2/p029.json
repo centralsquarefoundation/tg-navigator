@@ -32,7 +32,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "A bead string showing 6 jumps back from 14 to 8", "text": "14 - 6 = ?; 6 बार पीछे!; 8; 14; 14 में से 6 घटाने पर 8 बचा"},
+               {"type": "figure", "desc": "A bead string showing 6 jumps back from 14 to 8", "text": "14 - 6 = ? 6 बार पीछे! 8 14 14 में से 6 घटाने पर 8 बचा"},
                {"type": "bullet", "text": "बोर्ड पर 14 - 6 = ? लिखें।"},
                {"type": "bullet", "text": "समझाएँ कि घटाव करते समय हम हमेशा बड़ी संख्या, यानी 14 से शुरुआत करते हैं।"},
                {"type": "bullet", "text": "अब हमें 6 घटाने हैं, इसलिए 14 से शुरू कर 6 कदम पीछे गिनेंगे। 14 से 6 कदम पीछे - 13, 12, 11, 10, 9, 8। इस तरह हम 8 पर पहुँचते हैं।"},
@@ -44,7 +44,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "Two number-card bundles (10, 12, 20 and 1, 5, 9) with cards 12 and 5 drawn out", "text": "10 12 20; 12; 1 5 9; 5; 12 - 5 = ?"},
+               {"type": "figure", "desc": "Two number-card bundles (10, 12, 20 and 1, 5, 9) with cards 12 and 5 drawn out", "text": "10 12 20 12 1 5 9 5 12 - 5 = ?"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और उन्हें दो प्रकार के संख्या कार्डो (10-20 और 1-9) के बंडल दें।"},
                {"type": "bullet", "text": "दोनों बच्चे एक-एक कार्ड उठाएँगे और दोनों संख्याओं का घटाव करेंगे।"},
                {"type": "bullet", "text": "इस प्रक्रिया को 7-8 बार दोहराएँ।"},
@@ -53,7 +53,7 @@
              ], "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
              "items": [
-               {"type": "figure", "desc": "A teacher beside a green board with four subtraction sums", "text": "13 - 4; 15 - 3; 10 - 5; 18 - 9"},
+               {"type": "figure", "desc": "A teacher beside a green board with four subtraction sums", "text": "13 - 4 15 - 3 10 - 5 18 - 9"},
                {"type": "bullet", "text": "शिक्षक बोर्ड पर घटाव के कुछ प्रश्न लिखें। जैसे, 13 - 4, 15 - 3, 18 -9 आदि।"},
                {"type": "bullet", "text": "कुछ बच्चों को बुलाकर बोर्ड पर उन प्रश्नों को हल करने को कहें।"},
                {"type": "bullet", "text": "बाकी बच्चे यही अभ्यास अपनी कॉपी में पूरा करें।"},
@@ -84,7 +84,7 @@
              ], "sections": []},
             {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
              "items": [
-               {"type": "figure", "desc": "Boxed sum with an empty answer box", "text": "हल कीजिए -; 15 - 4 ="},
+               {"type": "figure", "desc": "Boxed sum with an empty answer box", "text": "हल कीजिए - 15 - 4 ="},
                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
              ], "sections": []}
           ]

@@ -35,7 +35,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
              "items": [
-               {"type": "figure", "desc": "distance from window to a brick wall measured with arms and with footsteps", "text": "अमानक वस्तुओं से लंबाई मापना | खिड़की से दरवाज़े तक की दूरी = 3 बाहु | खिड़की से दरवाज़े तक की दूरी = 5 कदम"},
+               {"type": "figure", "desc": "distance from window to a brick wall measured with arms and with footsteps", "text": "अमानक वस्तुओं से लंबाई मापना खिड़की से दरवाज़े तक की दूरी = 3 बाहु खिड़की से दरवाज़े तक की दूरी = 5 कदम"},
                {"type": "bullet", "text": "दीवार की लम्बाई बाहु फैलाकर और फिर बाहुओं को एक-एक करके आगे रखते हुए मापें।"},
                {"type": "bullet", "text": "बताएँ कि बाहुओं की कुल संख्या ही उस वस्तु की दीवार की लम्बाई है।"},
                {"type": "bullet", "text": "खिड़की से दरवाज़े तक की दूरी को पहले बाहु से और फिर कदम से मापकर दिखाएँ।"},
@@ -46,7 +46,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
              "items": [
-               {"type": "figure", "desc": "door measured in footsteps and a two-column table of objects", "text": "दरवाजा =___कदम | वस्तु | लंबाई माप | दीवार | ब्लैक बोर्ड | दरवाजा | अलमारी"},
+               {"type": "figure", "desc": "door measured in footsteps and a two-column table of objects", "text": "दरवाजा =___कदम वस्तु लंबाई माप दीवार ब्लैक बोर्ड दरवाजा अलमारी"},
                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ, सबकी कॉपी में ‘वस्तु’ और ‘लम्बाई माप’ कॉलम बनवाएँ।"},
                {"type": "bullet", "text": "शिक्षक वस्तुओं के नाम बताएँ और बाहु या कदम की सहायता से लम्बाई नापेंगे, जैसे दरवाज़ा, बोर्ड।"},
                {"type": "bullet", "text": "दीवार की लम्बाई क्या है?"},
@@ -56,7 +56,7 @@
              "sections": []},
             {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
              "items": [
-               {"type": "figure", "desc": "teacher beside a green board with fill-in sentences", "text": "दीवार की लम्बाई ____बाहु/कदम है। | फर्श से चित्र की ऊँचाई ____बाहु/कदम है। | खिड़की की लम्बाई ____ बाहु/कदम है।"},
+               {"type": "figure", "desc": "teacher beside a green board with fill-in sentences", "text": "दीवार की लम्बाई ____बाहु/कदम है। फर्श से चित्र की ऊँचाई ____बाहु/कदम है। खिड़की की लम्बाई ____ बाहु/कदम है।"},
                {"type": "bullet", "text": "शिक्षक बोर्ड पर कुछ वस्तुओं के नाम लिखें।"},
                {"type": "bullet", "text": "कुछ बच्चों को बुलाकर बोर्ड पर उन वस्तुओं की लम्बाई बाहु/कदम से मापने को कहें।"},
                {"type": "bullet", "text": "बाकी बच्चे वही अभ्यास स्वयं करेंगे और अपनी कॉपी में अपनी माप लिखेंगे।"},

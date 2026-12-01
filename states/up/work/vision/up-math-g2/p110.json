@@ -37,7 +37,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
               "items": [
-                {"type": "figure", "desc": "Play notes and coins of different values, and a ₹50 note beside five matchstick bundles", "text": "₹ 10, ₹ 20, ₹ 50, ₹100, ₹ 500, ₹ 1, ₹ 2, ₹ 5, ₹ 10, ₹ 50"},
+                {"type": "figure", "desc": "Play notes and coins of different values, and a ₹50 note beside five matchstick bundles", "text": "₹ 10 ₹ 20 ₹ 50 ₹100 ₹ 500 ₹ 1 ₹ 2 ₹ 5 ₹ 10 ₹ 50"},
                 {"type": "bullet", "text": "₹100, ₹50, ₹20, ₹10 के नोट और ₹5, ₹2, ₹1 के सिक्के बच्चों को दिखाएँ।"},
                 {"type": "bullet", "text": "समझाएँ कि नोट सिक्कों पर लिखी संख्या ही उनका मूल्य बताती है।"},
                 {"type": "bullet", "text": "बताएँ कि जैसे संख्याओं को जोड़ते हैं, वैसे ही नोटों और सिक्कों के मूल्य को जोड़कर कुल राशि मिलती है। इसी तरह दैनिक जीवन में लेन-देन करते हैं।"},
@@ -50,7 +50,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
               "items": [
-                {"type": "figure", "desc": "Two ₹10 notes and two ₹2 coins shown as two bundles of ten matchsticks and four loose sticks equal to ₹24", "text": "₹ 10, ₹ 10, ₹24"},
+                {"type": "figure", "desc": "Two ₹10 notes and two ₹2 coins shown as two bundles of ten matchsticks and four loose sticks equal to ₹24", "text": "₹ 10 ₹ 10 ₹24"},
                 {"type": "bullet", "text": "दो-दो बच्चों की जोड़ियाँ बनाएँ और उन्हें कुछ खेल-मुद्राएँ और तीली/बंडल दें।"},
                 {"type": "bullet", "text": "पहला बच्चा 2-3 खेल-मुद्राएँ दिखाएगा। दूसरा बच्चा एक-एक करके सिक्कों और नोटों को पहचानेगा और तीलियों/बंडल की मदद से उनका कुल मान निकालेगा।"},
                 {"type": "bullet", "text": "5 बार के बाद अपनी भूमिकाएँ बदलेंगे।"},
@@ -62,7 +62,7 @@
             {
               "number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
               "items": [
-                {"type": "figure", "desc": "Teacher beside a green board showing a ₹50 note and ₹5 coin, and ₹10, ₹5, ₹1, ₹1 coins, each '= ?'", "text": "₹50 रुपये, ₹5 रुपये, = ?, ₹10 रुपये, ₹5 रुपये, ₹1 रुपये, ₹1 रुपये, = ?"},
+                {"type": "figure", "desc": "Teacher beside a green board showing a ₹50 note and ₹5 coin, and ₹10, ₹5, ₹1, ₹1 coins, each '= ?'", "text": "₹50 रुपये ₹5 रुपये = ? ₹10 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?"},
                 {"type": "bullet", "text": "बोर्ड पर ₹1 से ₹100 तक के नोटों और सिक्कों के कुछ समूह बनाएँ।"},
                 {"type": "bullet", "text": "कुछ बच्चों को बोर्ड पर बुलाकर उनसे नोट/सिक्का पहचान कर उनका मान और कुल राशि बताने को कहें।"},
                 {"type": "bullet", "text": "बाकी बच्चे वही अभ्यास अपनी कॉपी में करेंगे।"},
