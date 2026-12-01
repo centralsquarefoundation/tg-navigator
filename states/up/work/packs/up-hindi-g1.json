@@ -123,7 +123,8 @@
     55
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "मीना का परिवार"
   },
   {
    "id": "up-hindi-g1-w16",
@@ -140,7 +141,8 @@
     61
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "दादा-दादी · रीना का दिन"
   },
   {
    "id": "up-hindi-g1-w17",
@@ -157,7 +159,8 @@
     67
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "रानी भी · मिठाई"
   },
   {
    "id": "up-hindi-g1-w18",
@@ -174,7 +177,8 @@
     73
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "तीन साथी · वाह, मेरे घोड़े"
   },
   {
    "id": "up-hindi-g1-w19",
@@ -191,7 +195,8 @@
     79
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "खतरे में साँप · आलू की सड़क"
   },
   {
    "id": "up-hindi-g1-w21",
@@ -208,7 +213,8 @@
     86
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "झूलम-झूली · भुट्टे"
   },
   {
    "id": "up-hindi-g1-w22",
@@ -225,7 +231,8 @@
     92
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "फूली रोटी · मेला"
   },
   {
    "id": "up-hindi-g1-w23",
@@ -242,7 +249,8 @@
     98
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "बरखा और मेघा · होली"
   },
   {
    "id": "up-hindi-g1-w24",
@@ -259,7 +267,8 @@
     104
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "जन्मदिवस पर पेड़ लगाओ · हवा"
   },
   {
    "id": "up-hindi-g1-w25",
@@ -276,7 +285,8 @@
     110
    ],
    "opener_page": null,
-   "doc": "up-hindi-g1"
+   "doc": "up-hindi-g1",
+   "name": "कितनी प्यारी है ये दुनिया · चाँद का बच्चा"
   }
  ],
  "lessons": [
@@ -29805,6 +29815,12 @@
   }
  ],
  "missing_pages": [],
+ "materials": {
+  "lessons_with_list": 90,
+  "kept": 315,
+  "dropped": [],
+  "missing_lessons": []
+ },
  "figures": {
   "placed": 79,
   "merged": 0,
@@ -29812,12 +29828,6 @@
   "unplaced": [],
   "blank": [],
   "whole_page": 0
- },
- "materials": {
-  "lessons_with_list": 90,
-  "kept": 315,
-  "dropped": [],
-  "missing_lessons": []
  },
  "reconcile": {
   "totals": {

@@ -598,7 +598,7 @@ function viewPage(doc, n, from) {
 function viewGuide() {
   return `<h1>${t('मूल संदर्शिका', 'Original guide')}</h1>
   <p class="muted">${esc(gradeOf(GUIDE))} · ${esc(subjectOf(GUIDE))}. ${t('संदर्शिका के मूल पृष्ठ, जैसे छपे हैं।', 'The guide pages as printed.')}</p>
-  ${(GUIDE.sections || []).map((s) => `<a class="lesson-card" href="#/page/${s.doc || GUIDE.doc}/${s.pages[0]}"><span class="kicker">PDF ${t('पृष्ठ', 'pages')} ${s.pages[0]}–${s.pages[1]}</span><span class="summary">${esc(L(s.title))}</span><span class="open">${t('पृष्ठ खोलें →', 'Open pages →')}</span></a>`).join('')}
+  ${(GUIDE.sections || []).map((s) => `<a class="lesson-card" href="#/page/${s.doc || GUIDE.doc}/${s.pages[0]}"><span class="kicker">PDF ${t('पृष्ठ', s.pages[0] === s.pages[1] ? 'page' : 'pages')} ${s.pages[0] === s.pages[1] ? s.pages[0] : `${s.pages[0]}–${s.pages[1]}`}</span><span class="summary">${esc(L(s.title))}</span><span class="open">${t('पृष्ठ खोलें →', 'Open pages →')}</span></a>`).join('')}
   ${footer()}`;
 }
 

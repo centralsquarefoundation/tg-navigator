@@ -106,7 +106,8 @@
     48
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "नीमा की दादी"
   },
   {
    "id": "up-hindi-g2-w06",
@@ -123,7 +124,8 @@
     54
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "घर · माला की चाँदी की पायल"
   },
   {
    "id": "up-hindi-g2-w07",
@@ -140,7 +142,8 @@
     60
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "माँ · ममता का घर"
   },
   {
    "id": "up-hindi-g2-w08",
@@ -157,7 +160,8 @@
     66
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "झूला · कद्दू जी की बारात"
   },
   {
    "id": "up-hindi-g2-w09",
@@ -174,7 +178,8 @@
     72
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "तीन दोस्त"
   },
   {
    "id": "up-hindi-g2-w10",
@@ -191,7 +196,8 @@
     78
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "दुनिया रंग-बिरंगी · कौन"
   },
   {
    "id": "up-hindi-g2-w11",
@@ -208,7 +214,8 @@
     84
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "बैंगनी जोजो"
   },
   {
    "id": "up-hindi-g2-w12",
@@ -225,7 +232,8 @@
     90
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "तोसिया का सपना"
   },
   {
    "id": "up-hindi-g2-w14",
@@ -242,7 +250,8 @@
     97
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "तालाब"
   },
   {
    "id": "up-hindi-g2-w15",
@@ -259,7 +268,8 @@
     103
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "नन्हा पौधा · किसान"
   },
   {
    "id": "up-hindi-g2-w16",
@@ -276,7 +286,8 @@
     109
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "गिलहरी और कौआ"
   },
   {
    "id": "up-hindi-g2-w17",
@@ -293,7 +304,8 @@
     115
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "बरसात और मेंढक"
   },
   {
    "id": "up-hindi-g2-w18",
@@ -310,7 +322,8 @@
     121
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "कुसंगति का फल"
   },
   {
    "id": "up-hindi-g2-w19",
@@ -327,7 +340,8 @@
     127
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "आउट"
   },
   {
    "id": "up-hindi-g2-w21",
@@ -344,7 +358,8 @@
     134
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "छुपन-छुपाई"
   },
   {
    "id": "up-hindi-g2-w22",
@@ -361,7 +376,8 @@
     140
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "हाथी साइकिल चला रहा था · चार दिशाएँ"
   },
   {
    "id": "up-hindi-g2-w23",
@@ -378,7 +394,8 @@
     146
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "चंदा मामा · गिरे ताल में चंदा मामा"
   },
   {
    "id": "up-hindi-g2-w24",
@@ -395,7 +412,8 @@
     152
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "सबसे बड़ा छाता"
   },
   {
    "id": "up-hindi-g2-w25",
@@ -412,7 +430,8 @@
     158
    ],
    "opener_page": null,
-   "doc": "up-hindi-g2"
+   "doc": "up-hindi-g2",
+   "name": "बादल"
   }
  ],
  "lessons": [
@@ -42888,6 +42907,12 @@
   }
  ],
  "missing_pages": [],
+ "materials": {
+  "lessons_with_list": 138,
+  "kept": 501,
+  "dropped": [],
+  "missing_lessons": []
+ },
  "figures": {
   "placed": 69,
   "merged": 0,
@@ -42895,12 +42920,6 @@
   "unplaced": [],
   "blank": [],
   "whole_page": 0
- },
- "materials": {
-  "lessons_with_list": 138,
-  "kept": 501,
-  "dropped": [],
-  "missing_lessons": []
  },
  "reconcile": {
   "totals": {

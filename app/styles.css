@@ -50,19 +50,22 @@ a { color: var(--brand-ink); }
 
 /* ---------- header ---------- */
 .top { position: sticky; top: 0; z-index: 20; background: var(--brand); color: var(--on-brand); box-shadow: var(--shadow); }
-.brand-row { display: flex; align-items: center; gap: 8px; padding: 8px 12px 6px; flex-wrap: wrap; max-width: 860px; margin: 0 auto; }
-.brand { display: flex; align-items: center; gap: 8px; color: var(--on-brand); text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; flex: 1 1 auto; min-width: 0; }
+.brand-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand size" "pick pick"; align-items: center; gap: 6px 8px; padding: 8px 12px 6px; max-width: 860px; margin: 0 auto; }
+/* The header has the same shape in every state: logos + title, text size, then the pickers.
+   Nothing here depends on how many logos a state has or how long its name is (they only wrap
+   inside their own cell), so pickers never move between states. */
+.brand { grid-area: brand; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--on-brand); text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; min-width: 0; }
 .brand-logos { display: flex; align-items: center; gap: 6px; flex: none; }
 .brand-logos img { height: 38px; width: auto; background: #fff; border-radius: 8px; padding: 2px; }
-.brand-name { line-height: 1.2; overflow: hidden; text-overflow: ellipsis; }
+.brand-name { line-height: 1.2; min-width: 0; flex: 1 1 12em; }
 .brand-name small { display: block; font-weight: 500; font-size: 13px; opacity: .85; }
-.pickers { display: flex; gap: 6px; flex: 1 1 100%; }
+.pickers { grid-area: pick; display: flex; gap: 6px; }
 .pickers label { flex: 1 1 0; min-width: 0; }
 .pickers select { width: 100%; min-height: 44px; border: 0; border-radius: var(--radius-s); padding: 4px 8px; font: inherit; font-size: var(--fs-small); font-weight: 600; color: var(--ink); background: #fff; }
 .tabs { display: flex; max-width: 860px; margin: 0 auto; }
 .tabs a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; color: var(--on-brand); text-decoration: none; font-weight: 600; font-size: var(--fs-small); border-bottom: 4px solid transparent; }
 .tabs a[aria-current="page"] { border-bottom-color: var(--accent); }
-@media (min-width: 600px) { .pickers { flex: 0 1 380px; } }
+@media (min-width: 900px) { .brand-row { grid-template-columns: minmax(0, 1fr) auto minmax(0, 400px); grid-template-areas: "brand size pick"; } }
 
 /* ---------- layout ---------- */
 main { max-width: 860px; margin: 0 auto; padding: 14px 12px 96px; }
@@ -214,7 +217,7 @@ mark { background: var(--accent-tint); }
 .teach-nav .btn { flex: 1 1 0; }
 
 /* ---------- usability review fixes ---------- */
-.textsize { display: flex; gap: 4px; flex: none; }
+.textsize { grid-area: size; display: flex; gap: 4px; }
 .textsize button { min-width: 44px; min-height: 44px; border: 1px solid rgba(255, 255, 255, .6); background: transparent; color: var(--on-brand); border-color: currentColor; border-radius: var(--radius-s); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
 body.teach-mode .top { display: none; }
 body.teach-mode .teach { padding-top: 8px; }

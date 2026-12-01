@@ -106,7 +106,8 @@
     48
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "सीखो"
   },
   {
    "id": "up-hindi-g3-w06",
@@ -123,7 +124,8 @@
     54
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "चींटी"
   },
   {
    "id": "up-hindi-g3-w07",
@@ -140,7 +142,8 @@
     60
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "कितने पैर"
   },
   {
    "id": "up-hindi-g3-w08",
@@ -157,7 +160,8 @@
     66
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "बया हमारी चिड़िया रानी"
   },
   {
    "id": "up-hindi-g3-w09",
@@ -174,7 +178,8 @@
     72
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "आम का पेड़"
   },
   {
    "id": "up-hindi-g3-w10",
@@ -191,7 +196,8 @@
     78
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "घुमक्कड़ तारक"
   },
   {
    "id": "up-hindi-g3-w11",
@@ -208,7 +214,8 @@
     84
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "मित्र को पत्र"
   },
   {
    "id": "up-hindi-g3-w12",
@@ -225,7 +232,8 @@
     90
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "चतुर गीदड़"
   },
   {
    "id": "up-hindi-g3-w14",
@@ -242,7 +250,8 @@
     97
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "प्रकृति पर्व फूलदेई"
   },
   {
    "id": "up-hindi-g3-w15",
@@ -259,7 +268,8 @@
     103
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "रस्साकशी"
   },
   {
    "id": "up-hindi-g3-w16",
@@ -276,7 +286,8 @@
     109
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "एक जादुई पिटारा"
   },
   {
    "id": "up-hindi-g3-w17",
@@ -293,7 +304,8 @@
     115
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "अपना-अपना काम"
   },
   {
    "id": "up-hindi-g3-w18",
@@ -310,7 +322,8 @@
     121
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "पेड़ों की अम्मा थिमक्का"
   },
   {
    "id": "up-hindi-g3-w19",
@@ -327,7 +340,8 @@
     127
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "किसान की होशियारी"
   },
   {
    "id": "up-hindi-g3-w21",
@@ -344,7 +358,8 @@
     134
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "लोकगीत"
   },
   {
    "id": "up-hindi-g3-w22",
@@ -361,7 +376,8 @@
     140
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "चंद्रयान"
   },
   {
    "id": "up-hindi-g3-w23",
@@ -378,7 +394,8 @@
     146
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "चंद्रयान"
   },
   {
    "id": "up-hindi-g3-w24",
@@ -395,7 +412,8 @@
     152
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "वाराणसी की यात्रा"
   },
   {
    "id": "up-hindi-g3-w25",
@@ -412,7 +430,8 @@
     158
    ],
    "opener_page": null,
-   "doc": "up-hindi-g3"
+   "doc": "up-hindi-g3",
+   "name": "भारत है मेरा घर"
   }
  ],
  "lessons": [
@@ -42822,6 +42841,12 @@
   }
  ],
  "missing_pages": [],
+ "materials": {
+  "lessons_with_list": 138,
+  "kept": 503,
+  "dropped": [],
+  "missing_lessons": []
+ },
  "figures": {
   "placed": 70,
   "merged": 0,
@@ -42829,12 +42854,6 @@
   "unplaced": [],
   "blank": [],
   "whole_page": 0
- },
- "materials": {
-  "lessons_with_list": 138,
-  "kept": 503,
-  "dropped": [],
-  "missing_lessons": []
  },
  "reconcile": {
   "totals": {

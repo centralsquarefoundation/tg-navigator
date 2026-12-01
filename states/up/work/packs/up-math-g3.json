@@ -32807,6 +32807,12 @@
   }
  ],
  "missing_pages": [],
+ "materials": {
+  "lessons_with_list": 102,
+  "kept": 482,
+  "dropped": [],
+  "missing_lessons": []
+ },
  "figures": {
   "placed": 2,
   "merged": 161,
@@ -32814,12 +32820,6 @@
   "unplaced": [],
   "blank": [],
   "whole_page": 0
- },
- "materials": {
-  "lessons_with_list": 102,
-  "kept": 482,
-  "dropped": [],
-  "missing_lessons": []
  },
  "reconcile": {
   "totals": {
