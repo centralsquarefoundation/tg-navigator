@@ -1,0 +1,17 @@
+{"pdf_page": 56, "figures": [
+  {"bbox": [0.1, 0.348, 0.29, 0.45],
+   "unit": {"week": "18", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "4 + 3 = 7, 9 - 2 = 7 and a number bond for 17 with 8 + 9 and 19 - 2"},
+  {"bbox": [0.085, 0.486, 0.315, 0.565],
+   "unit": {"week": "18", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Number card 18 with blanks: __ + __ = 18 and __ - __ = 18"},
+  {"bbox": [0.08, 0.607, 0.3, 0.71],
+   "unit": {"week": "18", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: 5 + __ = 15 = __ - 5 and 8 + __ = 17 = __ - 3"}
+]}

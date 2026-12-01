@@ -1,0 +1,9 @@
+{"pdf_page": 30, "figures": [
+  {"bbox": [0.21, 0.39, 0.42, 0.49], "unit": {"week": "3", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Two bead strings showing 9 + 7 = 16 by moving 7 steps ahead"},
+  {"bbox": [0.43, 0.395, 0.66, 0.49], "unit": {"week": "3", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Part-whole bar model: 8 books plus 4 books = 12 books"},
+  {"bbox": [0.67, 0.38, 0.9, 0.485], "unit": {"week": "3", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Bead string showing 14 - 6 by stepping 6 back to 8"},
+  {"bbox": [0.18, 0.56, 0.75, 0.62], "unit": {"week": "3", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural fluency"},
+  {"bbox": [0.135, 0.735, 0.39, 0.83], "unit": {"week": "3", "day": "6"}, "section": "1", "after_text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Word problem card with bar model: 7 colours + 9 colours = 16 colours"},
+  {"bbox": [0.43, 0.735, 0.68, 0.83], "unit": {"week": "3", "day": "6"}, "section": "1", "after_text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Number cards 10 12 20 and 1 5 9 with arrows, 12 - 5 = ?"},
+  {"bbox": [0.2, 0.835, 0.76, 0.89], "unit": {"week": "3", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet weekly revision to procedural fluency"}
+]}

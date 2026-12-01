@@ -1,0 +1,9 @@
+{"pdf_page": 89, "figures": [
+  {"bbox": [0.19, 0.395, 0.408, 0.53], "unit": {"week": "18", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Day 1 recap: ten frames 27 - 15 = 12, captioned with the day 1 objective"},
+  {"bbox": [0.425, 0.395, 0.672, 0.53], "unit": {"week": "18", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Day 2 recap: 38 - 15 in tens/ones tables with bundles, captioned with the day 2 objective"},
+  {"bbox": [0.685, 0.385, 0.918, 0.53], "unit": {"week": "18", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Day 3 recap: 79 - 54 in tens/ones tables with bundles, captioned with the day 3 objective"},
+  {"bbox": [0.185, 0.555, 0.745, 0.62], "unit": {"week": "18", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural flow"},
+  {"bbox": [0.215, 0.737, 0.425, 0.83], "unit": {"week": "18", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Chits 23 - 12, 28 - 19, 32 - 22 with an empty ten frame and counters"},
+  {"bbox": [0.455, 0.735, 0.655, 0.828], "unit": {"week": "18", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Cards to solve: 52 - 12, 78 - 36, 65 - 14, 80 - 50"},
+  {"bbox": [0.2, 0.835, 0.735, 0.89], "unit": {"week": "18", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet and weekly revision to procedural flow"}
+]}

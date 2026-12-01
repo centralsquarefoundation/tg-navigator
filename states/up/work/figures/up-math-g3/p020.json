@@ -1,0 +1,12 @@
+{"pdf_page": 20, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "1", "day": "2"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board showing 3 bundles of matchsticks and 4 loose sticks; children reading below"},
+  {"bbox": [0.09, 0.645, 0.33, 0.725],
+   "unit": {"week": "1", "day": "2"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with the numbers 45, 65, 71, 80"}
+]}

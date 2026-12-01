@@ -1,0 +1,5 @@
+{"pdf_page": 52, "figures": [
+  {"bbox": [0.088, 0.34, 0.31, 0.46], "unit": {"week": "9", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "number chart with initial sounds of number names and 31 split as इक्क + तीस = इकतीस"},
+  {"bbox": [0.085, 0.483, 0.31, 0.58], "unit": {"week": "9", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "86 written in a box and split as छ + अस्सी = छियासी"},
+  {"bbox": [0.065, 0.6, 0.345, 0.71], "unit": {"week": "9", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "teacher at a board with numbers 33, 43, 53, 63"}
+]}

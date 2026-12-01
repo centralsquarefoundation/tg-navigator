@@ -1,0 +1,17 @@
+{"pdf_page": 97, "figures": [
+  {"bbox": [0.08, 0.343, 0.31, 0.46],
+   "unit": {"week": "21", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Basket word problem: bar models 73 and 48 + ?, tens/ones subtraction 73 - 48 = 25"},
+  {"bbox": [0.085, 0.485, 0.305, 0.57],
+   "unit": {"week": "21", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Bar model 64 split into 24 and ?, 64 - 24 = 40, with Ram's crayons word problem"},
+  {"bbox": [0.08, 0.605, 0.315, 0.7],
+   "unit": {"week": "21", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board with a word problem about 68 pages, 24 filled"}
+]}

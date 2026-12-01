@@ -17,7 +17,7 @@
           "sections": [
             {"number": null, "heading": null, "minutes": null,
              "items": [
-               {"type": "text", "text": "पाठ्यांश ‘कौए ने ------- हरी डाल पर बैठा हूँ का मार्गदर्शित पठन।"},
+               {"type": "text", "text": "पाठ्यांश ‘कौए ने ------- हरी डाल पर बैठा हूँ’ का मार्गदर्शित पठन।"},
                {"type": "text", "text": "पाठ-5 ‘गिलहरी और कौआ’"},
                {"type": "text", "text": "पाठ्यांश आधारित प्रश्न"}
              ], "sections": []},
@@ -84,7 +84,7 @@
             {"number": "3.2", "heading": "समूह-A के साथ रिमीडियल कार्य", "minutes": "20",
              "items": [
                {"type": "bullet", "text": "बोर्ड पर कुछ शब्द लिखें और बच्चों को पढ़ने को कहें, जैसे- सारी, जाती, भीमा, आवाज, अचानक आदि।"},
-               {"type": "bullet", "text": "बोर्ड पर ग्रिड बनाएँ और बच्चों को जोड़ियों/ समूहों में चर्चा करके पेड़ों के नाम खोजकर लिखने और पढ़ने को कहें।"},
+               {"type": "bullet", "text": "बोर्ड पर ग्रिड बनाएँ और बच्चों को जोड़ियों/समूहों में चर्चा करके पेड़ों के नाम खोजकर लिखने और पढ़ने को कहें।"},
                {"type": "table", "rows": [["क", "नी", "सा", "इ"], ["आ", "म", "गौ", "म"], ["द", "बे", "न", "ली"], ["ब", "र", "ग", "द"]]},
                {"type": "bullet", "text": "3-5 शब्दों वाला एक वाक्य बोलें (जैसे- हाथी घूम रहा है।) और बच्चों से लिखने को कहें। वाक्य को तीन बार दोहराएँ।"},
                {"type": "bullet", "text": "समूह-B के बच्चों को स्वतंत्र रूप से पढ़ने एवं लिखने को कहें।"}
@@ -95,6 +95,6 @@
     }
   ],
   "shared": [],
-  "uncertain": ["Period 1 aim: closing quote after 'बैठा हूँ' not printed; dash count in '-------' approximate", "3.1: the line 'कुछ बंद छोर के प्रश्न पूछें, जैसे-' carries its own '>' marker as printed, so kept as a separate bullet"],
+  "uncertain": ["Period 1 aim: dash count in '-------' approximate", "3.1: the line 'कुछ बंद छोर के प्रश्न पूछें, जैसे-' carries its own '>' marker as printed, so kept as a separate bullet"],
   "notes": "Period 1 material label prints 'पाठ-5 ‘गिलहरी और कौआ’' (elsewhere पाठ-16); copied as printed. 2.2 prints 'बनाकर बनाकर' twice; copied as printed. The 4x4 letter grid printed beside 3.2 bullets is given as a table after the grid bullet."
 }

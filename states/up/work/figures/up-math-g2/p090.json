@@ -1,0 +1,17 @@
+{"pdf_page": 90, "figures": [
+  {"bbox": [0.08, 0.34, 0.345, 0.458],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "43 - 24 in vertical tens/ones columns with bundles and loose sticks, regrouping one bundle into 10 sticks"},
+  {"bbox": [0.11, 0.483, 0.255, 0.578],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "1 bundle equals 10 sticks; question and answer slips 42 - 29 / 13 and 45 - 18 / 27"},
+  {"bbox": [0.07, 0.6, 0.335, 0.705],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board with 50 - 45, 45 - 29, 41 - 25, 40 - 19"}
+]}

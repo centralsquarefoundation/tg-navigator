@@ -1,0 +1,17 @@
+{"pdf_page": 107, "figures": [
+  {"bbox": [0.872, 0.395, 0.932, 0.488],
+   "unit": {"week": "25", "day": "3"},
+   "section": "2.1",
+   "after_text": "कुछ अन्य वर्ण लेकर उसमें लक्षित मात्रा लगाकर",
+   "desc": "Ordered grid of letters with and without the औ matra (ठ-ठौ, ध-धौ, व-वौ, ड-डौ, र-रौ)"},
+  {"bbox": [0.43, 0.567, 0.488, 0.626],
+   "unit": {"week": "25", "day": "3"},
+   "section": "2.1",
+   "after_text": "अब तक सिखाए गए वर्णों एवं मात्रा",
+   "desc": "Ordered grid of letters with the औ matra (भ-भौ, श-शौ, फ-फौ)"},
+  {"bbox": [0.826, 0.721, 0.934, 0.798],
+   "unit": {"week": "25", "day": "3"},
+   "section": "3.2",
+   "after_text": "बोर्ड पर एक अक्रमिक ग्रिड बनाएँ और बच्चों को",
+   "desc": "4x4 unordered grid of letters and syllables"}
+]}

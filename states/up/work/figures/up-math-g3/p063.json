@@ -1,0 +1,12 @@
+{"pdf_page": 63, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.485],
+   "unit": {"week": "12", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board showing 123 as 1 सैकड़े, 2 दहाई, 3 इकाई, teacher pointing"},
+  {"bbox": [0.09, 0.645, 0.35, 0.72],
+   "unit": {"week": "12", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with a table संख्या / संख्या वाक्य and the number 309"}
+]}

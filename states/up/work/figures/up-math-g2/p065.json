@@ -1,0 +1,6 @@
+{"pdf_page": 65, "figures": [
+  {"bbox": [0.105, 0.34, 0.315, 0.462], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Circle and oval with radius lines, noting no corners and equal/unequal distance from centre"},
+  {"bbox": [0.08, 0.488, 0.32, 0.575], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Speech bubble 'आकृतियों को पहचानें' with an oval and a circle"},
+  {"bbox": [0.06, 0.605, 0.33, 0.705], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at a board with circles and ovals of different sizes"},
+  {"bbox": [0.67, 0.818, 0.93, 0.875], "unit": {"week": "12", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: match rectangle and circle to the names वृत्त and आयत"}
+]}

@@ -1,0 +1,9 @@
+{"pdf_page": 34, "figures": [
+  {"bbox": [0.145, 0.39, 0.345, 0.484], "unit": {"week": "12", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "Cards 1 to 9 with arrow; numbers forward and backward"},
+  {"bbox": [0.485, 0.392, 0.635, 0.484], "unit": {"week": "12", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "Four groups of books counted for comparison: 8, 6, 2, 6"},
+  {"bbox": [0.725, 0.376, 0.89, 0.48], "unit": {"week": "12", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "Birds on a branch decreasing to zero with finger counts"},
+  {"bbox": [0.18, 0.558, 0.755, 0.622], "unit": {"week": "12", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural fluency"},
+  {"bbox": [0.15, 0.733, 0.33, 0.833], "unit": {"week": "12", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Cards 1 to 9 and 9 to 1 with arrows and circled numbers"},
+  {"bbox": [0.37, 0.733, 0.63, 0.833], "unit": {"week": "12", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Card 4 with four counters, and card 0"},
+  {"bbox": [0.2, 0.835, 0.75, 0.895], "unit": {"week": "12", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet and weekly revision to procedural fluency"}
+]}

@@ -1,0 +1,22 @@
+{"pdf_page": 23, "figures": [
+  {"bbox": [0.075, 0.34, 0.295, 0.455],
+   "unit": {"week": "10", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Balls rolling down a slope (curved surface) and books sliding down a slope (flat surface), with labels"},
+  {"bbox": [0.095, 0.485, 0.305, 0.578],
+   "unit": {"week": "10", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Pencil boxes on a slope with speech bubbles about showing an object and guessing its motion"},
+  {"bbox": [0.065, 0.612, 0.315, 0.707],
+   "unit": {"week": "10", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with columns वस्तु / लुढ़कती है/सरकती है / लुढ़कती भी है और सरकती भी"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "10", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: circle objects with a curved surface, with pictures of a cube, ball, watermelon, pencil, chair"}
+]}

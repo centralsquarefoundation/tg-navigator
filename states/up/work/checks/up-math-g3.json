@@ -1966,7 +1966,7 @@
   {
    "level": "warn",
    "code": "textlayer-mismatch",
-   "msg": "vision and PDF text differ (similarity 0.67): «117, 127, 177, 271, 727, 712»",
+   "msg": "vision and PDF text differ (similarity 0.67): «117 127 177 271 727 712»",
    "lesson": "up-math-g3-w18-d03",
    "page": 87,
    "doc": "up-math-g3"

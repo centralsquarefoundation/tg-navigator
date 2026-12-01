@@ -1,0 +1,12 @@
+{"pdf_page": 41, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "6", "day": "3"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board showing 127 with place value cards 100, 20 and 7; teacher and children below"},
+  {"bbox": [0.09, 0.64, 0.33, 0.72],
+   "unit": {"week": "6", "day": "3"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Teacher pointing at a board with '135= _ + _ + _' and '421= _ + _ + _' blank boxes"}
+]}

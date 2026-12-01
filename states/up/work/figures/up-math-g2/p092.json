@@ -1,0 +1,17 @@
+{"pdf_page": 92, "figures": [
+  {"bbox": [0.08, 0.34, 0.325, 0.455],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "92 - 76 estimated on number line pieces as 90 - 80 = 10, with a note box"},
+  {"bbox": [0.075, 0.485, 0.315, 0.578],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Estimate-then-solve slips 34 - 17 / 20, 53 - 28 / 50, 93 - 42 / 10 and a tens/ones column subtraction"},
+  {"bbox": [0.07, 0.6, 0.325, 0.692],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: 83 - 32 more than 30, 52 - 17 less than 50"}
+]}

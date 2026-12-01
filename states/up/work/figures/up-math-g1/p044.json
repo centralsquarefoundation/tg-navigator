@@ -1,0 +1,9 @@
+{"pdf_page": 44, "figures": [
+  {"bbox": [0.15, 0.395, 0.40, 0.53], "unit": {"week": "15", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Number cards 11 to 20 forward and backward, labelled with objective 1"},
+  {"bbox": [0.40, 0.395, 0.675, 0.53], "unit": {"week": "15", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Dot groups comparing 12 and 18, labelled with objective 2"},
+  {"bbox": [0.68, 0.39, 0.93, 0.53], "unit": {"week": "15", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Six and two pebbles counted on to 8, labelled with objective 3"},
+  {"bbox": [0.18, 0.54, 0.75, 0.62], "unit": {"week": "15", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker splits into group A and group B, then procedural fluency"},
+  {"bbox": [0.12, 0.74, 0.40, 0.825], "unit": {"week": "15", "day": "6"}, "section": "समूह A", "after_text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Grid of number cards with caption about comparing two cards"},
+  {"bbox": [0.43, 0.735, 0.68, 0.82], "unit": {"week": "15", "day": "6"}, "section": "समूह A", "after_text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Ring of flowers with addition pairs"},
+  {"bbox": [0.20, 0.835, 0.58, 0.89], "unit": {"week": "15", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A and group B to worksheet and weekly revision"}
+]}

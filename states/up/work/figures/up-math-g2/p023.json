@@ -1,0 +1,6 @@
+{"pdf_page": 23, "figures": [
+  {"bbox": [0.11, 0.343, 0.305, 0.458], "unit": {"week": "2", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Ten frames: full frame, frame with 5 dots (not 10), frame filled to 10 with red dots"},
+  {"bbox": [0.125, 0.49, 0.3, 0.575], "unit": {"week": "2", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Ten pebbles in two rows with speech bubble '10 हैं!'"},
+  {"bbox": [0.08, 0.61, 0.325, 0.705], "unit": {"week": "2", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with a ten frame holding 7 dots"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "2", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: is this a group of 10? tick yes/no, with 10 dots"}
+]}

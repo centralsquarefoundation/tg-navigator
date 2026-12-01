@@ -1,0 +1,5 @@
+{"pdf_page": 49, "figures": [
+  {"bbox": [0.075, 0.343, 0.305, 0.457], "unit": {"week": "8", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "number lines 50 to 60 showing jumps forward from 51 to 55 and back from 57 to 52"},
+  {"bbox": [0.08, 0.485, 0.31, 0.578], "unit": {"week": "8", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "number slips 16, 68, 95, 41, 22, 53 with a dice and a note to say numbers before and after"},
+  {"bbox": [0.065, 0.6, 0.33, 0.71], "unit": {"week": "8", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "teacher at a board with number sequences to fill in"}
+]}

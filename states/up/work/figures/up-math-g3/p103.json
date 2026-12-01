@@ -1,0 +1,22 @@
+{"pdf_page": 103, "figures": [
+  {"bbox": [0.09, 0.23, 0.34, 0.335],
+   "unit": {"week": "23", "day": "1"},
+   "section": "गणितीय बातचीत:",
+   "after_text": null,
+   "desc": "Teacher talking with three children, speech bubble"},
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "23", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher showing dienes blocks (two hundred-flats, tens rods) on a board, arrow to children reading"},
+  {"bbox": [0.09, 0.645, 0.33, 0.72],
+   "unit": {"week": "23", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a green board reading '405 में से 384 घटाने पर कौन-सी संख्या मिलेगी?'"},
+  {"bbox": [0.09, 0.825, 0.32, 0.91],
+   "unit": {"week": "23", "day": "1"},
+   "section": "3",
+   "after_text": null,
+   "desc": "Teacher with three children for the subtraction game"}
+]}

@@ -1,0 +1,12 @@
+{"pdf_page": 75, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "15", "day": "3"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board showing two squares split into four parts, one with three parts shaded and one with one part shaded; children reading below"},
+  {"bbox": [0.09, 0.645, 0.27, 0.725],
+   "unit": {"week": "15", "day": "3"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with a rectangle split into four parts, three shaded orange"}
+]}

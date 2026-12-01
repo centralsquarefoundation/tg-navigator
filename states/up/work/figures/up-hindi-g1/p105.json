@@ -1,0 +1,17 @@
+{"pdf_page": 105, "figures": [
+  {"bbox": [0.872, 0.428, 0.932, 0.522],
+   "unit": {"week": "25", "day": "1"},
+   "section": "2.1",
+   "after_text": "कुछ अन्य वर्ण लेकर उसमें लक्षित मात्रा लगाकर",
+   "desc": "Ordered grid of letters with and without the इ matra (ठ-ठि, ढ-ढि, व-वि, ड-डि, थ-थि)"},
+  {"bbox": [0.43, 0.6, 0.488, 0.66],
+   "unit": {"week": "25", "day": "1"},
+   "section": "2.1",
+   "after_text": "अब तक सिखाए गए वर्णों एवं मात्रा",
+   "desc": "Ordered grid of letters with the इ matra (भ-भि, श-शि, फ-फि)"},
+  {"bbox": [0.826, 0.754, 0.934, 0.834],
+   "unit": {"week": "25", "day": "1"},
+   "section": "3.2",
+   "after_text": "बोर्ड पर अक्रमिक ग्रिड बनाएँ और पढ़ें।",
+   "desc": "4x4 unordered grid of letters and syllables"}
+]}

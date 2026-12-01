@@ -1,0 +1,6 @@
+{"pdf_page": 37, "figures": [
+  {"bbox": [0.095, 0.342, 0.3, 0.46], "unit": {"week": "5", "day": "3"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "4 bundles of 10 matchsticks and 2 loose sticks = 42"},
+  {"bbox": [0.075, 0.488, 0.3, 0.578], "unit": {"week": "5", "day": "3"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Number card 32 matched to 3 bundles and 2 loose sticks"},
+  {"bbox": [0.07, 0.61, 0.325, 0.71], "unit": {"week": "5", "day": "3"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at board: 2 tens and 4 ones make 24, with bundles and sticks"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "5", "day": "3"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Bundles of sticks to count and write the number in a box"}
+]}

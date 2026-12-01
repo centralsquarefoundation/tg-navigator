@@ -1,0 +1,22 @@
+{"pdf_page": 55, "figures": [
+  {"bbox": [0.115, 0.343, 0.3, 0.463],
+   "unit": {"week": "18", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Matchstick boxes पहले/फिर/अभी showing 2 + 3 = 5 and 5 - 3 = 2"},
+  {"bbox": [0.085, 0.483, 0.33, 0.578],
+   "unit": {"week": "18", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Block strip 6 + 3 = 9, 9 - 3 = ? with +3 / -3 arrows between 6 and 9"},
+  {"bbox": [0.07, 0.608, 0.33, 0.693],
+   "unit": {"week": "18", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: 4 + 2 = box, blocks, 6 - box = 4"},
+  {"bbox": [0.67, 0.822, 0.93, 0.875],
+   "unit": {"week": "18", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": "70% से अधिक : अभ्यास कार्य",
+   "desc": "Fill-in-the-box arrow diagram: 4 to 7 with + box, 7 back with - 3"}
+]}

@@ -1,0 +1,6 @@
+{"pdf_page": 21, "figures": [
+  {"bbox": [0.085, 0.345, 0.29, 0.455], "unit": {"week": "1", "day": "3"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Flowers of mixed colours, group of red flowers, and stones ordered big to small, with labels"},
+  {"bbox": [0.065, 0.488, 0.295, 0.58], "unit": {"week": "1", "day": "3"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Objects (pencil, clock, ball, book) and a table with columns रंग and आकार"},
+  {"bbox": [0.075, 0.61, 0.315, 0.705], "unit": {"week": "1", "day": "3"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with objects of different colours and shapes"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "1", "day": "3"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: circle the green coloured objects"}
+]}

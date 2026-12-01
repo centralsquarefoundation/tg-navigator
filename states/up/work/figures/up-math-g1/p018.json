@@ -1,0 +1,22 @@
+{"pdf_page": 18, "figures": [
+  {"bbox": [0.095, 0.343, 0.315, 0.455],
+   "unit": {"week": "9", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Table with a book on it, a chair near it, a bottle under it and a bag far away, with speech-bubble labels"},
+  {"bbox": [0.085, 0.49, 0.30, 0.567],
+   "unit": {"week": "9", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Table with a pencil on it and the label 'पेंसिल मेज़ के ऊपर रखो'"},
+  {"bbox": [0.08, 0.62, 0.325, 0.707],
+   "unit": {"week": "9", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board poster showing a tree with animals above, below, near and far"},
+  {"bbox": [0.67, 0.82, 0.932, 0.877],
+   "unit": {"week": "9", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: identify near, far, above and below objects, with sun, car and chair pictures"}
+]}

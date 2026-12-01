@@ -1,0 +1,9 @@
+{"pdf_page": 48, "figures": [
+  {"bbox": [0.12, 0.395, 0.38, 0.527], "unit": {"week": "16", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Five and three pebbles put together to make 8, labelled with objective 1"},
+  {"bbox": [0.39, 0.395, 0.64, 0.527], "unit": {"week": "16", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Before, then, now pebble panels for 7 take away 4, labelled with objective 2"},
+  {"bbox": [0.64, 0.39, 0.915, 0.527], "unit": {"week": "16", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "7 - 3 by counting back from 7 to 4, labelled with objective 3"},
+  {"bbox": [0.18, 0.54, 0.75, 0.62], "unit": {"week": "16", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker splits into group A and group B, then procedural fluency"},
+  {"bbox": [0.14, 0.745, 0.385, 0.82], "unit": {"week": "16", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Pile of stones with addition pairs"},
+  {"bbox": [0.42, 0.74, 0.65, 0.83], "unit": {"week": "16", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Two bundles of number cards making 8 - 4"},
+  {"bbox": [0.20, 0.835, 0.58, 0.89], "unit": {"week": "16", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A and group B to worksheet and weekly revision"}
+]}

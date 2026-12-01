@@ -1,0 +1,6 @@
+{"pdf_page": 32, "figures": [
+  {"bbox": [0.115, 0.342, 0.28, 0.462], "unit": {"week": "4", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Matchsticks: 2 + 3 = 5 and 5 - 3 = 2 (before, then, now)"},
+  {"bbox": [0.085, 0.485, 0.335, 0.575], "unit": {"week": "4", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Blocks showing 6 + 3 = 9, 9 - 3 = ? with arrows +3 and -3 between 6 and 9"},
+  {"bbox": [0.07, 0.608, 0.33, 0.693], "unit": {"week": "4", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at board: 4 + 2 = box, blocks, 6 - box = 4"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "4", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Fill the box: arrows between 4 and 7 with + box and - 3"}
+]}

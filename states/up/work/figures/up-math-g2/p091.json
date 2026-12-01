@@ -1,0 +1,17 @@
+{"pdf_page": 91, "figures": [
+  {"bbox": [0.08, 0.34, 0.345, 0.458],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "63 - 27 in vertical tens/ones columns with bundles and sticks, borrowing one ten (13 - 7 = 6)"},
+  {"bbox": [0.085, 0.485, 0.3, 0.578],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Speech bubble and matching slips 32 - 17 / 26, 56 - 39 / 15, 74 - 48 / 17"},
+  {"bbox": [0.07, 0.6, 0.345, 0.708],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board with 37 - 18, 63 - 25, 70 - 42, 36 - 28"}
+]}

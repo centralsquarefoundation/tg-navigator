@@ -1,0 +1,22 @@
+{"pdf_page": 66, "figures": [
+  {"bbox": [0.06, 0.335, 0.325, 0.46],
+   "unit": {"week": "12", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Triangle, square and circle with labels on straight/curved lines, and a curved-line design"},
+  {"bbox": [0.075, 0.483, 0.345, 0.582],
+   "unit": {"week": "12", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Flower-like design made of straight and curved lines with a speech bubble"},
+  {"bbox": [0.06, 0.605, 0.332, 0.714],
+   "unit": {"week": "12", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Dot grid on a board with a cuboid drawn by joining dots"},
+  {"bbox": [0.668, 0.818, 0.932, 0.878],
+   "unit": {"week": "12", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet snippet: complete the dotted pictures of a box and an apple by joining dots"}
+]}

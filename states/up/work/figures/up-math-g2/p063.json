@@ -1,0 +1,9 @@
+{"pdf_page": 63, "figures": [
+  {"bbox": [0.2, 0.395, 0.405, 0.528], "unit": {"week": "11", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Number pattern and non-pattern with number line jumping +4, with caption"},
+  {"bbox": [0.415, 0.393, 0.63, 0.528], "unit": {"week": "11", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Flower-leaf pattern and non-pattern with repeating unit, with caption"},
+  {"bbox": [0.635, 0.39, 0.89, 0.528], "unit": {"week": "11", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Tracing a cylinder to draw a circle and rectangle and cutting them, with caption"},
+  {"bbox": [0.185, 0.56, 0.75, 0.618], "unit": {"week": "11", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to groups A and B to procedural fluency"},
+  {"bbox": [0.195, 0.74, 0.42, 0.828], "unit": {"week": "11", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Pattern cards 16, 18, 20 (+2) and 68, 63, 58 with blanks"},
+  {"bbox": [0.44, 0.738, 0.695, 0.83], "unit": {"week": "11", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Pattern of matchstick bundles and single sticks with the repeating unit"},
+  {"bbox": [0.2, 0.837, 0.75, 0.892], "unit": {"week": "11", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: groups A and B to worksheet / weekly revision to procedural fluency"}
+]}

@@ -1,0 +1,5 @@
+{"pdf_page": 44, "figures": [
+  {"bbox": [0.085, 0.34, 0.32, 0.46], "unit": {"week": "7", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "tens and ones to number: 74, 87, and 56 split into 5 tens and 6 ones"},
+  {"bbox": [0.11, 0.485, 0.29, 0.58], "unit": {"week": "7", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "79 shown as 7 ten-strips and 9 unit squares"},
+  {"bbox": [0.06, 0.6, 0.33, 0.715], "unit": {"week": "7", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "teacher at a board with tens and ones fill-in questions"}
+]}

@@ -30,8 +30,8 @@
  "groups": 23,
  "textcheck": {
   "checked": 5512,
-  "exact": 5194,
-  "close": 311,
+  "exact": 5198,
+  "close": 307,
   "mismatch": 7
  },
  "issues": [
@@ -1142,7 +1142,7 @@
   {
    "level": "info",
    "code": "transcriber-note",
-   "msg": "Period 1 aim: closing quote after 'बैठा हूँ' not printed; dash count in '-------' approximate",
+   "msg": "Period 1 aim: dash count in '-------' approximate",
    "lesson": "up-hindi-g2-w16-d02",
    "page": 105,
    "doc": "up-hindi-g2"

@@ -1,0 +1,22 @@
+{"pdf_page": 59, "figures": [
+  {"bbox": [0.085, 0.34, 0.345, 0.46],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "अमानक वस्तुओं से लंबाई मापना",
+   "desc": "Window to door distance measured as 3 arm-lengths and 5 foot-steps along a brick wall"},
+  {"bbox": [0.075, 0.488, 0.33, 0.58],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Door measured in foot-steps and a table with columns वस्तु / लंबाई माप"},
+  {"bbox": [0.075, 0.605, 0.35, 0.71],
+   "unit": {"week": "19", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board with fill-in lines for wall, picture height and window length in arms/steps"},
+  {"bbox": [0.67, 0.822, 0.93, 0.873],
+   "unit": {"week": "19", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": "70% से अधिक : अभ्यास कार्य",
+   "desc": "Task box: measure the classroom length in steps, with a foot picture"}
+]}

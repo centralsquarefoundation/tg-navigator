@@ -1,0 +1,6 @@
+{"pdf_page": 31, "figures": [
+  {"bbox": [0.095, 0.338, 0.335, 0.452], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Cards 1 to 9 with arrow; numbers 1-9 forward and 9-1 backward with arrows"},
+  {"bbox": [0.115, 0.485, 0.295, 0.582], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Cards 1 to 9 and 9 to 1 with arrows and circled numbers"},
+  {"bbox": [0.095, 0.612, 0.33, 0.69], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with forward and backward number sequences to complete"},
+  {"bbox": [0.668, 0.818, 0.932, 0.877], "unit": {"week": "12", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: fill the blank counting backward from 7: 7, 6, 5, ___"}
+]}

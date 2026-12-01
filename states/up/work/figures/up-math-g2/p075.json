@@ -1,0 +1,22 @@
+{"pdf_page": 75, "figures": [
+  {"bbox": [0.095, 0.34, 0.322, 0.459],
+   "unit": {"week": "15", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Tens-ones tables adding 45 + 23: ones first (8), then tens (6), answer 68"},
+  {"bbox": [0.092, 0.484, 0.32, 0.578],
+   "unit": {"week": "15", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Bundles and loose sticks beside a tens-ones table for 53 + 25 = 78"},
+  {"bbox": [0.125, 0.607, 0.328, 0.692],
+   "unit": {"week": "15", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Board with sums 27 + 12, 57 + 22, 63 + 36"},
+  {"bbox": [0.668, 0.82, 0.932, 0.876],
+   "unit": {"week": "15", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet snippet: add in columns 45 + 23 and 64 + 34"}
+]}

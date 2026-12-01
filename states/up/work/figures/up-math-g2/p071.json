@@ -1,0 +1,22 @@
+{"pdf_page": 71, "figures": [
+  {"bbox": [0.075, 0.34, 0.312, 0.46],
+   "unit": {"week": "14", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Ten frames showing 18 + 7 by making 20, then 20 + 5 = 25"},
+  {"bbox": [0.078, 0.485, 0.282, 0.58],
+   "unit": {"week": "14", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Slips with 17 + 9, 23 + 9, 25 + 14, an empty ten frame and red and blue counters"},
+  {"bbox": [0.13, 0.612, 0.33, 0.697],
+   "unit": {"week": "14", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Board titled 'हल कीजिए' with filled ten frames to add"},
+  {"bbox": [0.668, 0.82, 0.932, 0.876],
+   "unit": {"week": "14", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet snippet: solve 17 + 9 using ten frames"}
+]}

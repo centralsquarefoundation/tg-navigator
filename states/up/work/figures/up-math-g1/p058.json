@@ -1,0 +1,22 @@
+{"pdf_page": 58, "figures": [
+  {"bbox": [0.08, 0.343, 0.345, 0.457],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "अमानक वस्तुओं से लम्बाई मापना",
+   "desc": "Blackboard measured as 5 spans; table measured as 4 spans and 36 fingers"},
+  {"bbox": [0.08, 0.488, 0.33, 0.58],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Window measured in spans and a table with columns वस्तु / लंबाई माप"},
+  {"bbox": [0.075, 0.605, 0.335, 0.71],
+   "unit": {"week": "19", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: किताब, दरवाज़ा, अलमारी with small pictures"},
+  {"bbox": [0.67, 0.822, 0.93, 0.873],
+   "unit": {"week": "19", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": "70% से अधिक : अभ्यास कार्य",
+   "desc": "Task box: measure the classroom blackboard in spans, with hand-span pictures"}
+]}

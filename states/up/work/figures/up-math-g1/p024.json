@@ -1,0 +1,22 @@
+{"pdf_page": 24, "figures": [
+  {"bbox": [0.088, 0.34, 0.305, 0.455],
+   "unit": {"week": "10", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Ball (round), cake slice (pointed) and ruler (long) with labels"},
+  {"bbox": [0.08, 0.485, 0.305, 0.572],
+   "unit": {"week": "10", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Objects above three baskets labelled गोल वस्तु, लंबी वस्तु, नुकीली वस्तु"},
+  {"bbox": [0.088, 0.612, 0.298, 0.7],
+   "unit": {"week": "10", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with pictures of a table, ball, eraser and pencil"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "10", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: match the chocolate to a similar shape, with circle, cuboid and cylinder pictures"}
+]}

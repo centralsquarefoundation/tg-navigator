@@ -1,0 +1,9 @@
+{"pdf_page": 42, "figures": [
+  {"bbox": [0.19, 0.39, 0.42, 0.485], "unit": {"week": "6", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "36 shown as 3 bundles of 10 sticks plus 6 loose sticks"},
+  {"bbox": [0.455, 0.39, 0.63, 0.48], "unit": {"week": "6", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "26 and 45 shown with bundles of sticks as tens and ones"},
+  {"bbox": [0.695, 0.385, 0.92, 0.487], "unit": {"week": "6", "day": "5"}, "section": "1", "after_text": "बड़ी संख्या? 35 या 43 और 48 या 43", "desc": "tens-ones place value tables comparing 35 with 43 and 48 with 43"},
+  {"bbox": [0.185, 0.56, 0.745, 0.62], "unit": {"week": "6", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "flow: assessment tracker to group A and group B to procedural fluency"},
+  {"bbox": [0.13, 0.735, 0.335, 0.83], "unit": {"week": "6", "day": "6"}, "section": "1", "after_text": "समूह A दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ", "desc": "38 as 3 ten-strips and 8 unit squares with a fill-in box"},
+  {"bbox": [0.365, 0.74, 0.645, 0.825], "unit": {"week": "6", "day": "6"}, "section": "1", "after_text": "समूह A दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ", "desc": "number cards 12, 26, 42, 35, 18, 9 with a note to pick two and compare"},
+  {"bbox": [0.2, 0.835, 0.75, 0.89], "unit": {"week": "6", "day": "6"}, "section": "2", "after_text": null, "desc": "flow: groups A and B to worksheet weekly revision to procedural fluency"}
+]}

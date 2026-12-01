@@ -1,0 +1,5 @@
+{"pdf_page": 83, "figures": [
+  {"bbox": [0.08, 0.343, 0.32, 0.455], "unit": {"week": "17", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": "दक्षता शिक्षण - मैं करूँ", "desc": "Bar model: Akash 37 and Nandini 25 pencils, total ?, with 37 + 25 = 62"},
+  {"bbox": [0.09, 0.488, 0.31, 0.578], "unit": {"week": "17", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": "दक्षता शिक्षण - हम करें", "desc": "Two speech boxes with word problems: Anita's mangoes and oranges, Suresh's book and pencils"},
+  {"bbox": [0.065, 0.605, 0.335, 0.71], "unit": {"week": "17", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": "दक्षता शिक्षण - आप करो", "desc": "Teacher beside board with word problem about Riya's 47 toffees"}
+]}

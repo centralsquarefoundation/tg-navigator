@@ -1,0 +1,22 @@
+{"pdf_page": 110, "figures": [
+  {"bbox": [0.087, 0.338, 0.31, 0.464],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Notes and coins of different values; a 50 rupee note shown as bundles"},
+  {"bbox": [0.1, 0.483, 0.293, 0.58],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Notes and coins counted with stick bundles to make 24 rupees"},
+  {"bbox": [0.068, 0.612, 0.318, 0.705],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher at board with groups of notes and coins to total"},
+  {"bbox": [0.67, 0.82, 0.93, 0.877],
+   "unit": {"week": "24", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: add the values of three coins"}
+]}

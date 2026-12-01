@@ -1,0 +1,6 @@
+{"pdf_page": 42, "figures": [
+  {"bbox": [0.08, 0.34, 0.33, 0.46], "unit": {"week": "15", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Dot groups comparing 12 and 18 as tens and ones"},
+  {"bbox": [0.06, 0.49, 0.345, 0.58], "unit": {"week": "15", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Grid of number cards with caption about picking two cards to compare"},
+  {"bbox": [0.07, 0.61, 0.32, 0.705], "unit": {"week": "15", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with pairs of numbers to compare"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "15", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: circle the smaller and the bigger number"}
+]}
