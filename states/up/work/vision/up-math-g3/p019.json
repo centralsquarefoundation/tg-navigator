@@ -1,0 +1,115 @@
+{
+  "pdf_page": 19,
+  "printed_page": "17",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "1", "day": "1"},
+      "keys_evidence": "calendar badge 'सप्ताह 01' / 'दिवस 01'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : 99 तक की संख्याओं के संख्या नाम को पहचान कर समझना।",
+        "संसाधन : संख्या चार्ट, रंग-बिरंगे कागज।",
+        "नये शब्द : संख्या नाम।",
+        "आवश्यक पूर्व ज्ञान : 1 से 99 तक की संख्या की समझ।",
+        "सामान्य भूल : कुछ संख्या जैसे 59,69 को लिखने में गलती करना।",
+        "पाठ्यपुस्तक : पाठ 3 । संख्याओं को आनन्द । पृष्ठ 23। (कक्षा-2)",
+        "निपुण कोड: M201.1"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Teacher gesturing towards three children; one child has an empty speech bubble.", "text": ""},
+                {"type": "bullet", "text": "शिक्षक संख्या कार्ड 1 से 99 तक बच्चों को दें।"},
+                {"type": "bullet", "text": "शिक्षक बच्चों को उनके नाम से बुलाते हुए उनके पास जो संख्या कार्ड है।"},
+                {"type": "bullet", "text": "किसी एक बच्चे को आगे बुलाएं और संख्या नाम बताने को कहें।"},
+                {"type": "bullet", "text": "जरूरत के अनुसार शिक्षक संख्या नाम बताएं और बच्चों को संख्या नाम साथ में दोहराने को कहें।"},
+                {"type": "bullet", "text": "बाकी बच्चे उसके साथ दोहराएँगे।"},
+                {"type": "bullet", "text": "शिक्षक आवश्यकता के आधार पर बच्चों की मदद करें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "Teacher pointing at a board; an arrow leads to three children reading books.", "text": "43, 55, 67, 72 तेंतालीस, पचपन, सड़सठ, बहत्तर"},
+                {"type": "bullet", "text": "मैं बोर्ड पर कुछ संख्याओं को अंकों और शब्दों में लिख दूंगी।"},
+                {"type": "bullet", "text": "मैं लिखते हुए संख्याओं के नाम बोलूंगी और बच्चों को दोहराने को बोलूंगी।"},
+                {"type": "bullet", "text": "मैं एक संख्या लूंगी। जैस- इकतीस और उसका मतलब तीस और एक बताऊंगी।"},
+                {"type": "bullet", "text": "मैं बच्चों को तीस और इकतीस को संख्या चार्ट पर दिखाऊंगी।"},
+                {"type": "bullet", "text": "मैं कुछ और संख्याएँ जैसे - 43, 55, 67, 72 लूंगी और उनके नाम के साथ पहचान कराऊंगी।"},
+                {"type": "bullet", "text": "शिक्षक चार्ट पर 44 दिखा कर संख्या नाम बच्चों से पूछें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "शिक्षक बोर्ड पर कुछ संख्याओं को अंकों और शब्दों में लिख दें।"},
+                {"type": "bullet", "text": "शिक्षक संख्या के नाम को बोलते जाएं और बच्चों से संख्या नाम उनकी नोटबुक में लिखने और पढ़ने को कहें।"},
+                {"type": "bullet", "text": "अब बच्चों को बारी-बारी से आगे बुलाएँ।"},
+                {"type": "bullet", "text": "बच्चों को बताएँ कि आप एक संख्या नाम बोलेंगे और बच्चों को वह संख्या चार्ट पर दिखानी होगी।"},
+                {"type": "bullet", "text": "संख्या 56 चार्ट पर कहां पर है? बताओ कैसे पता किया?"},
+                {"type": "bullet", "text": "बताओ, 33 के संख्या नाम में तीस क्यों आता है?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Green board with number names and numerals; teacher beside it.", "text": "उनतीस, पचास, इकहत्तर 29 50 71"},
+                {"type": "bullet", "text": "शिक्षक बोर्ड पर कुछ सवाल लिखें।"},
+                {"type": "bullet", "text": "बच्चों को चार-चार के समूह में बांटें।"},
+                {"type": "bullet", "text": "जैसे- उनतीस, पचास, इकहत्तर, 29, 50 71 इनको बच्चों को अपनी नोटबुक में मिलान करना है।"},
+                {"type": "bullet", "text": "जब एक समूह कर लेगा तो बाकी समूह के बच्चे उनके सवालों के जवाब को देखेंगे, सही किया है या नहीं।"},
+                {"type": "table", "rows": [["क्या 70% छात्रों ने प्रश्नों का सही उत्तर दिया?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 1 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 1 | संख्याओं के साथ आंख मिचौली।", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three smiling children.", "text": ""},
+            {"type": "bullet", "text": "बच्चों को चार-चार के समूह में बांट दें।"},
+            {"type": "bullet", "text": "शिक्षक कुछ रंग-बिरंगी कागज की पर्ची लें। कुछ पर्ची में अंकों में संख्या लिखें और कुछ में संख्या नाम लिखें।"},
+            {"type": "bullet", "text": "हर समूह में कम से कम 5 पर्ची दें।"},
+            {"type": "bullet", "text": "बच्चों को अपनी पर्ची के जोड़े का मिलान करना होगा। यानि किसी के पास अंकों में कोई संख्या आई है तो उसके संख्या नाम को खोजना है।"},
+            {"type": "bullet", "text": "जो समूह जल्दी कार्य कर लेगा वह विजेता बनेगा।"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Intro 'पाठ्यपुस्तक': read as 'संख्याओं को आनन्द' (possibly 'का'); copied as it appears.",
+    "मैं करूँ, 3rd bullet: printed 'जैस-' (not 'जैसे-'), copied as printed.",
+    "गणितीय बातचीत, 2nd bullet ends '...जो संख्या कार्ड है।' (sentence appears incomplete in print), copied as printed."
+  ],
+  "notes": "Period 1 has no 'कालांश 1 <title>' bar: 'कालांश 1' and '40 मिनट' are printed at top right beside the objective, so section 1 heading is null. Sub-band rows print 'दक्षता शिक्षण:' once at left with 'मैं करूँ' and 'हम करें' side by side in the same row; both headings written as 'दक्षता शिक्षण: <name>'. Items marked with a pointing-hand icon and '?' icon are recorded as bullets. Period 3 ends with a box '20 मिनट' + hand icon text, recorded as an unnamed level-2 section with minutes '20'."
+}

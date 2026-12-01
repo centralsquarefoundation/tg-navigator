@@ -106,7 +106,12 @@ def resolve_brand(brand, errors):
     _need(errors, 'brand.colors brand-ink over brand-tint', t['brand-ink'], t['brand-tint'], NORMAL_TEXT)
     # the accent marks the current tab and the Today kicker on the brand colour
     _need(errors, 'brand.colors accent over brand (tab mark, kicker)', t['accent'], t['brand'], LARGE_UI)
+    # fallback section colours (used only where a guide prints no colour for a section): the
+    # state's own brand and accent at different strengths, so no palette is built into the app
+    fallback = [t['accent'], mix(t['brand'], WHITE, 0.45), mix(t['accent'], WHITE, 0.55),
+                mix(t['brand'], WHITE, 0.7), t['brand']]
     for n in range(1, 6):
+        t.setdefault(f'band-{n}', fallback[n - 1])
         if f'band-{n}' in t:
             t.setdefault(f'band-{n}-tint', mix(t[f'band-{n}'], WHITE, 0.12))
             t.setdefault(f'on-band-{n}', on(t[f'band-{n}']))

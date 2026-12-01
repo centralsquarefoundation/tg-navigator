@@ -1,0 +1,1535 @@
+{
+ "guide": "up-hindi-g3",
+ "crosscheck": {
+  "reread": {
+   "agree": 0,
+   "disagree": 0,
+   "not_reread": 138
+  },
+  "textlayer": null,
+  "echo": null,
+  "pages": {
+   "up-hindi-g3": {
+    "agree": 138,
+    "disagree": 0,
+    "numbering_jumps": []
+   }
+  },
+  "reference": {
+   "agree": 138,
+   "disagree": 0,
+   "not_in_reference": 0
+  }
+ },
+ "counts": {
+  "error": 0,
+  "warn": 107,
+  "info": 80
+ },
+ "lessons": 138,
+ "groups": 23,
+ "textcheck": {
+  "checked": 5364,
+  "exact": 4982,
+  "close": 361,
+  "mismatch": 21
+ },
+ "issues": [
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 aim: the matra inside quotes is printed as ‘ा’ (glyph rendered alone); transcribed as ‘ा’.",
+   "lesson": "up-hindi-g3-w01-d02",
+   "page": 20,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 aim: the matra in quotes is printed as a standalone ‘ ी ’ glyph with spaces; transcribed as ‘ ी ’.",
+   "lesson": "up-hindi-g3-w01-d04",
+   "page": 22,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.71): «बच्चों को अब तक सिखाए गए वर्ण / अक्षर से बनने वाले 5 शब्द बोलें (दीप, पापा, चीनी, लीची, ना»",
+   "lesson": "up-hindi-g3-w01-d05",
+   "page": 23,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "The े matra is printed alone in quotes (with a dotted-circle-like base) in the period-2 aim and in step 2.2; transcribed as ‘ े’ and ‘ े ’.",
+   "lesson": "up-hindi-g3-w02-d02",
+   "page": 26,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "The ो matra is printed alone in quotes in the period-2 aim and in step 2.2; transcribed as ‘ ो ’.",
+   "lesson": "up-hindi-g3-w02-d04",
+   "page": 28,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.78): «बच्चों को अब तक सिखाए गए वर्ण/अक्षर से बनने वाले 5 शब्द बोलें (जैसे- जाम, केला, रेल, बासी,»",
+   "lesson": "up-hindi-g3-w02-d05",
+   "page": 29,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: cell row 4 col 3 read as 'भे' (could be 'भ')",
+   "lesson": "up-hindi-g3-w03-d01",
+   "page": 31,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2 second bullet: first word read as 'बार्ड' (printed so, apparently for बोर्ड)",
+   "lesson": "up-hindi-g3-w03-d02",
+   "page": 32,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim: the matra inside quotes is drawn as a u-matra glyph; transcribed as ‘ ु ’",
+   "lesson": "up-hindi-g3-w03-d02",
+   "page": 32,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim and 2.2: the matra inside quotes is drawn as a glyph on its own; read as ‘ ू ’",
+   "lesson": "up-hindi-g3-w03-d03",
+   "page": 33,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: cell row 4 col 3 read as 'भे'",
+   "lesson": "up-hindi-g3-w03-d03",
+   "page": 33,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim: the matra inside quotes is a standalone glyph; read as ‘ ि ’",
+   "lesson": "up-hindi-g3-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: cell row 4 col 3 read as 'भे'",
+   "lesson": "up-hindi-g3-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; row 3 col 5 read as 'भिं'",
+   "lesson": "up-hindi-g3-w03-d05",
+   "page": 35,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim: the matra inside quotes is a standalone glyph; read as ‘ ौ ’",
+   "lesson": "up-hindi-g3-w04-d01",
+   "page": 37,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; cells read as printed with moderate confidence (row 2 col 3 'मौ', row 3 col 3 'नौ')",
+   "lesson": "up-hindi-g3-w04-d01",
+   "page": 37,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim: the matra inside quotes is a standalone glyph; read as ‘ ै ’",
+   "lesson": "up-hindi-g3-w04-d02",
+   "page": 38,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim prints ‘उ’ while 2.1 prints ‘ऊ’; both copied as printed (aim letter read with moderate confidence)",
+   "lesson": "up-hindi-g3-w04-d02",
+   "page": 38,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters, read with moderate confidence",
+   "lesson": "up-hindi-g3-w04-d02",
+   "page": 38,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 objective and 2.1 second bullet: the matra symbol inside quotes is a small printed mark, read as anusvara ‘ ं ’ (2.1 text says 'अनुस्वार'); exact glyph not certain",
+   "lesson": "up-hindi-g3-w04-d03",
+   "page": 39,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 objective: the matra symbol inside quotes is small; read as chandrabindu ‘ ँ ’",
+   "lesson": "up-hindi-g3-w04-d04",
+   "page": 40,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 objective: the number of dashes in '-------' is approximate",
+   "lesson": "up-hindi-g3-w05-d02",
+   "page": 44,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 objective: the number of dashes in '-----' is approximate",
+   "lesson": "up-hindi-g3-w05-d03",
+   "page": 45,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 objective: the number of dashes in '------' is approximate",
+   "lesson": "up-hindi-g3-w05-d04",
+   "page": 46,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'पाठ्यपुस्तक मे अँगुली' appears printed without anusvara on 'मे'",
+   "lesson": "up-hindi-g3-w06-d03",
+   "page": 51,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid row 2 last cell read as 'नू' (small print)",
+   "lesson": "up-hindi-g3-w06-d03",
+   "page": 51,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'पाठ्यपुस्तक मे अँगुली' appears printed without anusvara on 'मे'",
+   "lesson": "up-hindi-g3-w06-d04",
+   "page": 52,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w06-d05",
+   "page": 53,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «गतिविधि पर कार्य करवाने से पहले बोर्ड पर एक शब्द लिखें, जैसे- मोहन। फिर इससे वाक्य बनाकर द»",
+   "lesson": "up-hindi-g3-w06-d05",
+   "page": 53,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'मैंने सीख लिया' (aim, 2.2 heading, 2.2 bullet): read as 'मैंने'; check the exact nasal marks on 'मैं'",
+   "lesson": "up-hindi-g3-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: the joined form of 'कें चु आ' is printed with the same spacing as the split form ('कें चु आ - कें चु आ'); copied as printed",
+   "lesson": "up-hindi-g3-w07-d02",
+   "page": 56,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'पाठ्यपुस्तक मे अँगुली' appears printed without anusvara on 'मे'",
+   "lesson": "up-hindi-g3-w07-d03",
+   "page": 57,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid row 1 last cell read as 'नू' (small print)",
+   "lesson": "up-hindi-g3-w07-d03",
+   "page": 57,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'पाठ्यपुस्तक मे अँगुली' appears printed without anusvara on 'मे'",
+   "lesson": "up-hindi-g3-w07-d04",
+   "page": 58,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w07-d05",
+   "page": 59,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells; first cell read as 'खू' and others best reading",
+   "lesson": "up-hindi-g3-w08-d02",
+   "page": 62,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells, best reading",
+   "lesson": "up-hindi-g3-w08-d03",
+   "page": 63,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells, best reading",
+   "lesson": "up-hindi-g3-w08-d04",
+   "page": 64,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w08-d05",
+   "page": 65,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid (5 columns): small cells, best reading",
+   "lesson": "up-hindi-g3-w09-d01",
+   "page": 67,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid (5 columns): small cells, best reading",
+   "lesson": "up-hindi-g3-w09-d02",
+   "page": 68,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w09-d05",
+   "page": 71,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: an arrow is printed before 'संख्या 2 पढ़ने को कहें।', splitting the sentence '...प्रवाहपूर्ण पठन अभ्यास-17 क्रम / संख्या 2 पढ़ने को कहें।' into two bullets; kept as two items as printed (layout misprint).",
+   "lesson": "up-hindi-g3-w10-d02",
+   "page": 74,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: first cell read as 'ध' (small print).",
+   "lesson": "up-hindi-g3-w10-d02",
+   "page": 74,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid row 3 read as 'गें हूँ ह ई ई' and row 4 as 'स र ल ख त' (small print).",
+   "lesson": "up-hindi-g3-w10-d05",
+   "page": 77,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w10-d05",
+   "page": 77,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: the 'उ' and 'झ' used in the examples are not visible in the grid as read; grid cells copied as seen (row 1 'चू हा भा ग न', row 2 'जा स र प ट', row 3 'ता रा त ला श', row 4 'न वी न ना श')",
+   "lesson": "up-hindi-g3-w11-d01",
+   "page": 79,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: first cells of rows 1, 3 and 4 are small; read as 'मूँ', 'गें', 'हूँ'",
+   "lesson": "up-hindi-g3-w11-d05",
+   "page": 83,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w11-d05",
+   "page": 83,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells; read as printed but individual letters (e.g. 'ड़', 'ली') may need checking",
+   "lesson": "up-hindi-g3-w12-d05",
+   "page": 89,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w12-d05",
+   "page": 89,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells; individual letters read as best as possible",
+   "lesson": "up-hindi-g3-w14-d03",
+   "page": 94,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells; individual letters read as best as possible",
+   "lesson": "up-hindi-g3-w14-d05",
+   "page": 96,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w14-d05",
+   "page": 96,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'जोर लगाओ ------- हेई सा' (about 7) not certain",
+   "lesson": "up-hindi-g3-w15-d02",
+   "page": 99,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '60' is printed inside a small box next to 'कार्यपुस्तिका' (workbook page number)",
+   "lesson": "up-hindi-g3-w15-d02",
+   "page": 99,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'खींचो खींचो ------- हेई सा' not certain",
+   "lesson": "up-hindi-g3-w15-d03",
+   "page": 100,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '61' and '62' are printed in small boxes next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w15-d03",
+   "page": 100,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'हुई पसीने से------- हेई सा' not certain",
+   "lesson": "up-hindi-g3-w15-d04",
+   "page": 101,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1 and 2.3: 'मे' appears printed without anusvara; kept as seen",
+   "lesson": "up-hindi-g3-w15-d04",
+   "page": 101,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 materials: '80' and '81' are printed in small boxes after ‘सुनो भाई गप्प’",
+   "lesson": "up-hindi-g3-w15-d05",
+   "page": 102,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '64' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w15-d05",
+   "page": 102,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w15-d05",
+   "page": 102,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '64' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '65' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w16-d01",
+   "page": 104,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'एक पिटारा----- एक सुपारी' (about 5) not certain",
+   "lesson": "up-hindi-g3-w16-d02",
+   "page": 105,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '66' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w16-d02",
+   "page": 105,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'उसी सुपारी ------- थे बारा' not certain",
+   "lesson": "up-hindi-g3-w16-d03",
+   "page": 106,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '67' and '68' printed in small boxes next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w16-d03",
+   "page": 106,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; row 1 cell 2 read as 'नु'",
+   "lesson": "up-hindi-g3-w16-d03",
+   "page": 106,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 2 but found 2.3 under 2",
+   "lesson": "up-hindi-g3-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 4 but found 2.3 under 2",
+   "lesson": "up-hindi-g3-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 aim: exact number of hyphens in 'एक छेद------- बेहद मस्ताने' not certain",
+   "lesson": "up-hindi-g3-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'मे' appears printed without anusvara; kept as seen",
+   "lesson": "up-hindi-g3-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '69' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1 materials: '91' printed in a small box after ‘ट्रैफिक जाम’",
+   "lesson": "up-hindi-g3-w16-d05",
+   "page": 108,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 materials: '70' printed in a small box next to 'कार्यपुस्तिका'",
+   "lesson": "up-hindi-g3-w16-d05",
+   "page": 108,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w16-d05",
+   "page": 108,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: cells are small; read as printed but individual syllables (e.g. row 4 'ड़ी', row 1 'ढ') are best readings",
+   "lesson": "up-hindi-g3-w17-d03",
+   "page": 112,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w17-d05",
+   "page": 114,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim line: the last word appears printed as 'करनां।' (with an anusvara dot); kept as seen",
+   "lesson": "up-hindi-g3-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: cells are small; syllables are best readings",
+   "lesson": "up-hindi-g3-w18-d03",
+   "page": 118,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: 'बच्चों कलों दिखाएँ' copied as printed (likely misprint for 'बच्चों को')",
+   "lesson": "up-hindi-g3-w18-d05",
+   "page": 120,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: number of dots in the blanks ('मैंने....', 'कल ....') read as printed; exact dot count uncertain",
+   "lesson": "up-hindi-g3-w18-d05",
+   "page": 120,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w18-d05",
+   "page": 120,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2 grid table: first cell of row 2 read as 'ब' (small print)",
+   "lesson": "up-hindi-g3-w19-d01",
+   "page": 122,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w19-d05",
+   "page": 126,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1 question bubble: 'कौन-’कौन' appears printed with a stray apostrophe after the hyphen; kept as seen.",
+   "lesson": "up-hindi-g3-w21-d02",
+   "page": 130,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 3 but found 2.2 under 2",
+   "lesson": "up-hindi-g3-w21-d03",
+   "page": 131,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Grid table in 3.2 is small print; cells read as best as possible (e.g. 'ची', 'क').",
+   "lesson": "up-hindi-g3-w21-d03",
+   "page": 131,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'पाठ्यपुस्तक मे अँगुली' appears printed without anusvara on 'मे'; kept as seen.",
+   "lesson": "up-hindi-g3-w21-d04",
+   "page": 132,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w21-d05",
+   "page": 133,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g3-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Grid table in 3.2 is small print; cells read as best as possible.",
+   "lesson": "up-hindi-g3-w22-d03",
+   "page": 137,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: nukta in 'शिफ़ा' and 'साफ़' read as printed; small print.",
+   "lesson": "up-hindi-g3-w22-d04",
+   "page": 138,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 3 but found 2.2 under 2",
+   "lesson": "up-hindi-g3-w22-d05",
+   "page": 139,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w22-d05",
+   "page": 139,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 second bullet: exact number of dots in the blanks ('......', '........') is approximate; the blank after 'बारिश' is printed split across a line break as '.' then '...'.",
+   "lesson": "up-hindi-g3-w23-d01",
+   "page": 141,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1 third bullet: the sentence 'अंत में, ... कुछ / बंद छोर के प्रश्न पूछें, जैसे-' has an arrow printed on both lines; kept as one bullet since it is one sentence.",
+   "lesson": "up-hindi-g3-w23-d01",
+   "page": 141,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1: the '>' arrows are misaligned in print (one arrow sits beside 'लिखें और उनके अर्थ...' while 'पाठ के कठिन शब्दों जैसे-...' has none); split into bullets by sentence.",
+   "lesson": "up-hindi-g3-w23-d03",
+   "page": 143,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cell row 4 col 4 read as 'रु' (small glyph).",
+   "lesson": "up-hindi-g3-w23-d03",
+   "page": 143,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w23-d05",
+   "page": 145,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w24-d05",
+   "page": 151,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «पाठ्यपुस्तक आधारित पुनरावृत्ति एवं गतिविधियों पर कार्य»",
+   "lesson": "up-hindi-g3-w25-d05",
+   "page": 157,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g3-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 13–13 (assessment/review weeks?)",
+   "lesson": "up-hindi-g3-w14-d01",
+   "page": 92,
+   "doc": "up-hindi-g3"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 20–20 (assessment/review weeks?)",
+   "lesson": "up-hindi-g3-w21-d01",
+   "page": 129,
+   "doc": "up-hindi-g3"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "pdf_page": 105,
+  "printed_page": "103",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "23", "day": "3"},
+      "keys_evidence": "calendar badge 'सप्ताह 23' / 'दिवस 03'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : तीन अंक के जोड़ और घटाव के आपस के सम्बन्ध को प्रयोग कर प्रश्न हल करना।",
+        "संसाधन : तीन अंकों की संख्या लिखी हुई पर्चियों का सेट (4 समूह)।",
+        "नये शब्द : संख्या वाक्य।",
+        "आवश्यक पूर्व ज्ञान : जोड़ और घटाव की समझ।",
+        "सामान्य भूल : कोई नहीं।",
+        "पाठ्यपुस्तक : पाठ 12। कुछ लेना, कुछ देना। पृष्ठ 150–164",
+        "निपुण कोड: M-302.2"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Teacher talking with three children; an empty speech bubble.", "text": ""},
+               {"type": "bullet", "text": "शिक्षक कक्षा को चार समूह में बांटें।"},
+               {"type": "bullet", "text": "प्रत्येक समूह को तीन अंकों की संख्या लिखी हुई पर्ची का एक-एक सेट दें।"},
+               {"type": "bullet", "text": "प्रत्येक सेट में तीन पर्ची हैं। यहां बड़ी संख्या अन्य दो संख्याओं का योग है।"},
+               {"type": "bullet", "text": "उदाहरण के तौर पर संख्याएं लिखें। जैसे 350=300+50 और 350-50=300"},
+               {"type": "bullet", "text": "बच्चों को दी गई संख्याओं के बीच के संबंध बताने को कहें।"},
+               {"type": "bullet", "text": "बच्चों को संख्याओं में आपस में जोड़ और घटाव की संक्रिया लगाने को कहें।"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+             "items": [
+               {"type": "figure", "desc": "Board with a box diagram beside a teacher; arrow to three children reading books.", "text": "587 पुस्तकें / पिछले वर्ष पुस्तकें 311 / इस वर्ष पुस्तकें ?"},
+               {"type": "bullet", "text": "मैं बोर्ड पर एक संख्या रेखा बनाऊंगा।"},
+               {"type": "bullet", "text": "470 संख्या को संख्या रेखा पर दर्शाऊंगा।"},
+               {"type": "bullet", "text": "बच्चों को समझाऊँगा कि हम पहले 0 से 400 कूद कर 400 पर पहुंच सकते हैं।"},
+               {"type": "bullet", "text": "फिर 70 कूद कर 470 पर पहुंच सकते हैं। इसका मतलब 400 + 70 = 470।"},
+               {"type": "bullet", "text": "एक पुस्तकालय में 587 पुस्तकें हैं उसमें से 311 पुस्तकें पिछले वर्ष की हैं, तो इस वर्ष की कितनी पुस्तकें हैं ? इसका मतलब 587 - 311 = 276 ।"},
+               {"type": "bullet", "text": "प्रश्न को बॉक्स आरेख की मदद से हल करूंगा और समझाऊंगा।"},
+               {"type": "figure", "desc": "Box diagram: whole on top, two parts below.", "text": "587 पुस्तकें / पिछले वर्ष पुस्तकें 311 / इस वर्ष पुस्तकें ?"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+             "items": [
+               {"type": "bullet", "text": "बच्चों को 5-5 के समूह में बांटें और प्रत्येक समूह को तीन अंकीय संख्याएं दें। उदाहरण - 225, 335।"},
+               {"type": "bullet", "text": "बच्चों को समूह में प्रत्येक संख्या के लिए जोड़ व घटाव का कथन लिखने के लिए कहें।"},
+               {"type": "bullet", "text": "बनाए गए जोड़ कथन को संख्या रेखा द्वारा प्रदर्शित करने को कहें।"},
+               {"type": "bullet", "text": "बनाए गए घटाव कथन को बॉक्स आरेख द्वारा प्रदर्शित करने को कहें।"},
+               {"type": "bullet", "text": "500 - 189 = ......."},
+               {"type": "bullet", "text": "311 + 189 = ....."},
+               {"type": "bullet", "text": "अन्त में समूह के बच्चों को एक-दूसरे के उत्तरों की जांच करने को कहें।"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Green board with three sums, teacher pointing.", "text": "315 + 235 = 550\n550 - 315 = ..... ?\n550 - ....... = 315"},
+               {"type": "bullet", "text": "शिक्षक बोर्ड पर प्रश्न लिखें और बच्चों को हल करने को दें।"},
+               {"type": "bullet", "text": "315 + 235 = 550"},
+               {"type": "bullet", "text": "550 - 315 = ..... ?"},
+               {"type": "bullet", "text": "550 - ....... = 315"},
+               {"type": "bullet", "text": "650 + 189 = ......."},
+               {"type": "bullet", "text": "839 - 650 = ......."},
+               {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+             ], "sections": []}
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 3 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [{"type": "text", "text": "आप स्वयं करो"}],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 3 | संख्या रेखा पर उछल-कूद", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three children.", "text": ""},
+            {"type": "bullet", "text": "बच्चों को 4-4 के समूह में बांटें।"},
+            {"type": "bullet", "text": "बोर्ड पर 410 से शुरू होने वाली संख्या रेखा बनाएं एवं समूहों से प्रश्न करें।"},
+            {"type": "bullet", "text": "410 से 40 कदम आगे कूदने पर प्राप्त संख्या क्या होगी ?"},
+            {"type": "bullet", "text": "समूहों को इसे जोड़-घटाव के संख्या वाक्यों के रूप में लिखने को कहें।"},
+            {"type": "bullet", "text": "यदि नई स्थिति से 40 कदम पीछे कूदें तो कौन-सी संख्या पर पहुचेंगे ?"},
+            {"type": "bullet", "text": "सबसे जल्दी उत्तर देने वाले समूह से पूछें कि उन्होंने इसे जल्दी से कैसे पता किया ?"}
+          ],
+          "sections": [
+            {"number": null, "heading": null, "minutes": "20",
+             "items": [{"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}],
+             "sections": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": ["Number of dots in blanks ('.....', '.......') is approximate.", "'पहुचेंगे' in period 3 read as printed (no anusvara on हु); verify."],
+  "notes": "The box diagram (587 पुस्तकें) is printed twice in 'मैं करूँ': once on the illustrated board and once below the text column."
+}

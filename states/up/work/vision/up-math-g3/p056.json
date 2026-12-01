@@ -1,0 +1,120 @@
+{
+  "pdf_page": 56,
+  "printed_page": "54",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "10", "day": "2"},
+      "keys_evidence": "badge 'सप्ताह 10' / 'दिवस 02'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : 201 से 500 तक की संख्या को वस्तु और चित्र के साथ इकाई, दहाई और सैकड़े में समझना और लिखना।",
+        "संसाधन : कंकड़, डाइन्स ब्लॉक, अवधारणा बोर्ड (स्थानीय मान)।",
+        "नये शब्द : इकाई, दहाई, सैकड़ा।",
+        "आवश्यक पूर्व ज्ञान : 200 तक की संख्या समझ।",
+        "सामान्य भूल: संख्या में इकाई, दहाई, सैकड़ा पहचानने में गलती।",
+        "पाठ्यपुस्तक : पाठ 6 । सैकड़ों का घर-I। पृष्ठ 64-81",
+        "निपुण कोड: M-301.1"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Three concentric circles labelled from outside in", "text": "सैकड़ा दहाई इकाई"},
+                {"type": "bullet", "text": "शिक्षक फर्श पर प्रदर्शित चित्र बनाएं।"},
+                {"type": "bullet", "text": "एक बच्चे को आगे बुलाएं।"},
+                {"type": "bullet", "text": "बच्चे को कुछ कंकड़ देकर चित्र पर उछालने को कहें।"},
+                {"type": "bullet", "text": "इकाई के गोले में कितने कंकड़ आए ?"},
+                {"type": "bullet", "text": "सैकड़े के गोले में कितने कंकड़ आए ?"},
+                {"type": "bullet", "text": "दहाई के गोले में कितने कंकड़ आए ?"},
+                {"type": "bullet", "text": "यह कौन-सी संख्या होगी ?"},
+                {"type": "bullet", "text": "कुछ बच्चों के साथ यह दोहराएं।"},
+                {"type": "bullet", "text": "जरूरत पड़ने पर बच्चों को डाइन्स ब्लॉक देकर समझाएं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "Board showing two hundred-bundles, four ten-bundles and five loose matchsticks; arrow to children reading books", "text": "245"},
+                {"type": "bullet", "text": "मैं मेज पर इकाई ब्लॉक, दस का ब्लॉक एवं सौ का ब्लॉक रखूंगा।"},
+                {"type": "bullet", "text": "इसके बाद मैं बच्चों को 245 को सौ के ब्लॉक, दस के ब्लॉक और इकाई ब्लॉक के रूप में दिखाऊंगा।"},
+                {"type": "text", "text": "मैं बच्चों से पूछूंगा कि 245 को दर्शाने के लिए कितने सौ के ब्लॉक, कितने दस के ब्लॉक और कितनी इकाई लगीं ?"},
+                {"type": "bullet", "text": "बच्चों की संख्या (245) को एक सौ पैंतालीस पढ़कर एवं लिखकर बताऊंगा।"},
+                {"type": "bullet", "text": "सौ के ब्लॉक और दस के ब्लॉक, को हम क्या कहते हैं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "शिक्षक मेज पर सौ के ब्लॉक, दस के ब्लॉक और कुछ इकाई ब्लॉक रखें।"},
+                {"type": "bullet", "text": "बच्चों को इन ब्लॉक से अलग-अलग संख्या दर्शाने और लिखने को कहें।"},
+                {"type": "bullet", "text": "तीन सौ पचपन (355) में इकाई के स्थान पर कौन-सा अंक हैं ?"},
+                {"type": "bullet", "text": "355 में दहाई के स्थान पर कौन-सा अंक है ?"},
+                {"type": "bullet", "text": "355 में सैकड़े के स्थान पर कौन-सा अंक है ?"},
+                {"type": "bullet", "text": "इसी प्रकार कुछ अन्य संख्याओं के साथ प्रक्रिया को आगे बढ़ाएं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Board showing one hundred-bundle, one ten-bundle and four loose matchsticks; teacher pointing", "text": "114"},
+                {"type": "bullet", "text": "पाठ 6, पृष्ठ संख्या 76 में दी गई तालिका में संख्याओं को दर्शाने को कहें।"},
+                {"type": "bullet", "text": "211 को सौ, दस के ब्लॉक और इकाई ब्लॉक से कैसे दिखाएंगे ?"},
+                {"type": "bullet", "text": "211 में सैकड़े के स्थान पर कौन-सा अंक है ?"},
+                {"type": "bullet", "text": "423 = _H + _T + _O"},
+                {"type": "table", "rows": [
+                  ["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"],
+                  ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]
+                ]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 2 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 2 | चुटकी, ताली और थपकी का खेल", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher with three children", "text": ""},
+            {"type": "bullet", "text": "पाठ 6, पृष्ठ संख्या 78।"},
+            {"type": "bullet", "text": "बच्चों को दो समूहों में बांटें।"},
+            {"type": "bullet", "text": "एक टीम ताली, चुटकी और थपकी का उपयोग करके एक संख्या दिखाएगी और दूसरी टीम को वह संख्या बतानी होगी। जैसे-(2 ताली, 5 चुटकी और 4 थपकी का मतलब है 254 (दो सौ चौवन)"},
+            {"type": "bullet", "text": "यदि समूह द्वारा सही उत्तर दिया जाता है तो उसे एक अंक दिया जाए।"},
+            {"type": "bullet", "text": "शुरुआत में समूहों को ताली, चुटकी और थपकी एक क्रम में ही बजाने को कहें।"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "मैं करूँ: line 'मैं बच्चों से पूछूंगा कि 245 ...' has no bullet marker; written as a text item.",
+    "आप करो: '423 = _H + _T + _O' — blank-underscore spacing read from small print.",
+    "Dashes in 'कौन-सी', 'अलग-अलग', 'घर-I', '64-81' may be printed as en dashes; written as hyphens."
+  ],
+  "notes": null
+}

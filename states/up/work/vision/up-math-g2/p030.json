@@ -1,0 +1,91 @@
+{
+  "pdf_page": 30,
+  "printed_page": "28",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "3", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 03'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य कक्षा 1 ‘आनंदमय गणित’ के पृष्ठ 65 और 67-69 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 65 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon beside a dark label", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "3", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 03'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "bead strings showing counting on 7 steps from 9", "text": "9+7; 7 कदम आगे; 7 जोड़ने हैं; 9; 16; 9 + 7 = 16"},
+           {"type": "text", "text": "20 तक के घटाव (ठोस वस्तुओं और चित्रों के साथ) को समझना"},
+           {"type": "figure", "desc": "bar models for a word problem about books", "text": "8 किताबें थीं, 4 और मिलीं; 8; 4; कुल कितनी किताबें हैं ?; ?; 8; 4; 8 किताबें + 4 किताबें = 12 किताबें"},
+           {"type": "text", "text": "20 तक के जोड़ को शाब्दिक प्रश्न के माध्यम से समझना"},
+           {"type": "figure", "desc": "bead string showing 6 steps back from 14", "text": "14 - 6 = ?; 6 बार पीछे!; 8; 14; 14 में से 6 घटाने पर 8 बचा"},
+           {"type": "text", "text": "20 तक के घटाव (ठोस वस्तुओं और चित्रों के साथ) को समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+           {"type": "figure", "desc": "flow diagram", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "3", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 03'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "word problem card with bar model", "text": "7 रंग थे। फिर 9 रंग और मिल गए, अब कुल कितने रंग हो गए?; ?; 7; 9; 7 रंग + 9 रंग = 16 रंग"},
+              {"type": "figure", "desc": "number boxes choosing a number, and a subtraction", "text": "10 12 20; 12; 1 5 9; 5; 12 - 5 = ?"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 5 कालांश 1 has three picture columns, each with a target-icon objective caption; captions written as text items after each figure."
+}

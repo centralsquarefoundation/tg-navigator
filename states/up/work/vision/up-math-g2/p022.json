@@ -1,0 +1,116 @@
+{
+  "pdf_page": 22,
+  "printed_page": "20",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "1", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 01'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य कक्षा 1 पाठ्यपुस्तक ‘आनंदमय गणित’ के पृष्ठ 3, 7 और 9 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास कार्य बच्चों से हल कराएँ। पृष्ठ 9 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Worksheet icon next to a dark label.", "text": "प्रक्रियात्मक प्रवाह"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "1", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 01'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+            {"type": "figure", "desc": "A table with a book on top, a bottle under it, a chair beside it and a bag further away, with speech-bubble labels.", "text": "किताब मेज़ के ऊपर रखी है। / कुर्सी मेज़ के पास रखी है। / बोतल मेज़ के नीचे रखी है। / बैग मेज़ से दूर रखा है। / दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
+            {"type": "figure", "desc": "Children with bottles and books placed behind/in front and to the left/right of them, with speech-bubble labels.", "text": "पीछे की ओर / आगे की ओर / दाईं ओर / बाईं ओर / दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
+            {"type": "figure", "desc": "A row of flowers with the red ones grouped, and stones ordered from big to small.", "text": "लाल रंग के फूलों का समूह / बड़े से छोटे का क्रम / वर्गीकरण और क्रम को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+            {"type": "figure", "desc": "Flow diagram: assessment tracker icon branching to two groups, then arrow to a dark label.", "text": "आकलन ट्रैकर / समूह A / समूह B / प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "1", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 01'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समूह A"},
+            {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+            {"type": "figure", "desc": "A table with a pencil on top.", "text": null},
+            {"type": "figure", "desc": "Assorted objects: a ruler, a crayon, a clock, a ball and a yellow eraser.", "text": null},
+            {"type": "text", "text": "रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ।"},
+            {"type": "table", "rows": [["रंग", "आकार"], ["", ""]]},
+            {"type": "text", "text": "समूह B"},
+            {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Flow diagram: two groups joined by an arrow to a worksheet, then arrow to a dark label.", "text": "समूह A / समूह B / कार्यपत्रक / साप्ताहिक पुनरावृत्ति / प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Dashes in 'दूर-पास', 'दाएं-बाएं', '8-10' may be printed as en dashes; written as hyphens."
+  ],
+  "notes": "Day 6 कालांश 1 has two group sub-blocks (समूह A, समूह B) side by side; recorded as text items in reading order. Day 6 group A text says 'दिवस 1 और 3' as printed."
+}

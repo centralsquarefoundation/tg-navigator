@@ -1,0 +1,39 @@
+{
+  "pdf_page": 63,
+  "printed_page": "61",
+  "page_kind": "plan",
+  "header": "सप्ताह 21 से 23",
+  "units": [],
+  "shared": [
+    {"number": null, "heading": "सप्ताह 21 से 23", "minutes": null,
+     "items": [],
+     "sections": [
+       {"number": null, "heading": "सप्ताह 21", "minutes": null,
+        "items": [
+          {"type": "text", "text": "1-मापन, 2 व 3-संख्या ज्ञान और गिनती"},
+          {"type": "bullet", "text": "1. गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना"},
+          {"type": "bullet", "text": "2. 1 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम पहचान के साथ) और समझना"},
+          {"type": "bullet", "text": "3. 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम पहचान के साथ) और समझना"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "सप्ताह 22", "minutes": null,
+        "items": [
+          {"type": "text", "text": "1, 2 व 3- पैटर्न"},
+          {"type": "bullet", "text": "1. ठोस वस्तुओं के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
+          {"type": "bullet", "text": "2. रंग, आकार और आकृति के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
+          {"type": "bullet", "text": "3. संख्या के आधार पर बने पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "सप्ताह 23", "minutes": null,
+        "items": [
+          {"type": "text", "text": "1, 2 - समय व 3 - संक्रिया"},
+          {"type": "bullet", "text": "1. सप्ताह के दिनों के नाम को बताते हुए समझना"},
+          {"type": "bullet", "text": "2. वर्ष के महीनों के नाम को बताते हुए समझना"},
+          {"type": "bullet", "text": "3. 1-9 तक की संख्याओं का बार-बार जोड़ (योग 20) कर गुणा की अवधारणा को समझना"}
+        ],
+        "sections": []}
+     ]}
+  ],
+  "uncertain": [],
+  "notes": "Week-range overview page; printed list numbers kept at the start of each item."
+}

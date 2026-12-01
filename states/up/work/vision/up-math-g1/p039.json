@@ -1,0 +1,121 @@
+{
+  "pdf_page": 39,
+  "printed_page": "37",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "14", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 14'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 37 से 40 और 43 से 45 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "worksheet icon and a 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "14", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 14'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+            {"type": "figure", "desc": "ten frames: a full ten frame labelled '10 फ्रेम'; a frame with 9 dots 'यह 10 नहीं है'; a frame with 10 dots 'अब यह 10 है'", "text": "10 फ्रेम यह 10 नहीं है अब यह 10 है 10 के समूह में गिनती (टेन फ्रेम) को समझना"},
+            {"type": "figure", "desc": "a bowl with 10 pebbles and a bowl with 1 pebble; number cards", "text": "10 1 10 और 1 = 11 1 – 20 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की गिनती (कविता /कहानी का निर्माण)को समझना"},
+            {"type": "figure", "desc": "15 blocks counted 1 to 15, then rearranged and counted again", "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 स्थान बदलने से कुल संख्या नहीं बदलती 1 – 20 तक के संख्याओं की गिनती को गिनने के सिद्धांत (Order irrelevency and abstraction) के साथ समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+            {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, both leading to procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "14", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 14'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "समूह A", "minutes": null,
+              "items": [
+                {"type": "text", "text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -"},
+                {"type": "figure", "desc": "10 balls in two rows with a speech bubble; a dashed circle with a group of 10 pebbles and 4 pebbles pointing to card 14", "text": "10 हैं! 10 4 14"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "समूह B", "minutes": null,
+              "items": [
+                {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "flow: groups A and B lead to worksheet / weekly revision, then to procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 6 कालांश 2 prints 'समूह A' / 'समूह B' only as labels feeding a flow diagram (not separate sub-blocks), so it is kept as one figure item."
+}

@@ -1,0 +1,121 @@
+{
+  "pdf_page": 112,
+  "printed_page": "110",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "25", "day": "2"},
+      "keys_evidence": "badge 'सप्ताह 25' / 'दिवस 02' (leading zero dropped)",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : स्थिर अंतराल से बढ़ने और घटने वाली संख्या (999 तक) पैटर्न को समझना और आगे बढ़ाना।",
+        "संसाधन : पैटर्न पार्क पोस्टर, संख्या कार्ड।",
+        "नये शब्द : पैटर्न।",
+        "आवश्यक पूर्व ज्ञान : 999 तक संख्या ज्ञान, सीधी व उलटी गिनती की समझ।",
+        "सामान्य भूल : बड़ी संख्याओं के पैटर्न को समझने में गलती।",
+        "पाठ्यपुस्तक : पाठ 6। सैकड़ों का घर-I। पृष्ठ 64-81",
+        "निपुण कोड: M-308.1"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "teacher talking to three children, one with an empty speech bubble", "text": ""},
+                {"type": "bullet", "text": "शिक्षक पृष्ठ संख्या 66 पर बने हुए पैटर्न को बोर्ड पर बनाकर बच्चों से बातचीत करें।"},
+                {"type": "text", "text": "211, 212, ____, ____, ____"},
+                {"type": "bullet", "text": "शिक्षक बच्चों से पैटर्न को ढूंढने को कहें।"},
+                {"type": "bullet", "text": "211 में 1 जोड़ने पर कौन सी संख्या मिलेगी ?"},
+                {"type": "bullet", "text": "212 में 1 जोड़ने पर कौन सी संख्या मिलेगी ?"},
+                {"type": "bullet", "text": "शिक्षक 4 का पहाड़ा लिखकर उसमें पैटर्न को समझाएं।"},
+                {"type": "bullet", "text": "शिक्षक अन्य उदाहरणों के साथ प्रक्रिया करवाएं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "teacher pointing at a pattern park poster on the board, arrow to three children reading books", "text": ""},
+                {"type": "bullet", "text": "मैं बोर्ड पर एक संख्या पैटर्न लिखूंगा।"},
+                {"type": "text", "text": "उदाहरण - 353, 453, 553, ..., ...,"},
+                {"type": "bullet", "text": "पहली और दूसरी संख्या के बीच क्या अंतर होता है यह बताऊंगा।"},
+                {"type": "bullet", "text": "मैं प्रश्न पूछूंगा कि क्या यही अंतर अगली संख्याओं के बीच में भी है ?"},
+                {"type": "bullet", "text": "इस पैटर्न के नियम से चौथी और पाँचवीं संख्या कौन सी होगी ?"},
+                {"type": "text", "text": "मैं संख्या रेखा बनाकर पैटर्न को समझाऊंगा।"},
+                {"type": "figure", "desc": "number line", "text": "650 700 750 800 850 900 950"},
+                {"type": "bullet", "text": "पैटर्न में तीसरी संख्या और पांचवीं संख्या में अन्तर को बताऊंगा।"},
+                {"type": "bullet", "text": "मैं बच्चों को पैटर्न पार्क पोस्टर दिखाकर समझाऊंगा।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "बच्चों को 2-2 के समूह में बांटें।"},
+                {"type": "bullet", "text": "प्रत्येक बच्चे को समूह में संख्या कार्ड की मदद से पैटर्न बनाने को कहें।"},
+                {"type": "bullet", "text": "बनाए गए पैटर्न के नियम को समूह में एक दूसरे को खोजने को कहें।"},
+                {"type": "bullet", "text": "पैटर्न को आगे बढ़ा कर अगली तीन संख्याओं के संख्या कार्ड पता करने को कहें।"},
+                {"type": "bullet", "text": "शिक्षक संख्या बोर्ड को दिखाकर, उसमें छिपे हुए पैटर्न को ढूंढकर लिखने को कहें।"},
+                {"type": "bullet", "text": "89, 79, 69, ---- का चौथा पद क्या होगा ?"},
+                {"type": "bullet", "text": "शिक्षक बच्चों की प्रतिक्रियाओं को ध्यान से सुनें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "green board with a number pattern, teacher pointing", "text": "580, 550, 520, ----, ----, ----"},
+                {"type": "bullet", "text": "शिक्षक बोर्ड पर बच्चों को प्रश्नों का अभ्यास करने को दें।"},
+                {"type": "bullet", "text": "730 संख्या से शुरू करके 5-5 की कूद करते हुए 4 पद के पैटर्न को बनाइए।"},
+                {"type": "text", "text": "580, 550, 520, ----, ----, ---"},
+                {"type": "text", "text": "444, 555, 666, ----, ----, ---"},
+                {"type": "bullet", "text": "बताइए कि 587 संख्या 687 से कितनी दूर है ? संख्या रेखा पर दर्शाइए ?"},
+                {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 2 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 2 | मेरा पैटर्न बताओ?", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "teacher with three children", "text": ""},
+            {"type": "bullet", "text": "सभी बच्चों को दो समूह में बांटें।"},
+            {"type": "bullet", "text": "प्रत्येक समूह से बारी-बारी से एक बच्चे को आगे बुलाकर स्वयं से पैटर्न बनाकर दूसरे समूह से पूछने को कहें।"},
+            {"type": "bullet", "text": "उदाहरण - 230, 235, --- ?"},
+            {"type": "bullet", "text": "दूसरे समूह को पैटर्न में अगली संख्या बताने को कहें।"},
+            {"type": "bullet", "text": "दूसरे समूह को पैटर्न के नियम को बताने को कहें।"},
+            {"type": "bullet", "text": "सही जवाब देने पर समूह को एक अंक दें।"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Blank-placeholder dashes ('____' / '----' / '---') reproduced approximately; exact count of dash characters not certain.",
+    "मैं करूँ figure: pattern park poster labels too small to read; left out."
+  ],
+  "notes": "Unmarked lines under bullets (example sequences, 'मैं संख्या रेखा बनाकर...') written as separate text items."
+}

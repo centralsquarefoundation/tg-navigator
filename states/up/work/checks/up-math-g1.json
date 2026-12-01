@@ -1,0 +1,1719 @@
+{
+ "guide": "up-math-g1",
+ "crosscheck": {
+  "reread": {
+   "agree": 0,
+   "disagree": 0,
+   "not_reread": 90
+  },
+  "textlayer": null,
+  "echo": null,
+  "pages": {
+   "up-math-g1": {
+    "agree": 90,
+    "disagree": 0,
+    "numbering_jumps": []
+   }
+  },
+  "reference": {
+   "agree": 90,
+   "disagree": 0,
+   "not_in_reference": 0
+  }
+ },
+ "counts": {
+  "error": 0,
+  "warn": 158,
+  "info": 52
+ },
+ "lessons": 90,
+ "groups": 15,
+ "textcheck": {
+  "checked": 2104,
+  "exact": 1593,
+  "mismatch": 161,
+  "close": 350
+ },
+ "issues": [
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: 'पेंसिल' read with anusvara (could be पेन्सिल); figure speech bubbles are small print",
+   "lesson": "up-math-g1-w09-d01",
+   "page": 18,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें figure bubble: 'दाईं' vs 'दाई' small print",
+   "lesson": "up-math-g1-w09-d02",
+   "page": 19,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.73): «रंग और आकार के आधार पर वस्तुओं के समूह बनाएँ। | रंग | आकार»",
+   "lesson": "up-math-g1-w09-d03",
+   "page": 20,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w09-d03",
+   "page": 20,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: the four small speech bubbles around the table/chair/bottle/bag are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w09-d04",
+   "page": 21,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: the four small speech bubbles around the table/chair/bottle/bag are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w09-d05",
+   "page": 21,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: the four small speech bubbles around the table/chair/bottle/bag are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w09-d06",
+   "page": 21,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "पाठ्यपुस्तक line printed as 'पाठ्यपुस्तक : -' followed by 'पाठ-4। पृष्ठ संख्या 32'; joined as one line",
+   "lesson": "up-math-g1-w10-d01",
+   "page": 22,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w10-d01",
+   "page": 22,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.76): «घुमावदार सतह | घुमावदार सतह वाली वस्तु लुढ़कती है। | सपाट सतह | सपाट सतह वाली वस्तु सरकती »",
+   "lesson": "up-math-g1-w10-d02",
+   "page": 23,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «एक बच्चा 1 वस्तु दिखाएँ, दूसरा चाल पहचाने। | अनुमान लगाएँ»",
+   "lesson": "up-math-g1-w10-d02",
+   "page": 23,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «वस्तु | लुढ़कती है /सरकती है | लुढ़कती भी है और सरकती भी»",
+   "lesson": "up-math-g1-w10-d02",
+   "page": 23,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w10-d02",
+   "page": 23,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.68): «कक्षा में और कौन-सी वस्तु आपको गोल/लम्बी/नुकीली लगती है? क्यों?»",
+   "lesson": "up-math-g1-w10-d03",
+   "page": 24,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w10-d03",
+   "page": 24,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, middle picture: the two small speech bubbles beside the rolling ball and sliding book are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w10-d04",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: small bubble read as 'एक बोतल बिना ढक्कन रह गई' (small print).",
+   "lesson": "up-math-g1-w10-d04",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w10-d04",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, middle picture: the two small speech bubbles beside the rolling ball and sliding book are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w10-d05",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: small bubble read as 'एक बोतल बिना ढक्कन रह गई' (small print).",
+   "lesson": "up-math-g1-w10-d05",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w10-d05",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, middle picture: the two small speech bubbles beside the rolling ball and sliding book are too small to read reliably; left out.",
+   "lesson": "up-math-g1-w10-d06",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 कालांश 1, first picture: small bubble read as 'एक बोतल बिना ढक्कन रह गई' (small print).",
+   "lesson": "up-math-g1-w10-d06",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w10-d06",
+   "page": 25,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 → 6 | 1 2 3 4 5 6»",
+   "lesson": "up-math-g1-w11-d01",
+   "page": 26,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «7 | 1 2 3 4 5 6 7 | 7»",
+   "lesson": "up-math-g1-w11-d01",
+   "page": 26,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w11-d01",
+   "page": 26,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.73): «6 दूसरा»",
+   "lesson": "up-math-g1-w11-d02",
+   "page": 27,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w11-d02",
+   "page": 27,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w11-d04",
+   "page": 29,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w11-d05",
+   "page": 29,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «7 1 2 3 4 5 6 7 → 7»",
+   "lesson": "up-math-g1-w11-d06",
+   "page": 29,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w11-d06",
+   "page": 29,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 9 1 → 9 9 1 9 → 1»",
+   "lesson": "up-math-g1-w12-d01",
+   "page": 31,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5, 6, 7, ___ 9, 8, 7,___ 2, 3, 4,___ 6, 5, 4,___»",
+   "lesson": "up-math-g1-w12-d01",
+   "page": 31,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w12-d01",
+   "page": 31,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 2 3 4 5 6 7 8 8 1 2 3 4 5 6 6 1 2 2 1 2 3 4 5 6 6»",
+   "lesson": "up-math-g1-w12-d02",
+   "page": 32,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5 3 6 5 1 2 3 4 5 5 1 2 3 3 1 2 3 4 5 6 6 1 2 3 4 5 5»",
+   "lesson": "up-math-g1-w12-d02",
+   "page": 32,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 या 5 9 या 3 6 या 8 7 या 3»",
+   "lesson": "up-math-g1-w12-d02",
+   "page": 32,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w12-d02",
+   "page": 32,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणित खेल, third bullet: number before 'फ्रेम' reads '18' (likely a misprint for 10); copied as '18'.",
+   "lesson": "up-math-g1-w14-d01",
+   "page": 36,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो figure: board ten frame dot count read as 7 (5 + 2).",
+   "lesson": "up-math-g1-w14-d01",
+   "page": 36,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w14-d01",
+   "page": 36,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 1 10 और 1 = 11»",
+   "lesson": "up-math-g1-w14-d02",
+   "page": 37,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 4 14»",
+   "lesson": "up-math-g1-w14-d02",
+   "page": 37,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w14-d02",
+   "page": 37,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: third bullet continues into the middle column ('की संख्या दोनों बार समान थी? उन्होंने कैसे पता लगाया?') - joined as one bullet",
+   "lesson": "up-math-g1-w14-d03",
+   "page": 38,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: bullet continuing into right column ('उत्तर पर चर्चा करेंगे।') joined as one bullet; मैं करूँ: 'समझाएँ ...' bullet continues into right column, joined",
+   "lesson": "up-math-g1-w14-d03",
+   "page": 38,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.59): «1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 स्थान बदलने से कुल»",
+   "lesson": "up-math-g1-w14-d03",
+   "page": 38,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «18 18»",
+   "lesson": "up-math-g1-w14-d03",
+   "page": 38,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w14-d03",
+   "page": 38,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w14-d04",
+   "page": 39,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 स्थान बदलने से कुल»",
+   "lesson": "up-math-g1-w14-d05",
+   "page": 39,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w14-d05",
+   "page": 39,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «10 हैं! 10 4 14»",
+   "lesson": "up-math-g1-w14-d06",
+   "page": 39,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w14-d06",
+   "page": 39,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: last bullet 'यही प्रक्रिया 20-1 की संख्या कार्ड के साथ,' continues at top of right column ('पीछे की गिनती करने के लिए दोहराएँ।'); joined as one bullet",
+   "lesson": "up-math-g1-w15-d01",
+   "page": 41,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.16): «11 → 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11»",
+   "lesson": "up-math-g1-w15-d01",
+   "page": 41,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 1 20 20 20 20 1 1»",
+   "lesson": "up-math-g1-w15-d01",
+   "page": 41,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.22): «7, 8, 9, ___ 17, 16, 15,___ 16, 17, 18,___ 12, 11, 10,___»",
+   "lesson": "up-math-g1-w15-d01",
+   "page": 41,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w15-d01",
+   "page": 41,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'चर्चा करें ...' bullet continues from middle into right column ('वस्तुएँ हैं,पर ...'); joined as one bullet",
+   "lesson": "up-math-g1-w15-d02",
+   "page": 42,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «12 या 15 18 या 15 11 या 13 7 या 19»",
+   "lesson": "up-math-g1-w15-d02",
+   "page": 42,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w15-d02",
+   "page": 42,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.76): «छोटी संख्या पर घेरा लगाइए - 11 या 13 बड़ी संख्या पर घेरा लगाइए - 16 या 15»",
+   "lesson": "up-math-g1-w15-d02",
+   "page": 42,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत and आप करो: question bullets continue across columns ('...सुबह ज्यादा लोग आते हैं या' / 'शाम को?...'; '...जो संख्या' / 'मिलती है...'); joined as single items",
+   "lesson": "up-math-g1-w15-d03",
+   "page": 43,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «जोड़ : 6 और 2 6 7 8 8»",
+   "lesson": "up-math-g1-w15-d03",
+   "page": 43,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5 + 4 1 + 2 4 + 4 8 + 1»",
+   "lesson": "up-math-g1-w15-d03",
+   "page": 43,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «शिक्षक बोर्ड पर जोड़ के कुछ प्रश्न लिखें। जैसे, 5 + 4, 1 + 2, 4 + 4»",
+   "lesson": "up-math-g1-w15-d03",
+   "page": 43,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w15-d03",
+   "page": 43,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w15-d04",
+   "page": 44,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.65): «11 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11 1 – 20 तक की संख्याओं को»",
+   "lesson": "up-math-g1-w15-d05",
+   "page": 44,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w15-d05",
+   "page": 44,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w15-d06",
+   "page": 44,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: '4 पत्थर और 5 पत्थर' and '7 पत्थर और 2 पत्थर' are printed as separate bullets under the first bullet; kept as separate bullets",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: right column top 'और मिला दिए तो कुल कंकड़ 8 हुए’।' continues the third bullet; joined. 'रख देन' copied as printed",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «जोड़ : 5 और 3 5 3 8»",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 + 3 2 + 2 3 + 4 5 + 1»",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «शिक्षक बोर्ड पर जोड़ के कुछ प्रश्न लिखें। जैसे, 6 + 3, 2 + 2, 3 + 4»",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w16-d01",
+   "page": 45,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: 'घटाव का मतलब ... बताएँ कि 7' continues at top of right column ('कंकड़ों में से 4 कंकड़ घटाने पर 3 कंकड़ बचे।'); joined",
+   "lesson": "up-math-g1-w16-d02",
+   "page": 46,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणित खेल: poem blanks printed as dashes ('लड्डू — ,' and '— तो खा गए'); transcribed as em dashes",
+   "lesson": "up-math-g1-w16-d02",
+   "page": 46,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5 में से 2 घटाइए 4 में से 1 घटाइए»",
+   "lesson": "up-math-g1-w16-d02",
+   "page": 46,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w16-d02",
+   "page": 46,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?»",
+   "lesson": "up-math-g1-w16-d03",
+   "page": 47,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 - 4 5 - 0 6 - 6 8 - 6»",
+   "lesson": "up-math-g1-w16-d03",
+   "page": 47,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w16-d03",
+   "page": 47,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «हल कीजिए : 8 - 3 = ? 0 1 2 3 4 5 6 7 8 9»",
+   "lesson": "up-math-g1-w16-d03",
+   "page": 47,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "day 5 कालांश 1 middle figure: tiny speech-bubble text '7 में से 4 घटाने पर 3 बचे' and labels 'पहले', 'फिर', 'अभी' read at small size",
+   "lesson": "up-math-g1-w16-d04",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w16-d04",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "day 5 कालांश 1 middle figure: tiny speech-bubble text '7 में से 4 घटाने पर 3 बचे' and labels 'पहले', 'फिर', 'अभी' read at small size",
+   "lesson": "up-math-g1-w16-d05",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «जोड़ : 5 और 3 5 3 8»",
+   "lesson": "up-math-g1-w16-d05",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w16-d05",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "day 5 कालांश 1 middle figure: tiny speech-bubble text '7 में से 4 घटाने पर 3 बचे' and labels 'पहले', 'फिर', 'अभी' read at small size",
+   "lesson": "up-math-g1-w16-d06",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 8 6 → 8; 1 4 5 → 4; 8 - 4 = ?»",
+   "lesson": "up-math-g1-w16-d06",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w16-d06",
+   "page": 48,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 + 7 7 जोड़ने हैं 7 कदम आगे 9 16 9 + 7 = 16»",
+   "lesson": "up-math-g1-w17-d01",
+   "page": 49,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 6 11 → 6; 1 7 9 → 7; 6 + 7 = ?»",
+   "lesson": "up-math-g1-w17-d01",
+   "page": 49,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 + 4 9 + 9 9 + 2 5 + 8»",
+   "lesson": "up-math-g1-w17-d01",
+   "page": 49,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w17-d01",
+   "page": 49,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणित खेल third bullet: printed 'शब्दिक' (no ा matra) as read; kept as printed",
+   "lesson": "up-math-g1-w17-d02",
+   "page": 50,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.7): «8 किताबें थीं, 4 और मिलीं 8 4 ? कुल कितनी किताबें हैं? 8 4 8 किताबें + 4 किताबें = 12 किता»",
+   "lesson": "up-math-g1-w17-d02",
+   "page": 50,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.71): «7 रंग थे। फिर 9 रंग और मिल गए,अब कुल कितने रंग हो गए? ? 7 9 7 रंग + 9 रंग = 16 रंग»",
+   "lesson": "up-math-g1-w17-d02",
+   "page": 50,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w17-d02",
+   "page": 50,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?»",
+   "lesson": "up-math-g1-w17-d03",
+   "page": 51,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «13 - 4 15 - 3 10 - 5 18 - 9»",
+   "lesson": "up-math-g1-w17-d03",
+   "page": 51,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w17-d03",
+   "page": 51,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w17-d04",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «9 + 7 7 जोड़ने हैं 7 कदम आगे 9 16 9 + 7 = 16»",
+   "lesson": "up-math-g1-w17-d05",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.7): «8 किताबें थीं, 4 और मिलीं 8 4 ? कुल कितनी किताबें हैं? 8 4 8 किताबें + 4 किताबें = 12 किता»",
+   "lesson": "up-math-g1-w17-d05",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w17-d05",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «7 रंग थे। फिर 9 रंग और मिल गए, अब कुल कितने रंग हो गए? ? 7 9 7 रंग + 9 रंग = 16 रंग»",
+   "lesson": "up-math-g1-w17-d06",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «10 12 20 → 12; 1 5 9 → 5; 12 - 5 = ?»",
+   "lesson": "up-math-g1-w17-d06",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w17-d06",
+   "page": 52,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो board figure: small text 'टोकरी में 8 केले थे, फिर मैंने 2 केले लिए, अब कितने केले बचें?' read at small size",
+   "lesson": "up-math-g1-w18-d01",
+   "page": 54,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.63): «7 गेंदें थीं। फिर 3 गेंदें गुम हो गई, अब कितनी गेंदें बचीं? 7 ? 7 गेंदें - 3 गेंदें = 4 गे»",
+   "lesson": "up-math-g1-w18-d01",
+   "page": 54,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w18-d01",
+   "page": 54,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.51): «पहले फिर अभी 2 + 3 = 5 पहले फिर अभी 5 - 3 = 2»",
+   "lesson": "up-math-g1-w18-d02",
+   "page": 55,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 + 3 = 9 9 - 3 = ? +3 6 9 -3»",
+   "lesson": "up-math-g1-w18-d02",
+   "page": 55,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 + 2 = 6 - = 4»",
+   "lesson": "up-math-g1-w18-d02",
+   "page": 55,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w18-d02",
+   "page": 55,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «रिक्त बॉक्स भरिए - + 4 7 - 3»",
+   "lesson": "up-math-g1-w18-d02",
+   "page": 55,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो board figure: second operator in each row printed like '-- 5' / '-- 3' (blank then minus); read as '____ - 5' and '____ - 3'",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 + 3 = 7 9 - 2 = 7 17 8 + 9 19 - 2»",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «18 ____ + ____ = 18 ____ - ____ = 18»",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5 + ____ = 15 = ____ - 5 8 + ____ = 17 = ____ - 3»",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.72): «रिक्त स्थान को सही संख्या से पूरा कीजिए - 9 + ______ = 12 = ______ - 3»",
+   "lesson": "up-math-g1-w18-d03",
+   "page": 56,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w18-d04",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.51): «पहले | फिर | अभी | 2 + 3 = 5 | पहले | फिर | अभी | 5 - 3 = 2»",
+   "lesson": "up-math-g1-w18-d05",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 + 3 = 7 | 9 - 2 = 7 | 17 | 8 + 9 | 19 - 2»",
+   "lesson": "up-math-g1-w18-d05",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w18-d05",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «6 + 3 = 9 | 9 - 3 = ? | +3 | 6 | 9 | -3»",
+   "lesson": "up-math-g1-w18-d06",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w18-d06",
+   "page": 57,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w19-d01",
+   "page": 58,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w19-d02",
+   "page": 59,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "70% से अधिक box: 'झाड़ु' read as printed (short u); small print",
+   "lesson": "up-math-g1-w19-d03",
+   "page": 60,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.75): «कौन-सी वस्तु सबसे हल्की है? | कौन-सी वस्तु सबसे भारी है?»",
+   "lesson": "up-math-g1-w19-d03",
+   "page": 60,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w19-d03",
+   "page": 60,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 first figure caption read as 'अमानक वस्तुओं से लम्बा मापना' (small print, gap after लम्बा); 'टेबल = 36 उँगलियों' read as printed",
+   "lesson": "up-math-g1-w19-d04",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w19-d04",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 first figure caption read as 'अमानक वस्तुओं से लम्बा मापना' (small print, gap after लम्बा); 'टेबल = 36 उँगलियों' read as printed",
+   "lesson": "up-math-g1-w19-d05",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w19-d05",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 first figure caption read as 'अमानक वस्तुओं से लम्बा मापना' (small print, gap after लम्बा); 'टेबल = 36 उँगलियों' read as printed",
+   "lesson": "up-math-g1-w19-d06",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w19-d06",
+   "page": 61,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.23): «=__कटोरी | =__कटोरी | =__कटोरी | =__कटोरी | ←कटोरी»",
+   "lesson": "up-math-g1-w21-d01",
+   "page": 64,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w21-d01",
+   "page": 64,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो question: 'सांख्य' and 'पूछे' copied as printed (small bold print)",
+   "lesson": "up-math-g1-w21-d02",
+   "page": 65,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «21 | 21 | 21 | 2 दहाई यानी 20 | 1 इकाई»",
+   "lesson": "up-math-g1-w21-d02",
+   "page": 65,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w21-d02",
+   "page": 65,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «51 | 51 | 51 | 5 दहाई यानी 50 | 1 इकाई»",
+   "lesson": "up-math-g1-w21-d03",
+   "page": 66,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w21-d03",
+   "page": 66,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w21-d04",
+   "page": 67,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w21-d05",
+   "page": 67,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w21-d06",
+   "page": 67,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.75): «यह एक पैटर्न है; पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।»",
+   "lesson": "up-math-g1-w22-d01",
+   "page": 68,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w22-d01",
+   "page": 68,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «हर समूह को माचिस की तीलियाँ और ब्लॉक्स दें। शिक्षक बोर्ड पर कुछ पैटर्न बनाएँ, जैसे तीली-ती»",
+   "lesson": "up-math-g1-w22-d01",
+   "page": 68,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w22-d02",
+   "page": 69,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.65): «2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 ह»",
+   "lesson": "up-math-g1-w22-d03",
+   "page": 70,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___»",
+   "lesson": "up-math-g1-w22-d03",
+   "page": 70,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5, 10, 15, ___, ___; 2, 6, 10, 15, ___, ___»",
+   "lesson": "up-math-g1-w22-d03",
+   "page": 70,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w22-d03",
+   "page": 70,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w22-d04",
+   "page": 71,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.78): «2 4 6 8 10 यह एक पैटर्न है; 1 3 4 6 9 यह एक पैटर्न नहीं है; दो संख्याओं के बीच का अंतर 2 ह»",
+   "lesson": "up-math-g1-w22-d05",
+   "page": 71,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w22-d05",
+   "page": 71,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1, 3, 5, 7, ___, ___, ___ (+2 +2 +2); 3, 6, 9, 12, ___, ___, ___»",
+   "lesson": "up-math-g1-w22-d06",
+   "page": 71,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w22-d06",
+   "page": 71,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'मैं करूँ' figure: weekday abbreviations in the calendar header and dates too small to read; not transcribed.",
+   "lesson": "up-math-g1-w23-d01",
+   "page": 72,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w23-d01",
+   "page": 72,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'मैं करूँ' calendar figure: month labels are very small; spellings (e.g. सितंबर/अक्टूबर/नवंबर/दिसंबर with anusvara) are best reading.",
+   "lesson": "up-math-g1-w23-d02",
+   "page": 73,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w23-d02",
+   "page": 73,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.42): «3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12»",
+   "lesson": "up-math-g1-w23-d03",
+   "page": 74,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20»",
+   "lesson": "up-math-g1-w23-d03",
+   "page": 74,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.63): «3 के 2 समूह; 4 के 5 समूह; 2 बार 6; 5 बार 3»",
+   "lesson": "up-math-g1-w23-d03",
+   "page": 74,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w23-d03",
+   "page": 74,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.85): «कुल कितने हैं? = ☐ बार ☐ = ☐»",
+   "lesson": "up-math-g1-w23-d03",
+   "page": 74,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w23-d04",
+   "page": 75,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «3 3 3 3; 3 + 3 + 3 + 3; 3 के 4 समूह; 4 बार 3; 3 + 3 + 3 + 3 = 12; 1 - 9 तक की संख्याओं का »",
+   "lesson": "up-math-g1-w23-d05",
+   "page": 75,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w23-d05",
+   "page": 75,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.68): «5 के 4 समूह या 4 बार 5; 5 5 5 5; 5 + 5 + 5 + 5 = 20»",
+   "lesson": "up-math-g1-w23-d06",
+   "page": 75,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w23-d06",
+   "page": 75,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: the bullet 'समझाएँ, संख्याओं के जोड़ की तरह नोट व' at the bottom of the middle column appears to continue at the top of the right column ('सिक्कों के मान के जोड़ से कुल राशि मिलती है। ...'); joined as one bullet.",
+   "lesson": "up-math-g1-w24-d01",
+   "page": 77,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: '₹13 का नोट' is printed as such (no ₹13 note exists; likely misprint for ₹10) — copied as printed.",
+   "lesson": "up-math-g1-w24-d01",
+   "page": 77,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «₹14»",
+   "lesson": "up-math-g1-w24-d01",
+   "page": 77,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.2): «₹10 रुपये ₹5 रुपये = ? | ₹5 रुपये ₹5 रुपये ₹1 रुपये ₹1 रुपये = ?»",
+   "lesson": "up-math-g1-w24-d01",
+   "page": 77,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w24-d01",
+   "page": 77,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Intro: 'पाठ्यपुस्तक : -' prints a dash after the colon before 'पाठ-13'; kept as printed.",
+   "lesson": "up-math-g1-w24-d02",
+   "page": 78,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: 'हमूह' printed (likely misprint of समूह); copied as printed.",
+   "lesson": "up-math-g1-w24-d02",
+   "page": 78,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w24-d02",
+   "page": 78,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w24-d03",
+   "page": 79,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w24-d04",
+   "page": 80,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w24-d05",
+   "page": 80,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «₹14»",
+   "lesson": "up-math-g1-w24-d06",
+   "page": 80,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह»",
+   "lesson": "up-math-g1-w24-d06",
+   "page": 80,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: middle column starts with a bullet dot before 'वस्तुओं में क्या अंतर है?' but the text continues the left-column bullet ending '...कि दोनों'; joined as one bullet.",
+   "lesson": "up-math-g1-w25-d01",
+   "page": 81,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Intro: 'पाठ्यपुस्तक : -' prints a dash after the colon before 'पाठ-2'; kept as printed.",
+   "lesson": "up-math-g1-w25-d01",
+   "page": 81,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Intro: 'पाठ्यपुस्तक : -' prints a dash after the colon before 'पाठ-2'; kept as printed.",
+   "lesson": "up-math-g1-w25-d02",
+   "page": 82,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «शंकु | घुमावदार सतह = 1, कोना = 1, किनारा = 1 | कोना, घुमावदार सतह, समतल सतह»",
+   "lesson": "up-math-g1-w25-d02",
+   "page": 82,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w25-d02",
+   "page": 82,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: poem line breaks — first poem text item spans two printed lines ('चंदा मामा चंदा मामा, कभी ना पहनो' / 'तुम पजामा ?'); joined.",
+   "lesson": "up-math-g1-w25-d03",
+   "page": 83,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «गणित खेल»",
+   "lesson": "up-math-g1-w25-d03",
+   "page": 83,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 figure captions differ slightly from the day-1/2 objectives (e.g. 'कोनो', 'पहचानना'); copied as printed in the captions.",
+   "lesson": "up-math-g1-w25-d04",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 4: exercises cite कक्षा 2 ‘आनंदमय गणित’ pages 19-22 in a Class 1 guide; copied as printed.",
+   "lesson": "up-math-g1-w25-d04",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 figure captions differ slightly from the day-1/2 objectives (e.g. 'कोनो', 'पहचानना'); copied as printed in the captions.",
+   "lesson": "up-math-g1-w25-d05",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 4: exercises cite कक्षा 2 ‘आनंदमय गणित’ pages 19-22 in a Class 1 guide; copied as printed.",
+   "lesson": "up-math-g1-w25-d05",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 5 figure captions differ slightly from the day-1/2 objectives (e.g. 'कोनो', 'पहचानना'); copied as printed in the captions.",
+   "lesson": "up-math-g1-w25-d06",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Day 4: exercises cite कक्षा 2 ‘आनंदमय गणित’ pages 19-22 in a Class 1 guide; copied as printed.",
+   "lesson": "up-math-g1-w25-d06",
+   "page": 84,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 13–13 (assessment/review weeks?)",
+   "lesson": "up-math-g1-w14-d01",
+   "page": 36,
+   "doc": "up-math-g1"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 20–20 (assessment/review weeks?)",
+   "lesson": "up-math-g1-w21-d01",
+   "page": 64,
+   "doc": "up-math-g1"
+  }
+ ]
+}

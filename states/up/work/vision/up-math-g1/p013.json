@@ -1,0 +1,39 @@
+{
+  "pdf_page": 13,
+  "printed_page": "11",
+  "page_kind": "plan",
+  "header": "दिवस 5 (समेकन और आकलन)",
+  "units": [],
+  "shared": [
+    {
+      "number": null,
+      "heading": "दिवस 5 (समेकन और आकलन)",
+      "minutes": null,
+      "items": [
+        {"type": "figure", "desc": "Four icons joined by arrows, each above a thumbnail of a sample page (consolidation plan, workbook page, procedural flow page, assessment tracker).", "text": "कालांश 1: समेकन शिक्षण योजना (हर सप्ताह में सीखे गए तीनों उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें) → कालांश 2: आकलन (मैंने सीख लिया) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → आकलन ट्रैकर (संदर्शिका)"}
+      ],
+      "sections": []
+    },
+    {
+      "number": null,
+      "heading": "दिवस 6 (रिमीडियल और पुनरावृत्ति)",
+      "minutes": null,
+      "items": [
+        {"type": "figure", "desc": "Three icons joined by arrows, each above a thumbnail of a sample page; arrows from the remedial plan thumbnail point to group labels.", "text": "कालांश 1: रिमीडियल शिक्षण योजना → कालांश 2: पुनरावृत्ति (साप्ताहिक पुनरावृत्ति) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) | समूह A (दिए गए दिवसों की गतिविधि करें।) | समूह B (दिए गए दिवसों के कार्यपत्रक के प्रक्रियात्मक प्रवाह के जैसे प्रश्न बच्चों को अभ्यास के लिए दें।)"}
+      ],
+      "sections": []
+    },
+    {
+      "number": null,
+      "heading": null,
+      "minutes": null,
+      "items": [
+        {"type": "text", "text": "* प्रक्रियात्मक प्रवाह - प्रतिदर्श प्रश्न संदर्शिका में उपलब्ध हैं (पृष्ठ संख्या 92-102)।"},
+        {"type": "text", "text": "* दिवस 5 और 6 में कालांश 3 रिक्त कालांश है जिसका उपयोग आवश्यकता अनुसार करें।"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": ["page_kind: explanatory overview of days 5 and 6 (same kind as p011/p012); classified 'plan' — could be 'other'.", "Text inside the sample-page thumbnails is not legible and was not transcribed."],
+  "notes": "Two big titles on one page (दिवस 5 ..., दिवस 6 ...); header holds the first."
+}

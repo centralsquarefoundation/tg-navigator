@@ -162,6 +162,30 @@ def pages(cfg, g, pack, add):
     return out
 
 
+def reference(cfg, g, pack, add):
+    ref = read_json(work(cfg['id'], 'x').parent.parent / 'reference' / f"{g['id']}.json")
+    if not ref:
+        return None
+    keys = g['profileData']['hierarchy']['keys']
+    agree = disagree = unmapped = 0
+    for les in pack['lessons']:
+        doc = les.get('doc', g['doc'])
+        want = les.get('printed_keys') or les['keys']
+        refs = ref['pages'].get(f"{doc}:{les['pages'][0]}")
+        if not refs:
+            unmapped += 1
+            continue
+        if any(all(_same(r.get(k), want.get(k), False) for k in keys) for r in refs):
+            agree += 1
+        else:
+            disagree += 1
+            seen = '; '.join(', '.join(f'{k}={r.get(k)}' for k in keys) for r in refs)
+            add('error', 'keys-reference', f"{ref.get('source', 'the reference reading')} places page {les['pages'][0]} at "
+                f"[{seen}], the lesson says {', '.join(f'{k}={want.get(k)}' for k in keys)}", les['id'], les['pages'][0], doc)
+    return {'agree': agree, 'disagree': disagree, 'not_in_reference': unmapped}
+
+
 def run(cfg, g, pack, add):
     return {'reread': reread(cfg, g, pack, add), 'textlayer': textlayer(cfg, g, pack, add),
-            'echo': echo(cfg, g, pack, add), 'pages': pages(cfg, g, pack, add)}
+            'echo': echo(cfg, g, pack, add), 'pages': pages(cfg, g, pack, add),
+            'reference': reference(cfg, g, pack, add)}

@@ -1,0 +1,117 @@
+{
+  "pdf_page": 111,
+  "printed_page": "109",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "25", "day": "1"},
+      "keys_evidence": "badge 'सप्ताह 25' / 'दिवस 01' (leading zero dropped)",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : घंटे और आधे घंटे में घड़ी पर समय पढ़ना और लिखना।",
+        "संसाधन : कागज की पर्चियां (घड़ी का चित्र तथा घड़ी में समय), घड़ी।",
+        "नये शब्द : घंटा, मिनट, सुई, साढ़े।",
+        "आवश्यक पूर्व ज्ञान : बुनियादी संख्या ज्ञान एवं मापन।",
+        "सामान्य भूल : घंटे और मिनट की सूई को आपस में बदल कर समय पढ़ना।",
+        "पाठ्यपुस्तक : पाठ 13। समय-समय की बात । पृष्ठ 165-176",
+        "निपुण कोड: M-306"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "teacher talking to three children, one with an empty speech bubble", "text": ""},
+                {"type": "bullet", "text": "शिक्षक पृष्ठ संख्या 172 पर दिखाए गए चित्र के अनुसार बातचीत करें-"},
+                {"type": "bullet", "text": "आप सुबह कितने बजे जागते हो ?"},
+                {"type": "bullet", "text": "आपका विद्यालय कितने बजे का है ?"},
+                {"type": "bullet", "text": "आप कितने बजे पढ़ते हो ?"},
+                {"type": "bullet", "text": "आप कितने बजे सोते हो ?"},
+                {"type": "bullet", "text": "घड़ी पर संख्याओं और निशानों का क्या मतलब है ?"},
+                {"type": "bullet", "text": "शिक्षक बोर्ड पर घड़ी बनाकर अलग-अलग समय को प्रदर्शित करें।"},
+                {"type": "bullet", "text": "घड़ी की घंटे वाली सूई और मिनट वाली सूई के बारे में बच्चों को बताएं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "teacher pointing at a clock on the board showing 7 o'clock, arrow to three children reading books", "text": "11 12 1 2 3 4 5 6 7 8 9 10"},
+                {"type": "bullet", "text": "मैं कक्षा में घड़ी पर 07:00 बजे का समय प्रदर्शित करूंगा।"},
+                {"type": "bullet", "text": "मैं प्रश्न पूछूंगा कि घड़ी की घंटे वाली सूई तथा घड़ी की मिनट वाली सूई कहां पर है ?"},
+                {"type": "bullet", "text": "इसका मतलब हुआ घड़ी में 7 बज रहे हैं।"},
+                {"type": "bullet", "text": "इसके बाद बच्चों को घड़ी पर विभिन्न समय घंटे में पढ़ना बताऊंगा।"},
+                {"type": "bullet", "text": "फिर मैं घड़ी पर 08:30 बजे का समय प्रदर्शित करूंगा।"},
+                {"type": "bullet", "text": "घड़ी की घंटे वाली सूई कहां पर है ?"},
+                {"type": "bullet", "text": "घड़ी की मिनट वाली सूई कहाँ पर है ?"},
+                {"type": "bullet", "text": "मैं बच्चों को उस स्थिति के बारे में भी बताऊंगा, जब दोनों सूइयां एक ही जगह पर होती हैं।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "बच्चों को दो-दो के समूह में बांटें।"},
+                {"type": "bullet", "text": "समूह में एक बच्चे को घड़ी में समय दर्शाने को कहें।"},
+                {"type": "bullet", "text": "दूसरे बच्चे को दर्शाये गए समय को पढ़ने एवं लिखने को कहें।"},
+                {"type": "bullet", "text": "समूह में बच्चों को बारी-बारी से यह काम करने को कहें।"},
+                {"type": "bullet", "text": "यह ध्यान दें कि बच्चे साढ़े शब्द का इस्तेमाल सही से कर पा रहे हों।"},
+                {"type": "bullet", "text": "शिक्षक बच्चों को घंटों तथा मिनटों में होने वाले कामों की सूची बनाकर लिखने को कहें।"},
+                {"type": "bullet", "text": "शिक्षक बच्चों को सूई वाली घड़ी तथा डिजिटल वाली घड़ी का चित्र बनाने को कहें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "green board with times written, teacher pointing", "text": "09:15 बजे 12:45 बजे 02:00 बजे"},
+                {"type": "bullet", "text": "शिक्षक बच्चों को बोर्ड पर लिखकर प्रश्नों का अभ्यास करने को दें।"},
+                {"type": "bullet", "text": "09:15 बजे, 12:45 बजे, 02:00 बजे मिनट तथा घंटे वाली सूई कहां पर होगी ? चित्र बनाकर दिखाएं।"},
+                {"type": "bullet", "text": "एक कहानी को लिखने में 15 मिनट लगते हैं। पाखी ने 08:15 पर लिखना शुरू किया हो तो कहानी लिखना खत्म कब किया होगा ?"},
+                {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 1 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 1 | मेरे जैसा कौन?", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "teacher with three children", "text": ""},
+            {"type": "bullet", "text": "सभी बच्चों को दो समूह में बांटें।"},
+            {"type": "bullet", "text": "कागज की पर्चियाँ बनाएं जिनमें आधी पर्चियों पर घड़ी पर समय प्रदर्शित किया गया हो एवं बाकी पर्चियों पर वह समय लिखा गया हो।"},
+            {"type": "bullet", "text": "प्रत्येक समूह को यह पर्चियां दें और उन्हें दी गई पर्चियों का मिलान करने को कहें।"},
+            {"type": "bullet", "text": "सबसे पहले उत्तर देने वाले समूह को विजेता घोषित करें।"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Badge prints 'दिवस 01'; day key written as '1' (leading zero dropped like week).",
+    "नये शब्द prints 'सुई' while other lines print 'सूई'; copied each as seen."
+  ],
+  "notes": "Bullets in आप करो and गणित खेल continue from the middle column into the right column without a new marker; joined as one item each."
+}

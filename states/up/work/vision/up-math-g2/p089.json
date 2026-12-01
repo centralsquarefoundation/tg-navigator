@@ -1,0 +1,91 @@
+{
+  "pdf_page": 89,
+  "printed_page": "87",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "18", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 18'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 63 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon and 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "18", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 18'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "ten frames showing 27 and 27-15 with decomposition", "text": "27 | 27-15 | 27 - 15 = 27 - 7 - 8 | = 20 - 8 | 8 = 12 | 7 | 50 तक की संख्याओं के घटाव को अलग-अलग रणनीति (Ten frame-50 तक) द्वारा समझना"},
+           {"type": "figure", "desc": "tens/ones tables subtracting ones then tens, with bundles", "text": "38 - 5 = 33 | दहाई इकाई | 3 8 | - 1 5 | 3 | पहले इकाई घटाओ | 2 3 | फिर दहाई घटाओ | 50 तक की संख्याओं (ठोस वस्तु, चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-50 तक) को समझना"},
+           {"type": "figure", "desc": "tens/ones tables for 79 - 54 with bundles crossed out", "text": "दहाई इकाई | 7 9 | - 5 4 | 5 | दहाई इकाई | 7 9 | - 5 4 | 2 5 | 99 तक की संख्याओं (चित्र और प्रतीक के साथ) के घटाव (बिना पुनर्समूहन-99 तक) को समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural fluency", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "18", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 18'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "subtraction cards, an empty ten frame and red and blue counters", "text": "23 - 12 | 28 - 19 | 32 - 22"},
+              {"type": "figure", "desc": "subtraction question cards", "text": "हल करें- | 52 - 12 | 78 - 36 | 65 - 14 | 80 - 50"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "दिवस 5 middle figure caption reads 'बिना पुनर्समूहन-50 तक' while day 2's own objective (p087) says 'पुनर्समूहन 50 तक' — copied as printed on each page.",
+    "दिवस 5 figures: small digits are best reading."
+  ],
+  "notes": "दिवस 6 कालांश 1 has 'समूह A' / 'समूह B' side-by-side sub-blocks, recorded as level-2 sections."
+}

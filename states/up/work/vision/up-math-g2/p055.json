@@ -1,0 +1,92 @@
+{
+  "pdf_page": 55,
+  "printed_page": "53",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "9", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 09'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 23 में दिए गए हैं। शिक्षक ऐसे ही और भी प्रश्न बनाकर बच्चों के साथ अभ्यास करें।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "कार्यपत्रक आइकन और 'प्रक्रियात्मक प्रवाह' पट्टी", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "9", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 09'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "संख्या चार्ट की पंक्ति और स्तंभ, प्रारंभिक ध्वनियों की सूची और 31 का संख्या नाम बनाने का चित्र", "text": "1 10 20 30 40 50 60 70 80 90 100; 2 3 4 5 6 7 8 9; संख्या नाम की प्रारंभिक ध्वनियाँ - एक - इक्क, दो - ब, तीन - त, चार - च, पाँच - प, छरू - छ, सात - स, आठ - अ, नौ - उन/न; 31 3 1 इक्क तीस इकतीस"},
+           {"type": "text", "text": "99 तक की संख्याओं के संख्या नाम को पहचान कर समझना"},
+           {"type": "figure", "desc": "100 का एक सैकड़ा ब्लॉक और नीचे तीन सैकड़ा ब्लॉक", "text": "यह 100 का एक बंडल है।; 300"},
+           {"type": "text", "text": "100-100 के बंडल में 900 तक की संख्याओं (200, 300, 400, 500, 600, 700, 800, 900) की गिनती को समझना"},
+           {"type": "figure", "desc": "संख्या 243 को सैकड़ा ब्लॉक, दहाई पट्टियों और इकाई घनों में दिखाता चित्र", "text": "2 4 3; 2 सैकड़ा = 200; 4 दहाई = 40; 3 इकाई =3"},
+           {"type": "text", "text": "100-999 तक की संख्याओं (चित्र और प्रतीक के साथ) को इकाई, दहाई और सैकड़ा में समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "आकलन प्रवाह चित्र: कार्यपत्रक, आकलन ट्रैकर से समूह A / समूह B, फिर प्रक्रियात्मक प्रवाह", "text": "आकलन : कार्यपत्रक; मैंने सीख लिया; आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "9", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 09'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "बोर्ड पर 86 और 8, 6 से संख्या नाम बनाने का चित्र", "text": "86; 8 6 छ अस्सी छियासी"},
+              {"type": "figure", "desc": "सैकड़ा ब्लॉक, दहाई पट्टी और इकाई घन; 678 का विस्तार", "text": "1 सैकड़ा=100 1 दहाई=10 1 इकाई=1; 678 = 6 सैकड़ा + 7 दहाई + 8 इकाई; 678 = 600 + 70 + 8"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "प्रवाह चित्र: समूह A और समूह B से कार्यपत्रक साप्ताहिक पुनरावृत्ति, फिर प्रक्रियात्मक प्रवाह", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Day 5 कालांश 1 first figure: tiny label read as 'छरू - छ' (font glitch for 'छः'?) - copied as seen"
+  ],
+  "notes": "Day 5 third objective caption prints '100-999 तक' whereas the day-3 page (p054) title prints '101-500 तक'; copied as printed (content, not placement)."
+}

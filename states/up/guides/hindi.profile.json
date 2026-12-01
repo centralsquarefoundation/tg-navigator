@@ -1,0 +1,42 @@
+{
+ "id": "up-hindi",
+ "subject": {"hi": "भाषा (हिन्दी)", "en": "Language (Hindi)"},
+ "hierarchy": {
+  "keys": ["week", "day"],
+  "labels": {
+   "week": {"hi": "सप्ताह", "en": "Week"},
+   "day": {"hi": "दिवस", "en": "Day"}
+  },
+  "group_by": "week",
+  "unit_label": "day"
+ },
+ "layout_notes": [
+  "One teaching unit = one day. A lesson page holds exactly one day.",
+  "Top of a lesson page, in the coloured header band: two yellow tabs 'सप्ताह N' and 'दिवस N'. Key 'week' = the number on the सप्ताह tab, key 'day' = the number on the दिवस tab. The header band colour changes from day to day: it is not a key.",
+  "Body: 2-3 period boxes. Each starts with a coloured bar '<title> … कालांश-1 ⏱ 40 मिनट' (title e.g. 'मौखिक भाषा विकास पर कार्य', 'कार्यपुस्तिका (भाग-1) पर कार्य', 'चित्र-कथा पर कार्य'). That is a level-1 section: number = what follows 'कालांश-' exactly ('1'; for 'कालांश-2 एवं 3' write '2 एवं 3'), heading = the title, minutes = the printed minutes ('40', '80').",
+  "Directly under the period bar: a line after a target icon (the period's aim) and a row of materials with icons (e.g. 'SEL और मौखिक खेल', 'कविता पोस्टर ‘खीरा ककड़ी’' next to a tick-box line 'खेल से संबंधित सामग्री पहले से एकत्र कर लें।'). Put them all in ONE level-2 section placed first: number null, heading null, minutes null; items of type 'text' in reading order (aim first, then each material label and its tick-box line).",
+  "Numbered step bars '1.1 खेल गतिविधि ⏱ 7–10 मिनट' are level-2 sections: number '1.1', heading = the step title, minutes = the printed text ('7–10'). Items: lines starting with '>' are 'bullet'; plain lines are 'text'. Question bubbles (a speech icon with lines starting '•') are 'bullet' items, one per question, in place.",
+  "Reading order inside a period box: the left column top to bottom, then the right column top to bottom. A step can continue from the left column into the right one: keep it as one section.",
+  "A 'क्या आप जानते हैं?' box with a girl illustration goes into 'shared': heading 'क्या आप जानते हैं?', the text as one 'text' item. Ignore the illustration.",
+  "Pages without the सप्ताह/दिवस tabs are not lesson pages: a week plan printed sideways as a table (e.g. week 13, days 1-6 in columns), a periodic assessment page, a weekly overview are page_kind 'plan'. Transcribe them into 'shared': one section with heading = the printed title (or 'सप्ताह N' as printed), and the table as a 'table' item with the rows as printed (read the rotated page with its own text upright).",
+  "Ignore the footer 'कक्षा-N | आधारशिला क्रियान्वयन शिक्षक संदर्शिका (2026-27) | भाषा' but record the printed page number."
+ ],
+ "transcribe_shared_on": ["lesson", "plan", "assessment"],
+ "checks": {
+  "key_pattern": {"week": "^[0-9]+$", "day": "^[1-6]$"},
+  "expect_one_unit_per_lesson_page": true,
+  "sequence": "week-day",
+  "days_per_week": 6
+ },
+ "print_colors": {
+  "source": "Sampled from the page images: Hindi G2 pdf pp19, 23. The header band changes colour from day to day in print, so there is no lesson_band.",
+  "sections": [
+   {"heading": "मौखिक भाषा विकास", "color": "#faa74a", "tint": "#ffefc2"},
+   {"heading": "कार्यपुस्तिका (भाग-1)", "color": "#f48b90", "tint": "#fde6e1"},
+   {"heading": "कार्यपुस्तिका (भाग-2)", "color": "#c7a0cb", "tint": "#f3eaf4"},
+   {"heading": "चित्र-कथा", "color": "#c7a0cb", "tint": "#f3eaf4"},
+   {"heading": "चित्र कथा", "color": "#c7a0cb", "tint": "#f3eaf4"}
+  ],
+  "default_section": {"color": "#d7bddb", "tint": "#f8f2f7"}
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "pdf_page": 46,
+  "printed_page": "44",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "7", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 07'; block 'खोजें और जानें' prints no दिवस, subtitle says 'अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "खोजें और जानें", "minutes": null,
+          "items": [
+            {"type": "text", "text": "अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन ‘खोजें और जानें’ कार्य बच्चों को दें।"},
+            {"type": "text", "text": "आप करो"},
+            {"type": "text", "text": "घर पर करने के लिए"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "7", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 07'; block 'समेकन शिक्षण योजना' with 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "समेकन शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "पूरी कक्षा के साथ: इस सप्ताह में सिखाए गए तीनों उद्देश्यों की सीख सुनिश्चित करें"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन: कार्यपत्रक"},
+                {"type": "text", "text": "मैंने सीख लिया"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "figure", "desc": "flow: assessment tracker branching into two groups, arrow to remedial plan", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें → समूह A (50% से कम) / समूह B (50% से बराबर या ज्यादा) → रिमीडियल शिक्षण योजना"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keys": {"week": "7", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 07'; block 'रिमीडियल शिक्षण योजना' with 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "रिमीडियल शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "सभी बच्चों के साथ काम करें"},
+            {"type": "text", "text": "आकलन के अनुसार, बच्चों को समझने में हो रही कठिनाइयों के निवारण के लिए रिमीडियल योजना सोचें और बनाएँ"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "figure", "desc": "flow: two groups joined by arrows to the weekly revision worksheet", "text": "समूह A / समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "‘खोजें और जानें’ कार्य की समीक्षा करें"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "number": null, "heading": null, "minutes": null,
+      "items": [
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 100 से 200 तक की संख्याओं को संख्या रेखा पर दर्शाने को समझना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: शून्य के साथ एक अंक की संख्या का जोड़ व घटाव करना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: दो अंकीय संख्याओं (वस्तु और चित्र के साथ) के जोड़ (पुनर्समूहन द्वारा) करना।"},
+        {"type": "text", "text": "तीनों शिक्षण उद्देश्य मिलाकर समझ पक्की करने के लिए ‘खोजें और जानें’ कार्य, समेकन और रिमीडियल शिक्षण योजना बनाएँ"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": [],
+  "notes": "Class 3 days 4-6 page for week 7; blank writing lines not transcribed."
+}

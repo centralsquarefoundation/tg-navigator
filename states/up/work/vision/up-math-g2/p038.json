@@ -1,0 +1,91 @@
+{
+  "pdf_page": 38,
+  "printed_page": "36",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "5", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 05'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें: इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 1 से 4 और 6 से 8 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon beside a dark label", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "5", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 05'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "12 coloured blocks counted one by one, then in 2s and 3s", "text": "1 2 3 4 5 6 7 8 9 10 11 12; 2 4 6 8 10 12; 3 6 9 12"},
+           {"type": "text", "text": "बंडल (2, 3, 4, 5 और 10) बनाना और समझाना"},
+           {"type": "figure", "desc": "oranges counted singly in a grid and in groups of 10", "text": "बड़ी संख्या में एक-एक करके गिनना कठिन होता है।; 10-10 के समूहों में गिनना आसान होता है।"},
+           {"type": "text", "text": "10-10 के बंडल में 100 तक की संख्याओं (20, 30, 40, 50, 60, 70, 80, 90, 100) गिनती को समझना"},
+           {"type": "figure", "desc": "4 bundles of matchsticks and 2 loose sticks", "text": "10-10 तीलियों के 4 बंडल = 40 तीलियाँ; 2 खुली तीलियाँ = 2; 4 बंडल और 2 खुली तीलियाँ = 42"},
+           {"type": "text", "text": "स्थानीयमान प्रणाली में शून्य के उपयोग को समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+           {"type": "figure", "desc": "flow diagram", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "5", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 05'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "number card 5 and bundles of 5 matchsticks", "text": "5; 5; 10; 15; 20; 25; 30; 30 तीलियाँ"},
+              {"type": "figure", "desc": "number card 32 and a place-value box with 3 bundles and 2 sticks", "text": "32; 32"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8–10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 5 कालांश 1 has three picture columns, each with a target-icon objective caption; captions written as text items after each figure."
+}

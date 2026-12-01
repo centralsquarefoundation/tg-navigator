@@ -1,0 +1,57 @@
+{
+  "pdf_page": 35,
+  "printed_page": "33",
+  "page_kind": "plan",
+  "header": "सावधिक पुनरावृत्ति",
+  "units": [],
+  "shared": [
+    {
+      "number": null, "heading": "सावधिक पुनरावृत्ति", "minutes": null,
+      "items": [
+        {"type": "text", "text": "सप्ताह 13"},
+        {"type": "figure", "desc": "three icons: pencil with refresh arrow, lesson-plan board, dashed circle", "text": "सावधिक पुनरावृत्ति (कार्यपुस्तिका) रिमीडियल कार्य रिक्त कालांश"},
+        {"type": "text", "text": "शिक्षक आवश्यकता अनुसार बच्चों के साथ रिमीडियल कार्य करें और अवधारणा को स्पष्ट करें।"}
+      ],
+      "sections": [
+        {
+          "number": null, "heading": "9", "minutes": null,
+          "items": [
+            {"type": "bullet", "text": "दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
+            {"type": "bullet", "text": "दायें-बाएं और आगे-पीछे की अवधारणा को समझना"},
+            {"type": "bullet", "text": "वर्गीकरण और क्रम को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "10", "minutes": null,
+          "items": [
+            {"type": "bullet", "text": "एक-एक की संगति को समझना"},
+            {"type": "bullet", "text": "पृष्ठ के प्रकार (वक्र और समतल) को समझना"},
+            {"type": "bullet", "text": "वस्तुओं की भौतिक आकृति, गुणधर्म और पृष्ठों (सरकना, लुढ़कना आदि) को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "11", "minutes": null,
+          "items": [
+            {"type": "bullet", "text": "1 से 9 तक की संख्याओं की मात्रात्मक (ठोस वस्तुओं और चित्रों के साथ) अवधारणा (कविता/कहानी का निर्माण) को समझना"},
+            {"type": "bullet", "text": "1 से 9 तक की संख्या की मात्रा, क्रमांक व दोनों में अन्तर (Cardinality and Ordinality) को समझना"},
+            {"type": "bullet", "text": "1 से 9 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की विभिन्न व्यवस्थाओं (Number conservation) में गिनती को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "12", "minutes": null,
+          "items": [
+            {"type": "bullet", "text": "1 से 9 तक की संख्याओं को लिखना और इनके सीधे व उल्टे क्रम को समझना"},
+            {"type": "bullet", "text": "1 से 9 तक की संख्याओं की तुलनात्मक अवधारणा को समझना"},
+            {"type": "bullet", "text": "शून्य की अवधारणा (मात्रात्मक और प्रतीकात्मक) को समझना"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "uncertain": [],
+  "notes": "Periodic revision page with badge 'सप्ताह 13'. The week circles print only the number (9, 10, 11, 12) without the word सप्ताह; sub-section headings copy the circle text as printed."
+}

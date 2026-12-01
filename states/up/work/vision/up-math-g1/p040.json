@@ -1,0 +1,47 @@
+{
+  "pdf_page": 40,
+  "printed_page": "38",
+  "page_kind": "plan",
+  "header": "सप्ताह 15 से 17",
+  "units": [],
+  "shared": [
+    {
+      "number": null, "heading": "सप्ताह 15 से 17", "minutes": null,
+      "items": [],
+      "sections": [
+        {
+          "number": null, "heading": "सप्ताह 15", "minutes": null,
+          "items": [
+            {"type": "text", "text": "1 व 2 – संख्या ज्ञान और गिनती, 3 – संक्रिया"},
+            {"type": "bullet", "text": "1. 1 से 20 तक की संख्याओं को लिखना और इनके सीधे व उलटे क्रम को समझना"},
+            {"type": "bullet", "text": "2. 10 से 20 तक की संख्याओं (चित्रों और प्रतीकों के साथ) की तुलना को बड़ा और छोटा शब्दों का उपयोग के साथ समझना"},
+            {"type": "bullet", "text": "3. 1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) के जोड़ (Count on) को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "सप्ताह 16", "minutes": null,
+          "items": [
+            {"type": "text", "text": "1, 2 व 3-संक्रिया"},
+            {"type": "bullet", "text": "1. 1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) को मिलाकर जोड़ को समझना"},
+            {"type": "bullet", "text": "2. 1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) के घटाव को समझना"},
+            {"type": "bullet", "text": "3. 1 से 9 तक की संख्याओं का उल्टी गिनती करते हुए घटाव को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "सप्ताह 17", "minutes": null,
+          "items": [
+            {"type": "text", "text": "1, 2 व 3-संक्रिया"},
+            {"type": "bullet", "text": "1. 20 तक के जोड़ (ठोस वस्तुओं और चित्रों के साथ) को समझना"},
+            {"type": "bullet", "text": "2. 20 तक के जोड़ को शाब्दिक प्रश्न के माध्यम से समझना"},
+            {"type": "bullet", "text": "3. 20 तक के घटाव (ठोस वस्तुओं और चित्रों के साथ) को समझना"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "uncertain": [],
+  "notes": "Week-range overview page (no day badge); printed list numbers 1./2./3. kept in bullet text."
+}

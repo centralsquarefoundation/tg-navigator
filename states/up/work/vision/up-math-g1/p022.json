@@ -1,0 +1,91 @@
+{
+  "pdf_page": 22,
+  "printed_page": "20",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "10", "day": "1"},
+      "keys_evidence": "calendar badge 'सप्ताह 10' / 'दिवस 1'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "एक-एक की संगति को समझना",
+        "संसाधन : बोतल, ढक्कन, काली, सफ़ेद, लाल और नीले रंग की पर्चियाँ।",
+        "नए शब्द : एक से एक मिलान।",
+        "आवश्यक पूर्व ज्ञान : अपने परिवेश की वस्तुओं की समझ रखते हैं।",
+        "सामान्य भूल : बच्चे गिनती के क्रम व मात्रा समझ नहीं बता पाते हैं।",
+        "पाठ्यपुस्तक : - पाठ-4। पृष्ठ संख्या 32",
+        "निपुण कोड : M 101.2"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": "गणितीय बातचीत और दक्षता शिक्षण", "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": "गणितीय बातचीत", "minutes": "10", "items": [
+              {"type": "bullet", "text": "चार बच्चों को बुलाएँ और एक बच्चे से तीन पेन को उनके बीच बाँटने को कहें। बच्चों से चर्चा करें कि वह चार बच्चों में पेन कैसे बँटेंगे।"},
+              {"type": "bullet", "text": "चर्चा करें कि क्या सभी बच्चों को एक-एक पेन मिला।"},
+              {"type": "bullet", "text": "अगर किसी को पेन नहीं मिला, तो क्या कारण हो सकता है?"},
+              {"type": "bullet", "text": "कितने और पेन होने पर सभी को एक-एक पेन मिल जाएँगे?"},
+              {"type": "bullet", "text": "इसी प्रक्रिया को अलग-अलग पेन के साथ कई बार दोहराएँ।"}
+            ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7", "items": [
+              {"type": "figure", "desc": "Three bottles matched to three caps; then two bottles matched and one bottle circled without a cap", "text": "एक बोतल बिना ढक्कन रह गई"},
+              {"type": "bullet", "text": "मेज़ पर पानी की 3 बोतलें और 3 ढक्कन रखें।"},
+              {"type": "bullet", "text": "बच्चों को दिखाएँ कि जब हर बोतल को एक ढक्कन मिलता है, तो बोतलें और ढक्कन बराबर होते हैं।"},
+              {"type": "bullet", "text": "समझाएँ कि इसे ही ‘एक से एक मिलान’ कहते हैं।"},
+              {"type": "bullet", "text": "कैसे पता चला कि बोतल और ढक्कन बराबर थे?"},
+              {"type": "bullet", "text": "अब एक ढक्कन हटा दें और फिर मिलान दोहराएँ। बताएँ कि एक बोतल बिना ढक्कन रह गई, इसलिए अब एक से एक मिलान नहीं हो रहा।"},
+              {"type": "bullet", "text": "एक ढक्कन हटते ही एक बोतल बिना ढक्कन के क्यों रह गई?"}
+            ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13", "items": [
+              {"type": "figure", "desc": "Pairs of children holding black and white slips; one child circled with a white slip left unpaired", "text": ""},
+              {"type": "bullet", "text": "सभी बच्चों को दो समूहों में बाँटें।"},
+              {"type": "bullet", "text": "पहले समूह को काली पर्चियाँ और दूसरे समूह को सफ़ेद पर्चियाँ दें।"},
+              {"type": "bullet", "text": "बच्चों को बताएँ कि हर काली पर्ची वाला बच्चा एक सफ़ेद पर्ची वाले बच्चे के साथ जोड़ी बनाएगा।"},
+              {"type": "bullet", "text": "क्या कोई अकेला रह गया है?"},
+              {"type": "bullet", "text": "आपको क्यों लगता है कि कुछ बच्चे छूट गए हैं?"},
+              {"type": "bullet", "text": "कौन-सी पर्ची वाले बच्चों की संख्या अधिक है?"}
+            ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10", "items": [
+              {"type": "figure", "desc": "A teacher beside a board showing three bats matched with two balls", "text": ""},
+              {"type": "bullet", "text": "शिक्षक बोर्ड पर गेंद और बल्ले के चित्र बनाएँ। (कोई एक चित्र कम बनाएँ)"},
+              {"type": "bullet", "text": "सभी बच्चों को एक गेंद में एक बल्ला मिलाने को कहें।"},
+              {"type": "bullet", "text": "क्या गेंद और बल्ले में से कुछ बच गया है? बताओ क्यों?"},
+              {"type": "bullet", "text": "गेंद और बल्ले में कौन ज़्यादा है? बताओ क्यों?"},
+              {"type": "table", "rows": [["क्या 70% छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "रिमीडियल कार्य के लिए बच्चों की पहचान करें।"]]}
+            ], "sections": []}
+          ]
+        },
+        {
+          "number": "2", "heading": "कार्यपत्रक + प्रक्रियात्मक प्रवाह अभ्यास", "minutes": "30+10",
+          "items": [{"type": "text", "text": "आप स्वयं करो"}],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल एवं रिमीडियल कार्य", "minutes": "20+20",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": "गणित खेल", "minutes": "20", "items": [
+              {"type": "bullet", "text": "शिक्षक बच्चों को लाल और नीले रंग की पर्ची दें। (एक बच्चे को एक ही रंग)"},
+              {"type": "bullet", "text": "बच्चों से बोलें कि लाल रंग वालों को एक नीले रंग वाले के साथ बैठना है।"},
+              {"type": "bullet", "text": "जब तक सब नहीं बैठ जाते, खेल चलेगा।"}
+            ], "sections": []},
+            {"number": null, "heading": "70% से कम : रिमीडियल कार्य", "minutes": null, "items": [
+              {"type": "bullet", "text": "इस समूह के बच्चों के साथ आज की गई ‘हम करें’ गतिविधि को पुन: करवाएँ।"},
+              {"type": "bullet", "text": "गतिविधि के दौरान बच्चों को सक्रिय सहयोग दें।"}
+            ], "sections": []},
+            {"number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null, "items": [
+              {"type": "figure", "desc": "Four pencils above four red books joined by dotted lines, with tick boxes", "text": "क्या सभी किताबों के लिए एक-एक पेंसिलें हैं? | हाँ | नहीं"},
+              {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
+            ], "sections": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": ["पाठ्यपुस्तक line printed as 'पाठ्यपुस्तक : -' followed by 'पाठ-4। पृष्ठ संख्या 32'; joined as one line"],
+  "notes": null
+}

@@ -1,0 +1,61 @@
+{
+  "pdf_page": 62,
+  "printed_page": "60",
+  "page_kind": "plan",
+  "header": "सावधिक पुनरावृत्ति",
+  "units": [],
+  "shared": [
+    {"number": null, "heading": "सावधिक पुनरावृत्ति", "minutes": null,
+     "items": [
+       {"type": "text", "text": "सप्ताह 20"},
+       {"type": "figure", "desc": "three icons: revision pencil, lesson plan, empty dashed circle", "text": "सावधिक पुनरावृत्ति (कार्यपुस्तिका) | रिमीडियल कार्य | रिक्त कालांश"},
+       {"type": "text", "text": "शिक्षक आवश्यकता अनुसार बच्चों के साथ रिमीडियल कार्य करें और अवधारणा को स्पष्ट करें।"}
+     ],
+     "sections": [
+       {"number": null, "heading": "14", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "10 के समूह में गिनती (टेन फ्रेम) को समझना।"},
+          {"type": "bullet", "text": "1-20 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की गिनती (कविता/कहानी का निर्माण) को समझना।"},
+          {"type": "bullet", "text": "1 से 20 तक के संख्याओं की गिनती को गिनने के सिद्धान्त (Order irrelevency and abstraction) के साथ समझना।"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "15", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "1 से 20 तक की संख्याओं को लिखना और इनके सीधे व उलटे क्रम को समझना।"},
+          {"type": "bullet", "text": "10 से 20 तक की संख्याओं (चित्रों और प्रतीकों के साथ) की तुलना को बड़ा और छोटा शब्दों का उपयोग के साथ समझना।"},
+          {"type": "bullet", "text": "1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) के जोड़ (Count on) को समझना।"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "16", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) को मिलाकर जोड़ को समझना।"},
+          {"type": "bullet", "text": "1 से 9 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) के घटाव को समझना।"},
+          {"type": "bullet", "text": "1 से 9 तक की संख्याओं का उलटी गिनती करते हुए घटाव को समझना।"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "17", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "20 तक के जोड़ (ठोस वस्तुओं और चित्रों के साथ) को समझना।"},
+          {"type": "bullet", "text": "20 तक के जोड़ को शाब्दिक प्रश्न के माध्यम से समझना।"},
+          {"type": "bullet", "text": "20 तक के घटाव (ठोस वस्तुओं और चित्रों के साथ) को समझना।"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "18", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "20 तक के घटाव को शाब्दिक प्रश्न के माध्यम से समझना।"},
+          {"type": "bullet", "text": "जोड़ (योगफल 20 तक) और घटाव (दो अंक की संख्या से 1 एक अंक की संख्या) के सम्बन्ध (20 तक की संख्याओं के साथ) को समझना।"},
+          {"type": "bullet", "text": "20 तक जोड़ और घटाव (दोनों पक्षों में मात्राओं को बराबर करते हुए) को समझना।"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "19", "minutes": null,
+        "items": [
+          {"type": "bullet", "text": "गैर मानक-गैर समान इकाइयों (उँगली, बित्ता, आदि) का उपयोग कर लम्बाई/दूरी के मापन को समझना।"},
+          {"type": "bullet", "text": "गैर मानक-गैर समान इकाइयों (बाहु, कदम, आदि) का उपयोग कर मापन को समझना।"},
+          {"type": "bullet", "text": "हल्का-भारी, सबसे हल्का और सबसे भारी को तुलना करते हुए समझना।"}
+        ],
+        "sections": []}
+     ]}
+  ],
+  "uncertain": [],
+  "notes": "Periodic revision page with badge 'सप्ताह 20'. Week circles print only the number (14-19), not 'सप्ताह N'; sub-section headings copy the printed number only."
+}

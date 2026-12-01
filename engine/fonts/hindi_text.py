@@ -30,10 +30,18 @@ PERCENT = ''  # placeholder: Kruti maps '%' to visarga, so a real percent sig
 DINGBATS = str.maketrans({'3': '✓', '4': '✔', '7': '✗', '8': '✘'})   # workbook tick/cross marks
 
 
+# Fonts that use another family's encoding under a different name (measured, not assumed:
+# AAText decoded with the Kruti table matched the vision reading on UP Math 2026-27 pages).
+ALIASES = {'AAText': 'Kruti'}
+
+
 def family(font):
     for name in ('SuperHindi', 'BHARTIYA', 'Chanakya', 'Kruti'):
         if name.lower() in font.lower():
             return name
+    for name, fam in ALIASES.items():
+        if name.lower() in font.lower():
+            return fam
     return None
 
 

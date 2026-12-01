@@ -3,7 +3,7 @@
   python engine/deploy_pages.py [--remote origin] [--dry-run]
 
 Layout on the branch:  /<state>/...  (each build/<state>/site/)  and  /index.html  listing the states
-(it opens the only state directly when there is just one). The branch is rebuilt as a single fresh
+(it opens the state the phone used last, or the only state) and /states.json (the app's state picker). The branch is rebuilt as a single fresh
 commit and force-pushed, so old page images do not pile up in git history.
 Refuses to run if a state's build has guides blocked by verify errors.
 """
@@ -52,13 +52,19 @@ def main():
     OUT.mkdir(parents=True)
     for name, site, _ in states:
         shutil.copytree(site, OUT / name)
+    # the app's state picker reads this list (../states.json) — only states actually deployed
+    (OUT / 'states.json').write_text(json.dumps([{'id': n, 'label': c['label']} for n, _, c in states], ensure_ascii=False),
+                                     encoding='utf-8')
     links = ''.join(f"<li><a href='{n}/'>{html.escape(c['label'].get('hi', n))} · {html.escape(c['label'].get('en', n))}</a></li>"
                     for n, _, c in states)
-    jump = f"<meta http-equiv='refresh' content='0; url={states[0][0]}/'>" if len(states) == 1 else ''
+    ids = json.dumps([n for n, _, _ in states])
+    # open the state this phone used last (the app remembers it), else the only state, else the list
+    jump = (f"<script>try{{var s=localStorage.getItem('tg:lastState'),ok={ids};"
+            f"if(ok.indexOf(s)<0&&ok.length===1)s=ok[0];if(ok.indexOf(s)>=0)location.replace(s+'/'+location.search+location.hash)}}catch(e){{}}</script>")
     (OUT / 'index.html').write_text(
         "<!doctype html><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
         f"<title>Teacher Guide Navigator</title>{jump}<body style='font-family:sans-serif;padding:16px'>"
-        f"<h1>Teacher Guide Navigator</h1><ul>{links}</ul></body>", encoding='utf-8')
+        f"<h1>राज्य चुनें · Choose a state</h1><ul>{links}</ul></body>", encoding='utf-8')
     (OUT / '.nojekyll').write_text('', encoding='utf-8')   # serve files as-is (no Jekyll processing)
     git('init', '-q', '-b', 'gh-pages')
     for key in ('user.name', 'user.email'):     # same identity as the main repo

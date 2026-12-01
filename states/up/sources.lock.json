@@ -1,0 +1,32 @@
+{
+ "up-math-g1": {
+  "file": "up-math-guide-g1-167f09e3bf58.pdf",
+  "pages": 112,
+  "sha256": "167f09e3bf58809a6f69ed9275abf354b2a76857f653b462654a4a23f4e3b583"
+ },
+ "up-math-g2": {
+  "file": "up-math-guide-g2-9b3436f6e0f7.pdf",
+  "pages": 144,
+  "sha256": "9b3436f6e0f718c63d5472ae61ad99fea8f85e0b8247592601b86969c167e356"
+ },
+ "up-math-g3": {
+  "file": "up-math-guide-g3-186da9c8f52a.pdf",
+  "pages": 144,
+  "sha256": "186da9c8f52a317e4152560dbbfecf007d5e4fcef51a7f9cd93bb96741392e2b"
+ },
+ "up-hindi-g1": {
+  "file": "up-hindi-guide-g1-00970fd3c1e8.pdf",
+  "pages": 152,
+  "sha256": "00970fd3c1e84d714cad732f26c8c2aa42863c494b12595ac7dd25d9097f8b37"
+ },
+ "up-hindi-g2": {
+  "file": "up-hindi-guide-g2-d86262b7a94c.pdf",
+  "pages": 200,
+  "sha256": "d86262b7a94c50a662055e1777eae2b7c3d31ea039d8cd2bb8d3c4d2e2a22ad8"
+ },
+ "up-hindi-g3": {
+  "file": "up-hindi-guide-g3-ab99c837f781.pdf",
+  "pages": 200,
+  "sha256": "ab99c837f7813b14fbb31abbb3b68d11aa3d63a868556b9ca8edfd30bcd98114"
+ }
+}

@@ -1,0 +1,116 @@
+{
+  "pdf_page": 69,
+  "printed_page": "67",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "14", "day": "1"},
+      "keys_evidence": "calendar badge 'सप्ताह 14' / 'दिवस 01'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : 2 से 10 तक की संख्याओं का पहाड़ा बनाना।",
+        "संसाधन : झाड़ू की सींकें, गुणा का पोस्टर, गुणा के बोर्ड।",
+        "नये शब्द : पहाड़ा।",
+        "आवश्यक पूर्व ज्ञान : गुणा की समझ।",
+        "सामान्य भूल : गुणन तथ्य लिखने में गलती करना।",
+        "पाठ्यपुस्तक : पाठ 7। रक्षाबंधन। पृष्ठ 82-106",
+        "निपुण कोड: M-303.1"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Teacher pointing towards three children; an empty speech bubble.", "text": ""},
+                {"type": "bullet", "text": "शिक्षक ‘गुणा का पोस्टर’ दिखाकर बच्चों से बातचीत करें। पहली पंक्ति में दिख रहे आमों की संख्या कितनी है ?"},
+                {"type": "bullet", "text": "शिक्षक बच्चों को बताएं कि एक बार दो होता है दो।"},
+                {"type": "bullet", "text": "अगली पंक्ति में आमों की संख्या बताने के बाद कहें दो बार दो होते हैं चार।"},
+                {"type": "bullet", "text": "दो बार तीन कितने होते हैं ?"},
+                {"type": "bullet", "text": "2 के पहाड़े पर बातचीत करें।"},
+                {"type": "bullet", "text": "बच्चों को गुणा शब्द का उपयोग करके भी प्रश्न पूछें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "Teacher at a board showing crossed sticks (2 vertical, 4 horizontal) and two number sentences; arrow down to three children reading books.", "text": "2 बार 4 = 8\n2x4 = 8"},
+                {"type": "bullet", "text": "मैं पाठ्यपुस्तक के पाठ 7 पृष्ठ संख्या 95 पर दी गई गतिविधि से बच्चों के साथ 3 का पहाड़ा बनाऊंगा।"},
+                {"type": "bullet", "text": "जमीन पर एक घुमावदार संख्या ट्रैक बनाऊँगा जिसपर 0 से संख्या लिखूंगा।"},
+                {"type": "bullet", "text": "एक बच्चे को आगे बुलाकर 3 की छलांग लगाने को कहूगा।"},
+                {"type": "bullet", "text": "बोर्ड पर पाठ्यपुस्तक में दी गई तालिका बनाऊंगा।"},
+                {"type": "bullet", "text": "9 के बाद अगली छलांग में बच्चा कौन-सी संख्या पर होगा ?"},
+                {"type": "bullet", "text": "बच्चों के साथ पाठ्यपुस्तक के पाठ 7 पृष्ठ संख्या 95 पर दिए गए प्रश्नों को हल करने के लिए कहें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "बच्चों को 4-4 के समूह में बांटें और पाठ्यपुस्तक के पाठ 6, पृष्ठ संख्या 98 पर दिए गए पहाड़ा बनाने के तरीके पर बात करें।"},
+                {"type": "bullet", "text": "बच्चों को समूह में 10-10 सींकें दें।"},
+                {"type": "bullet", "text": "बच्चों को सींकों की सहायता से 2 का पहाड़ा दर्शाने को कहें और अवश्यकता अनुसार उनकी सहायता करें।"},
+                {"type": "bullet", "text": "बच्चे अपनी कॉपी पर भी इस प्रक्रिया से पहाड़ा बना सकते हैं।"},
+                {"type": "bullet", "text": "शिक्षक इस प्रकार से 2 से 10 तक की संख्या का पहाड़ा बनाने को दे सकते हैं।"},
+                {"type": "bullet", "text": "7 गुणा 2 कितना होगा ?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Green board with two blank multiplication sentences, a teacher pointing at it.", "text": "___ x ___ =12\n___ x ___ =12"},
+                {"type": "bullet", "text": "शिक्षक छात्रों को 7, 8, 9 और 10 का पहाड़ा किसी भी एक तरीके से बनाने को कहें।"},
+                {"type": "bullet", "text": "पाठ्यपुस्तक के पाठ 7 पृष्ठ संख्या 96, 97 में दिए गए प्रश्न बच्चों को हल करने को दें।"},
+                {"type": "bullet", "text": "12 किन-किन अंकों के गुणा से प्राप्त कर सकते हैं ?"},
+                {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 1 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 1 | संख्याओं के साथ लुका-छिपी", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three cheerful children.", "text": ""},
+            {"type": "bullet", "text": "सभी बच्चों को दो-दो के समूह में बांटें।"},
+            {"type": "bullet", "text": "प्रत्येक समूह में ‘गुणा’ के लिए बोर्ड’ दें।"},
+            {"type": "bullet", "text": "शिक्षक बच्चों को इस बोर्ड के बारे में समझाएं कि इसमें किस तरह से संख्याएं लिखी गई हैं।"},
+            {"type": "bullet", "text": "समूह में एक बच्चा बोर्ड पर कोई भी संख्या छुपाएगा।"},
+            {"type": "bullet", "text": "दूसरे बच्चे को वह संख्या बतानी होगी।"},
+            {"type": "bullet", "text": "सही संख्या बताने पर 1 अंक दिए जाएंगे।"},
+            {"type": "bullet", "text": "सबसे अधिक अंक पाने वाले बच्चे को विजेता घोषित करें।"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "मैं करूँ third bullet: 'कहूगा' appears printed without anusvara; copied as seen.",
+    "हम करें first bullet prints 'पाठ 6' (other references say पाठ 7); copied as printed.",
+    "गणित खेल second bullet: quote marks printed as ‘गुणा’ के लिए बोर्ड’ (unbalanced); copied as printed."
+  ],
+  "notes": "Period 1 has a 'गणितीय बातचीत:' band (10 मिनट) before the दक्षता शिक्षण cells; written as a level-2 section."
+}

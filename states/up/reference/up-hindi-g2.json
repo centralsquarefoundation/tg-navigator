@@ -1,0 +1,833 @@
+{
+"source": "the UP teacher-guide-navigator content release 1.3.4 (commit 5b2cb43, its own reading of these PDFs)",
+"pages": {
+"up-hindi-g2:19": [
+{
+"week": "1",
+"day": "1"
+}
+],
+"up-hindi-g2:20": [
+{
+"week": "1",
+"day": "2"
+}
+],
+"up-hindi-g2:21": [
+{
+"week": "1",
+"day": "3"
+}
+],
+"up-hindi-g2:22": [
+{
+"week": "1",
+"day": "4"
+}
+],
+"up-hindi-g2:23": [
+{
+"week": "1",
+"day": "5"
+}
+],
+"up-hindi-g2:24": [
+{
+"week": "1",
+"day": "6"
+}
+],
+"up-hindi-g2:25": [
+{
+"week": "2",
+"day": "1"
+}
+],
+"up-hindi-g2:26": [
+{
+"week": "2",
+"day": "2"
+}
+],
+"up-hindi-g2:27": [
+{
+"week": "2",
+"day": "3"
+}
+],
+"up-hindi-g2:28": [
+{
+"week": "2",
+"day": "4"
+}
+],
+"up-hindi-g2:29": [
+{
+"week": "2",
+"day": "5"
+}
+],
+"up-hindi-g2:30": [
+{
+"week": "2",
+"day": "6"
+}
+],
+"up-hindi-g2:31": [
+{
+"week": "3",
+"day": "1"
+}
+],
+"up-hindi-g2:32": [
+{
+"week": "3",
+"day": "2"
+}
+],
+"up-hindi-g2:33": [
+{
+"week": "3",
+"day": "3"
+}
+],
+"up-hindi-g2:34": [
+{
+"week": "3",
+"day": "4"
+}
+],
+"up-hindi-g2:35": [
+{
+"week": "3",
+"day": "5"
+}
+],
+"up-hindi-g2:36": [
+{
+"week": "3",
+"day": "6"
+}
+],
+"up-hindi-g2:37": [
+{
+"week": "4",
+"day": "1"
+}
+],
+"up-hindi-g2:38": [
+{
+"week": "4",
+"day": "2"
+}
+],
+"up-hindi-g2:39": [
+{
+"week": "4",
+"day": "3"
+}
+],
+"up-hindi-g2:40": [
+{
+"week": "4",
+"day": "4"
+}
+],
+"up-hindi-g2:41": [
+{
+"week": "4",
+"day": "5"
+}
+],
+"up-hindi-g2:42": [
+{
+"week": "4",
+"day": "6"
+}
+],
+"up-hindi-g2:43": [
+{
+"week": "5",
+"day": "1"
+}
+],
+"up-hindi-g2:44": [
+{
+"week": "5",
+"day": "2"
+}
+],
+"up-hindi-g2:45": [
+{
+"week": "5",
+"day": "3"
+}
+],
+"up-hindi-g2:46": [
+{
+"week": "5",
+"day": "4"
+}
+],
+"up-hindi-g2:47": [
+{
+"week": "5",
+"day": "5"
+}
+],
+"up-hindi-g2:48": [
+{
+"week": "5",
+"day": "6"
+}
+],
+"up-hindi-g2:49": [
+{
+"week": "6",
+"day": "1"
+}
+],
+"up-hindi-g2:50": [
+{
+"week": "6",
+"day": "2"
+}
+],
+"up-hindi-g2:51": [
+{
+"week": "6",
+"day": "3"
+}
+],
+"up-hindi-g2:52": [
+{
+"week": "6",
+"day": "4"
+}
+],
+"up-hindi-g2:53": [
+{
+"week": "6",
+"day": "5"
+}
+],
+"up-hindi-g2:54": [
+{
+"week": "6",
+"day": "6"
+}
+],
+"up-hindi-g2:55": [
+{
+"week": "7",
+"day": "1"
+}
+],
+"up-hindi-g2:56": [
+{
+"week": "7",
+"day": "2"
+}
+],
+"up-hindi-g2:57": [
+{
+"week": "7",
+"day": "3"
+}
+],
+"up-hindi-g2:58": [
+{
+"week": "7",
+"day": "4"
+}
+],
+"up-hindi-g2:59": [
+{
+"week": "7",
+"day": "5"
+}
+],
+"up-hindi-g2:60": [
+{
+"week": "7",
+"day": "6"
+}
+],
+"up-hindi-g2:61": [
+{
+"week": "8",
+"day": "1"
+}
+],
+"up-hindi-g2:62": [
+{
+"week": "8",
+"day": "2"
+}
+],
+"up-hindi-g2:63": [
+{
+"week": "8",
+"day": "3"
+}
+],
+"up-hindi-g2:64": [
+{
+"week": "8",
+"day": "4"
+}
+],
+"up-hindi-g2:65": [
+{
+"week": "8",
+"day": "5"
+}
+],
+"up-hindi-g2:66": [
+{
+"week": "8",
+"day": "6"
+}
+],
+"up-hindi-g2:67": [
+{
+"week": "9",
+"day": "1"
+}
+],
+"up-hindi-g2:68": [
+{
+"week": "9",
+"day": "2"
+}
+],
+"up-hindi-g2:69": [
+{
+"week": "9",
+"day": "3"
+}
+],
+"up-hindi-g2:70": [
+{
+"week": "9",
+"day": "4"
+}
+],
+"up-hindi-g2:71": [
+{
+"week": "9",
+"day": "5"
+}
+],
+"up-hindi-g2:72": [
+{
+"week": "9",
+"day": "6"
+}
+],
+"up-hindi-g2:73": [
+{
+"week": "10",
+"day": "1"
+}
+],
+"up-hindi-g2:74": [
+{
+"week": "10",
+"day": "2"
+}
+],
+"up-hindi-g2:75": [
+{
+"week": "10",
+"day": "3"
+}
+],
+"up-hindi-g2:76": [
+{
+"week": "10",
+"day": "4"
+}
+],
+"up-hindi-g2:77": [
+{
+"week": "10",
+"day": "5"
+}
+],
+"up-hindi-g2:78": [
+{
+"week": "10",
+"day": "6"
+}
+],
+"up-hindi-g2:79": [
+{
+"week": "11",
+"day": "1"
+}
+],
+"up-hindi-g2:80": [
+{
+"week": "11",
+"day": "2"
+}
+],
+"up-hindi-g2:81": [
+{
+"week": "11",
+"day": "3"
+}
+],
+"up-hindi-g2:82": [
+{
+"week": "11",
+"day": "4"
+}
+],
+"up-hindi-g2:83": [
+{
+"week": "11",
+"day": "5"
+}
+],
+"up-hindi-g2:84": [
+{
+"week": "11",
+"day": "6"
+}
+],
+"up-hindi-g2:85": [
+{
+"week": "12",
+"day": "1"
+}
+],
+"up-hindi-g2:86": [
+{
+"week": "12",
+"day": "2"
+}
+],
+"up-hindi-g2:87": [
+{
+"week": "12",
+"day": "3"
+}
+],
+"up-hindi-g2:88": [
+{
+"week": "12",
+"day": "4"
+}
+],
+"up-hindi-g2:89": [
+{
+"week": "12",
+"day": "5"
+}
+],
+"up-hindi-g2:90": [
+{
+"week": "12",
+"day": "6"
+}
+],
+"up-hindi-g2:92": [
+{
+"week": "14",
+"day": "1"
+}
+],
+"up-hindi-g2:93": [
+{
+"week": "14",
+"day": "2"
+}
+],
+"up-hindi-g2:94": [
+{
+"week": "14",
+"day": "3"
+}
+],
+"up-hindi-g2:95": [
+{
+"week": "14",
+"day": "4"
+}
+],
+"up-hindi-g2:96": [
+{
+"week": "14",
+"day": "5"
+}
+],
+"up-hindi-g2:97": [
+{
+"week": "14",
+"day": "6"
+}
+],
+"up-hindi-g2:98": [
+{
+"week": "15",
+"day": "1"
+}
+],
+"up-hindi-g2:99": [
+{
+"week": "15",
+"day": "2"
+}
+],
+"up-hindi-g2:100": [
+{
+"week": "15",
+"day": "3"
+}
+],
+"up-hindi-g2:101": [
+{
+"week": "15",
+"day": "4"
+}
+],
+"up-hindi-g2:102": [
+{
+"week": "15",
+"day": "5"
+}
+],
+"up-hindi-g2:103": [
+{
+"week": "15",
+"day": "6"
+}
+],
+"up-hindi-g2:104": [
+{
+"week": "16",
+"day": "1"
+}
+],
+"up-hindi-g2:105": [
+{
+"week": "16",
+"day": "2"
+}
+],
+"up-hindi-g2:106": [
+{
+"week": "16",
+"day": "3"
+}
+],
+"up-hindi-g2:107": [
+{
+"week": "16",
+"day": "4"
+}
+],
+"up-hindi-g2:108": [
+{
+"week": "16",
+"day": "5"
+}
+],
+"up-hindi-g2:109": [
+{
+"week": "16",
+"day": "6"
+}
+],
+"up-hindi-g2:110": [
+{
+"week": "17",
+"day": "1"
+}
+],
+"up-hindi-g2:111": [
+{
+"week": "17",
+"day": "2"
+}
+],
+"up-hindi-g2:112": [
+{
+"week": "17",
+"day": "3"
+}
+],
+"up-hindi-g2:113": [
+{
+"week": "17",
+"day": "4"
+}
+],
+"up-hindi-g2:114": [
+{
+"week": "17",
+"day": "5"
+}
+],
+"up-hindi-g2:115": [
+{
+"week": "17",
+"day": "6"
+}
+],
+"up-hindi-g2:116": [
+{
+"week": "18",
+"day": "1"
+}
+],
+"up-hindi-g2:117": [
+{
+"week": "18",
+"day": "2"
+}
+],
+"up-hindi-g2:118": [
+{
+"week": "18",
+"day": "3"
+}
+],
+"up-hindi-g2:119": [
+{
+"week": "18",
+"day": "4"
+}
+],
+"up-hindi-g2:120": [
+{
+"week": "18",
+"day": "5"
+}
+],
+"up-hindi-g2:121": [
+{
+"week": "18",
+"day": "6"
+}
+],
+"up-hindi-g2:122": [
+{
+"week": "19",
+"day": "1"
+}
+],
+"up-hindi-g2:123": [
+{
+"week": "19",
+"day": "2"
+}
+],
+"up-hindi-g2:124": [
+{
+"week": "19",
+"day": "3"
+}
+],
+"up-hindi-g2:125": [
+{
+"week": "19",
+"day": "4"
+}
+],
+"up-hindi-g2:126": [
+{
+"week": "19",
+"day": "5"
+}
+],
+"up-hindi-g2:127": [
+{
+"week": "19",
+"day": "6"
+}
+],
+"up-hindi-g2:129": [
+{
+"week": "21",
+"day": "1"
+}
+],
+"up-hindi-g2:130": [
+{
+"week": "21",
+"day": "2"
+}
+],
+"up-hindi-g2:131": [
+{
+"week": "21",
+"day": "3"
+}
+],
+"up-hindi-g2:132": [
+{
+"week": "21",
+"day": "4"
+}
+],
+"up-hindi-g2:133": [
+{
+"week": "21",
+"day": "5"
+}
+],
+"up-hindi-g2:134": [
+{
+"week": "21",
+"day": "6"
+}
+],
+"up-hindi-g2:135": [
+{
+"week": "22",
+"day": "1"
+}
+],
+"up-hindi-g2:136": [
+{
+"week": "22",
+"day": "2"
+}
+],
+"up-hindi-g2:137": [
+{
+"week": "22",
+"day": "3"
+}
+],
+"up-hindi-g2:138": [
+{
+"week": "22",
+"day": "4"
+}
+],
+"up-hindi-g2:139": [
+{
+"week": "22",
+"day": "5"
+}
+],
+"up-hindi-g2:140": [
+{
+"week": "22",
+"day": "6"
+}
+],
+"up-hindi-g2:141": [
+{
+"week": "23",
+"day": "1"
+}
+],
+"up-hindi-g2:142": [
+{
+"week": "23",
+"day": "2"
+}
+],
+"up-hindi-g2:143": [
+{
+"week": "23",
+"day": "3"
+}
+],
+"up-hindi-g2:144": [
+{
+"week": "23",
+"day": "4"
+}
+],
+"up-hindi-g2:145": [
+{
+"week": "23",
+"day": "5"
+}
+],
+"up-hindi-g2:146": [
+{
+"week": "23",
+"day": "6"
+}
+],
+"up-hindi-g2:147": [
+{
+"week": "24",
+"day": "1"
+}
+],
+"up-hindi-g2:148": [
+{
+"week": "24",
+"day": "2"
+}
+],
+"up-hindi-g2:149": [
+{
+"week": "24",
+"day": "3"
+}
+],
+"up-hindi-g2:150": [
+{
+"week": "24",
+"day": "4"
+}
+],
+"up-hindi-g2:151": [
+{
+"week": "24",
+"day": "5"
+}
+],
+"up-hindi-g2:152": [
+{
+"week": "24",
+"day": "6"
+}
+],
+"up-hindi-g2:153": [
+{
+"week": "25",
+"day": "1"
+}
+],
+"up-hindi-g2:154": [
+{
+"week": "25",
+"day": "2"
+}
+],
+"up-hindi-g2:155": [
+{
+"week": "25",
+"day": "3"
+}
+],
+"up-hindi-g2:156": [
+{
+"week": "25",
+"day": "4"
+}
+],
+"up-hindi-g2:157": [
+{
+"week": "25",
+"day": "5"
+}
+],
+"up-hindi-g2:158": [
+{
+"week": "25",
+"day": "6"
+}
+]
+}
+}

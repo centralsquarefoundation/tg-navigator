@@ -1,0 +1,78 @@
+{
+  "pdf_page": 73,
+  "printed_page": "71",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "14", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 14'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "खोजें और जानें: इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 50-54 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ।"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "कार्यपत्रक का चिह्न और 'प्रक्रियात्मक प्रवाह' पट्टी", "text": "प्रक्रियात्मक प्रवाह"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "14", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 14'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+          {"type": "figure", "desc": "गिनलड़ी पर 26 + 13 का जोड़", "text": "26 + 13 = ? | 39 | 36 | 26 | 26 + 13 = 26 + 10 + 3 | 36 + 3 = 39 | 50 तक संख्याओं (ठोस वस्तुओं के साथ) के जोड़ को अलग-अलग रणनीति (count on-योग 50 तक) द्वारा समझना"},
+          {"type": "figure", "desc": "टेन फ्रेम से 18 + 7 का जोड़", "text": "18 + 7 = ? | 18 + 7 | 2 | 5 | 18 + 2 = 20 | 20 + 5 = 25 | 50 तक संख्याओं के जोड़ को अलग-अलग रणनीति (Ten frame-योग 50 तक) द्वारा समझना"},
+          {"type": "figure", "desc": "संख्या-रेखा पर 33 + 15 का जोड़", "text": "33 + 15 = ? | +10 | +5 | 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 | 33 + 15 = 48 | 50 तक संख्याओं के जोड़ को अलग-अलग रणनीति (संख्या रेखा -योग 50 तक) द्वारा समझना"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+          {"type": "figure", "desc": "प्रवाह चित्र", "text": "आकलन ट्रैकर | समूह A | समूह B | प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "14", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 14'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [], "sections": [
+          {"number": null, "heading": "समूह A", "minutes": null, "items": [
+            {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+            {"type": "figure", "desc": "जोड़ के प्रश्न कार्ड, खाली टेन फ्रेम तथा लाल और नीले बिंदु", "text": "17 + 9 | 23 + 9 | 25 + 14"},
+            {"type": "figure", "desc": "संख्या रेखा पर हल करने के जोड़ के प्रश्न कार्ड", "text": "संख्या रेखा पर हल करें | 13 + 26 | 28 + 19 | 25 + 18 | 19 + 26"}
+          ], "sections": []},
+          {"number": null, "heading": "समूह B", "minutes": null, "items": [
+            {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+          ], "sections": []}
+        ]},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "प्रवाह चित्र", "text": "समूह A | समूह B | कार्यपत्रक | साप्ताहिक पुनरावृत्ति | प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "दिवस 5 कालांश 1: three pictures with objective captions (target icon) are written as one figure each, caption text in 'text'."
+}

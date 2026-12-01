@@ -57,6 +57,10 @@ its original page, plus a report showing what was checked. Expect every state to
      reference and becomes a note; otherwise a warning to compare with the page.
    - **printed page numbers** follow the PDF pages; an isolated outlier is flagged, a lasting jump
      in the source numbering is reported as a jump.
+   - **reference reading**: if another project already mapped the same PDFs (UP: the archived
+     teacher-guide-navigator), store its page→keys map as `states/<state>/reference/<guide>.json`
+     (`{"source": "…", "pages": {"<doc>:<page>": [{"week": "1", "day": "4"}, …]}}`). Only placement
+     is taken from it, never text. Any disagreement is an error.
    - **pictures**: `figures.py` must end with 0 unplaced; any text-only picture note left without a
      crop needs a targeted `x###.json` box (same format as the picture pass).
 7c. **Preparation lists (तैयारी)**: after the lessons are assembled,
@@ -96,7 +100,23 @@ colours and logos they know from the printed guide. No colour is written in `app
   every band and refuses to publish if any text falls below WCAG AA contrast (4.5:1). Fix the data;
   if the printed text colour is not readable on screen (e.g. white on Haryana's orange), let the app
   pick dark text — the band colour stays as printed.
-- The browser bar colour, install name and colour (`manifest`) come from the same data.
+- The browser bar colour, install name, app icon colour (`manifest`, `icon.svg`) and the fallback
+  section colours (`--band-1…5`, derived from `brand` and `accent`) come from the same data.
+- **State picker**: every deployed state appears in a “राज्य” dropdown in the header.
+  `deploy_pages.py` writes `/states.json` (id + `label` from each `state.json`); the app reads
+  `../states.json` and opens `../<id>/`. The root page reopens the state the phone used last.
+  To try it locally: `python engine/deploy_pages.py --dry-run` and serve `build/_gh-pages`.
+
+## Lessons from UP (Dec 2026)
+
+- The UP PDFs came from the archived inspiration repo's git history (`git cat-file blob HEAD:curricula/…`);
+  the files are not in its working tree. Checksums match its manifest.
+- The inspiration repo's lesson text is **condensed/reworded** in places (e.g. Math G1 p19), so it was
+  not imported. Text was re-transcribed from the pages; that repo is used only as a placement reference.
+- Logos were cut from the vector art on a guide cover (crisp at any size) rather than from
+  third-party logo sites with unclear licences.
+- Math prints days 4–6 of each week on one page (three units); Class 3 prints no “दिवस 4” — the
+  block's own line “चौथे दिन …” is the printed evidence for day 4.
 
 ## Lessons from Haryana (Nov 2026)
 

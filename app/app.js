@@ -106,6 +106,21 @@ function syncPickers() {
   const subjects = INDEX.guides.filter((g) => g.grade === GUIDE.grade);
   ss.innerHTML = subjects.map((g) => `<option value="${g.id}"${g.id === GUIDE.id ? ' selected' : ''}>${esc(subjectOf(g))}</option>`).join('');
 }
+// Other states published next to this one (deploy_pages.py writes ../states.json). Each state is its
+// own site at ../<id>/ with its own data and brand; choosing one opens that site.
+async function setupStatePicker() {
+  let states = [];
+  try { states = await getJSON('../states.json'); } catch { return; }
+  if (!Array.isArray(states) || states.length < 2) return;
+  const sel = $('#state-select');
+  sel.innerHTML = states.map((s) => `<option value="${esc(s.id)}"${s.id === INDEX.state.id ? ' selected' : ''}>${esc(L(s.label))}</option>`).join('');
+  sel.closest('label').hidden = false;
+  sel.addEventListener('change', (e) => {
+    const id = e.target.value;
+    if (id !== INDEX.state.id) location.href = `../${encodeURIComponent(id)}/${location.search}`;
+  });
+}
+function rememberState() { try { localStorage.setItem('tg:lastState', INDEX.state.id); } catch { /* private mode */ } }
 function setupPickers() {
   $('#grade-select').addEventListener('change', async (e) => {
     const grade = Number(e.target.value);
@@ -763,7 +778,8 @@ async function start() {
     return;
   }
   store = loadStore();
-  applyBrand(); applyScale(); setupPickers();
+  applyBrand(); applyScale(); setupPickers(); rememberState();
+  setupStatePicker();
   // a deep link to a lesson opens that lesson's guide directly (no download of the last-used guide first)
   const linked = (location.hash.match(/^#\/(?:lesson|teach)\/([^?/]+)/) || [])[1];
   await useGuide((linked && guideForLesson(linked)?.id) || store.data.guide || INDEX.guides[0].id);

@@ -1,0 +1,116 @@
+{
+  "pdf_page": 114,
+  "printed_page": "112",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "25", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 25'; no 'दिवस 4' printed, subtitle 'अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन' -> day 4 per profile",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "खोजें और जानें", "minutes": null,
+          "items": [
+            {"type": "text", "text": "अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन ‘खोजें और जानें’ कार्य बच्चों को दें।"},
+            {"type": "text", "text": "आप करो"},
+            {"type": "text", "text": "घर पर करने के लिए"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "25", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 25'; block 'समेकन शिक्षण योजना' with 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "समेकन शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "पूरी कक्षा के साथ: इस सप्ताह में सिखाए गए तीनों उद्देश्यों की सीख सुनिश्चित करें"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन: कार्यपत्रक"},
+                {"type": "text", "text": "मैंने सीख लिया"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें"},
+                {"type": "text", "text": "समूह A (50% से कम)"},
+                {"type": "text", "text": "समूह B (50% से बराबर या ज्यादा)"},
+                {"type": "text", "text": "रिमीडियल शिक्षण योजना"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keys": {"week": "25", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 25'; block 'रिमीडियल शिक्षण योजना' with 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "रिमीडियल शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "सभी बच्चों के साथ काम करें"},
+            {"type": "text", "text": "आकलन के अनुसार, बच्चों को समझने में हो रही कठिनाइयों के निवारण के लिए रिमीडियल योजना सोचें और बनाएँ"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "समूह A"},
+                {"type": "text", "text": "समूह B"},
+                {"type": "text", "text": "साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "‘खोजें और जानें’ कार्य की समीक्षा करें"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "number": null, "heading": null, "minutes": null,
+      "items": [
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: घंटे और आधे घंटे में घड़ी पर समय पढ़ना और लिखना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: स्थिर अंतराल से बढ़ने और घटने वाली संख्या (999 तक) पैटर्न को समझना और आगे बढ़ाना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: चित्रों का उपयोग करके आंकड़े संग्रह करना और मिलान चिह्नों के माध्यम से आंकड़े को दर्शाना और निष्कर्ष निकालना।"},
+        {"type": "text", "text": "तीनों शिक्षण उद्देश्य मिलाकर समझ पक्की करने के लिए ‘खोजें और जानें’ कार्य, समेकन और रिमीडियल शिक्षण योजना बनाएँ"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": [],
+  "notes": "Days 4-6 page for week 25. Blank writing lines omitted."
+}

@@ -1,0 +1,194 @@
+{
+ "id": "up",
+ "label": {
+  "hi": "उत्तर प्रदेश",
+  "en": "Uttar Pradesh"
+ },
+ "edition": "2026–27",
+ "appTitle": {
+  "hi": "शिक्षक संदर्शिका · उत्तर प्रदेश",
+  "en": "Teacher Guide · Uttar Pradesh"
+ },
+ "sourceNotice": {
+  "hi": "आधारशिला क्रियान्वयन शिक्षक संदर्शिका, सत्र 2026–2027 से। हर पाठ के साथ मूल पृष्ठ देखें।",
+  "en": "From the Aadharshila implementation Teacher Guides, session 2026–2027. Each lesson links to its original page."
+ },
+ "brand": {
+  "colors": {
+   "brand": "#2e6f9c",
+   "accent": "#ffcb03"
+  },
+  "logos": [
+   {
+    "file": "brand/up-shasan-emblem.png",
+    "alt": {
+     "hi": "उत्तर प्रदेश शासन",
+     "en": "Government of Uttar Pradesh"
+    }
+   },
+   {
+    "file": "brand/samagra-shiksha.png",
+    "alt": {
+     "hi": "समग्र शिक्षा",
+     "en": "Samagra Shiksha"
+    }
+   },
+   {
+    "file": "brand/nipun-bharat.png",
+    "alt": {
+     "hi": "निपुण भारत",
+     "en": "NIPUN Bharat"
+    }
+   }
+  ],
+  "footerLogos": [
+   {
+    "file": "brand/csf-logo.png",
+    "alt": {
+     "hi": "सेंट्रल स्क्वेयर फाउंडेशन",
+     "en": "Central Square Foundation"
+    }
+   }
+  ],
+  "department": {
+   "hi": "बेसिक शिक्षा विभाग, उत्तर प्रदेश",
+   "en": "Basic Education Department, Uttar Pradesh"
+  },
+  "logosSource": "Cut from the vector logos printed on the cover of the UP Math G2 Teacher Guide 2026–27 (pdf page 1).",
+  "colorsSource": "Sampled from the page images: header band and week/day tabs, Hindi G2 pdf p19; Math G2 pdf p19 band #357bad."
+ },
+ "documents": [
+  {
+   "id": "up-math-g1",
+   "file": "up-math-guide-g1-167f09e3bf58.pdf"
+  },
+  {
+   "id": "up-math-g2",
+   "file": "up-math-guide-g2-9b3436f6e0f7.pdf"
+  },
+  {
+   "id": "up-math-g3",
+   "file": "up-math-guide-g3-186da9c8f52a.pdf"
+  },
+  {
+   "id": "up-hindi-g1",
+   "file": "up-hindi-guide-g1-00970fd3c1e8.pdf"
+  },
+  {
+   "id": "up-hindi-g2",
+   "file": "up-hindi-guide-g2-d86262b7a94c.pdf"
+  },
+  {
+   "id": "up-hindi-g3",
+   "file": "up-hindi-guide-g3-ab99c837f781.pdf"
+  }
+ ],
+ "guides": [
+  {
+   "id": "up-math-g1",
+   "doc": "up-math-g1",
+   "profile": "guides/math.profile.json",
+   "subject": "math",
+   "grade": 1,
+   "pages": {
+    "plan": "8-14",
+    "lessons": "17-84",
+    "guide": "1-112"
+   }
+  },
+  {
+   "id": "up-math-g2",
+   "doc": "up-math-g2",
+   "profile": "guides/math.profile.json",
+   "subject": "math",
+   "grade": 2,
+   "pages": {
+    "plan": "8-15",
+    "lessons": "18-115",
+    "guide": "1-144"
+   }
+  },
+  {
+   "id": "up-math-g3",
+   "doc": "up-math-g3",
+   "profile": "guides/math.profile.json",
+   "subject": "math",
+   "grade": 3,
+   "pages": {
+    "plan": "8-15",
+    "lessons": "18-114",
+    "guide": "1-144"
+   },
+   "print_colors": {
+    "source": "Sampled from Math G3 pdf pp19, 22: yellow sub-bands, blue period rows.",
+    "sections": [
+     {
+      "heading": "गणितीय बातचीत",
+      "color": "#ffcc00",
+      "tint": "#fff6cc"
+     },
+     {
+      "heading": "दक्षता शिक्षण",
+      "color": "#ffcc00",
+      "tint": "#fff6cc"
+     },
+     {
+      "heading": "खोजें और जानें",
+      "color": "#ccbda2",
+      "tint": "#f4efe6"
+     },
+     {
+      "heading": "समेकन शिक्षण योजना",
+      "color": "#c86f58",
+      "tint": "#edcfc8"
+     },
+     {
+      "heading": "रिमीडियल शिक्षण योजना",
+      "color": "#809e0d",
+      "tint": "#eef3d9"
+     }
+    ],
+    "default_section": {
+     "color": "#3379ab",
+     "tint": "#e6eff6"
+    }
+   }
+  },
+  {
+   "id": "up-hindi-g1",
+   "doc": "up-hindi-g1",
+   "profile": "guides/hindi.profile.json",
+   "subject": "hindi",
+   "grade": 1,
+   "pages": {
+    "plan": "15-18",
+    "lessons": "19-110",
+    "guide": "1-152"
+   }
+  },
+  {
+   "id": "up-hindi-g2",
+   "doc": "up-hindi-g2",
+   "profile": "guides/hindi.profile.json",
+   "subject": "hindi",
+   "grade": 2,
+   "pages": {
+    "plan": "15-18",
+    "lessons": "19-158",
+    "guide": "1-200"
+   }
+  },
+  {
+   "id": "up-hindi-g3",
+   "doc": "up-hindi-g3",
+   "profile": "guides/hindi.profile.json",
+   "subject": "hindi",
+   "grade": 3,
+   "pages": {
+    "plan": "15-18",
+    "lessons": "19-158",
+    "guide": "1-200"
+   }
+  }
+ ]
+}

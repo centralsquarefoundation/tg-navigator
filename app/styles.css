@@ -2,7 +2,7 @@
  * No brand colours here. publish.py writes them into index.html as :root tokens from data:
  *   state.json brand.colors      --brand, --accent (+ derived --brand-tint, --on-brand, --brand-ink …)
  *   profile print_colors         per-guide lesson band and section band colours, as printed in the guide
- * The values below are only the app's neutral UI colours and a fallback section palette.
+ * The values below are only the app's neutral UI colours.
  * Type and touch sizes follow the inspiration project's teacher-tested rules:
  * body 17px/1.65, no text under 13px, controls ≥ 48px, 3px focus ring, no horizontal scroll at 320px. */
 
@@ -24,13 +24,8 @@
   --ok: #00805f;
   --ok-tint: #e3f6ef;
   --warn-tint: #fff1e6;
-  /* section bands, in printed order (CSF secondary palette, tinted for reading) */
-  --band-1: #ffd400; --band-1-tint: #fffbe0;
-  --band-2: #8fbaff; --band-2-tint: #eef4ff;
-  --band-3: #00cc99; --band-3-tint: #e6faf4;
-  --band-4: #ff6600; --band-4-tint: #fff0e6;
-  --band-5: #7030a0; --band-5-tint: #f4ecfa;
-  --on-band-1: var(--ink); --on-band-2: var(--ink); --on-band-3: var(--ink); --on-band-4: var(--ink); --on-band-5: #fff;
+  --warn: #b4530f;
+  /* --band-1 … --band-5 (fallback section colours) come from the state brand: see engine/theme.py */
   --radius: 12px;
   --radius-s: 8px;
   --shadow: 0 1px 2px rgba(15, 31, 51, .08), 0 2px 8px rgba(15, 31, 51, .06);
@@ -121,7 +116,7 @@ p { margin: 0 0 10px; }
 .prevnext a { min-height: 44px; display: inline-flex; align-items: center; font-weight: 700; font-size: var(--fs-small); }
 .chips { position: sticky; top: var(--header-h, 140px); z-index: 10; display: flex; gap: 6px; overflow-x: auto; padding: 8px 2px; background: var(--bg); scrollbar-width: none; }
 .chips a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
-.notice { background: var(--warn-tint); border-left: 5px solid var(--band-4); padding: 10px 12px; border-radius: var(--radius-s); margin: 0 0 12px; font-size: var(--fs-small); }
+.notice { background: var(--warn-tint); border-left: 5px solid var(--warn); padding: 10px 12px; border-radius: var(--radius-s); margin: 0 0 12px; font-size: var(--fs-small); }
 .section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 12px; overflow: hidden; box-shadow: var(--shadow); scroll-margin-top: calc(var(--header-h, 140px) + 60px); }
 .section > header { display: flex; align-items: baseline; gap: 8px; padding: 10px 14px; background: var(--band); color: var(--on-band, var(--ink)); }
 .section > header .n { font-weight: 800; }

@@ -1,0 +1,2703 @@
+{
+ "guide": "up-math-g3",
+ "crosscheck": {
+  "reread": {
+   "agree": 0,
+   "disagree": 0,
+   "not_reread": 138
+  },
+  "textlayer": null,
+  "echo": null,
+  "pages": {
+   "up-math-g3": {
+    "agree": 138,
+    "disagree": 0,
+    "numbering_jumps": []
+   }
+  },
+  "reference": {
+   "agree": 138,
+   "disagree": 0,
+   "not_in_reference": 0
+  }
+ },
+ "counts": {
+  "error": 0,
+  "warn": 238,
+  "info": 95
+ },
+ "lessons": 138,
+ "groups": 23,
+ "textcheck": {
+  "checked": 3872,
+  "exact": 2350,
+  "close": 1468,
+  "mismatch": 54
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | संख्याओं के साथ आंख मिचौली।» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w01-d01",
+   "page": 19,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | संख्याओं के साथ आंख मिचौली।» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w01-d01",
+   "page": 19,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Intro 'पाठ्यपुस्तक': read as 'संख्याओं को आनन्द' (possibly 'का'); copied as it appears.",
+   "lesson": "up-math-g3-w01-d01",
+   "page": 19,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ, 3rd bullet: printed 'जैस-' (not 'जैसे-'), copied as printed.",
+   "lesson": "up-math-g3-w01-d01",
+   "page": 19,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत, 2nd bullet ends '...जो संख्या कार्ड है।' (sentence appears incomplete in print), copied as printed.",
+   "lesson": "up-math-g3-w01-d01",
+   "page": 19,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मुझे बताओ मैं कौन हूं।» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w01-d02",
+   "page": 20,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मुझे बताओ मैं कौन हूं।» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w01-d02",
+   "page": 20,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «शिक्षक बच्चों को 4-4 के समूह में बांट दें। कुछ दस के बंडल और खुली तीलियां समूह में दे दें।»",
+   "lesson": "up-math-g3-w01-d02",
+   "page": 20,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | आओ संख्याओं में खेलते हैं।» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w01-d03",
+   "page": 21,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | आओ संख्याओं में खेलते हैं।» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w01-d03",
+   "page": 21,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "intro 'सामान्य भूल': printed 'चिहन' or 'चिह्न' — written 'चिह्न'; same word in मैं करूँ bullet 'चिह्न का भी उपयोग' and आप करो '(बराबर) चिह्न' (rendering looks like 'चिहन')",
+   "lesson": "up-math-g3-w01-d03",
+   "page": 21,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w01-d05",
+   "page": 22,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w01-d06",
+   "page": 22,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | पहले कौन» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w02-d01",
+   "page": 23,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | पहले कौन» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w02-d01",
+   "page": 23,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «शिक्षक दो समूह बनाकर फिर दोनों समूहों को मिलाकर तथा गिनकर उत्तर बताने पर विशेष ध्यान दें।»",
+   "lesson": "up-math-g3-w02-d01",
+   "page": 23,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «1 2 3 4 5»",
+   "lesson": "up-math-g3-w02-d01",
+   "page": 23,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | आओ उत्तर ढूंढें» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w02-d02",
+   "page": 24,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | आओ उत्तर ढूंढें» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w02-d02",
+   "page": 24,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'कुर्तों' / 'कुर्तो' anusvara hard to confirm at this resolution; written 'कुर्तों'",
+   "lesson": "up-math-g3-w02-d02",
+   "page": 24,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «समूह में बच्चे सवाल को अपनी-अपनी कॉपी में हल करें।»",
+   "lesson": "up-math-g3-w02-d02",
+   "page": 24,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | सबसे पहले किसने जाना खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w02-d03",
+   "page": 25,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | सबसे पहले किसने जाना खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w02-d03",
+   "page": 25,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.63): «फिर मैं 2 और ब्लॉक्स लूंगी और बताऊंगी 2 बार 2 जोड़ा तो 4 हुआ।»",
+   "lesson": "up-math-g3-w02-d03",
+   "page": 25,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.58): «○ ○ ○ → 3 बार एक → 3 X 1 = 3; ○○ ○○ ○○ → 3 बार दो → =; ○○○ ○○○ ○○○ → =»",
+   "lesson": "up-math-g3-w02-d03",
+   "page": 25,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w02-d05",
+   "page": 26,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w02-d06",
+   "page": 26,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | अपना पैटर्न बनाओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w03-d01",
+   "page": 27,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | अपना पैटर्न बनाओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w03-d01",
+   "page": 27,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो figure: board shapes rendered as '□□ △△△' (outline rectangles and triangles)",
+   "lesson": "up-math-g3-w03-d01",
+   "page": 27,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «□□ △△△»",
+   "lesson": "up-math-g3-w03-d01",
+   "page": 27,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | चित्र बनाओ खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w03-d02",
+   "page": 28,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | चित्र बनाओ खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w03-d02",
+   "page": 28,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | पहचानो सिक्कों और नोटों को» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w03-d03",
+   "page": 29,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | पहचानो सिक्कों और नोटों को» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w03-d03",
+   "page": 29,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w03-d05",
+   "page": 30,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w03-d06",
+   "page": 30,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | सबसे पहले किसने जाना खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w04-d01",
+   "page": 31,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | सबसे पहले किसने जाना खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w04-d01",
+   "page": 31,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Spacing before '?' at line ends is hard to judge; written as it appears.",
+   "lesson": "up-math-g3-w04-d01",
+   "page": 31,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3 bullet 2: 'क्रमशः' printed with visarga or colon (क्रमश:) uncertain.",
+   "lesson": "up-math-g3-w04-d01",
+   "page": 31,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | कौन हल्का कौन भारी खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w04-d02",
+   "page": 32,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | कौन हल्का कौन भारी खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w04-d02",
+   "page": 32,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो bullet 2: 'ईट' (no chandrabindu) read as printed; verify.",
+   "lesson": "up-math-g3-w04-d02",
+   "page": 32,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3 bullet 2: 'कम से 18 नाम' printed as such (no 'कम').",
+   "lesson": "up-math-g3-w04-d02",
+   "page": 32,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | नाप अलग-अलग» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w04-d03",
+   "page": 33,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | नाप अलग-अलग» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w04-d03",
+   "page": 33,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'नींबू' vs 'नीबू' differ between lines as printed; verify.",
+   "lesson": "up-math-g3-w04-d03",
+   "page": 33,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w04-d05",
+   "page": 34,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w04-d06",
+   "page": 34,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | कार्ड बांटो और बताओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w05-d01",
+   "page": 35,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | कार्ड बांटो और बताओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w05-d01",
+   "page": 35,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: 'खीचूंगा' (no anusvara on ख) read as printed; verify.",
+   "lesson": "up-math-g3-w05-d01",
+   "page": 35,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3 bullet 1: 'बाटें' vs 'बांटें' uncertain.",
+   "lesson": "up-math-g3-w05-d01",
+   "page": 35,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो figure: board text line order read left-to-right, top-to-bottom.",
+   "lesson": "up-math-g3-w05-d01",
+   "page": 35,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | कितने बंडल तुम बताओ?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w05-d02",
+   "page": 36,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | कितने बंडल तुम बताओ?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w05-d02",
+   "page": 36,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: line '60 तीलियां से 10-10 के कितने बंडल बनेंगे?' has no bullet or ? icon; kept as a separate 'text' item.",
+   "lesson": "up-math-g3-w05-d02",
+   "page": 36,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें bullet 1: 'बांटे' (no final anusvara on टे) read as printed.",
+   "lesson": "up-math-g3-w05-d02",
+   "page": 36,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «एक-एक कर बच्चों को बुलाएं व दस-दस ब्लॉक्स का एक टॉवर बनाने को कहें।»",
+   "lesson": "up-math-g3-w05-d02",
+   "page": 36,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | मेरे झोले में क्या?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w05-d03",
+   "page": 37,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | मेरे झोले में क्या?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w05-d03",
+   "page": 37,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w05-d05",
+   "page": 38,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w05-d06",
+   "page": 38,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरी संख्या बनाकर दिखाओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w06-d01",
+   "page": 39,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरी संख्या बनाकर दिखाओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w06-d01",
+   "page": 39,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ figure: board table labels joined in reading order (header row, then 1 2 3 123 row; second row empty).",
+   "lesson": "up-math-g3-w06-d01",
+   "page": 39,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.78): «माचिस की तीलियां बंडल और तीलियां 100 10 1 संख्या 1 2 3 123»",
+   "lesson": "up-math-g3-w06-d01",
+   "page": 39,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.68): «दो सौ को दिखाने कितने सौ के बंडल और कितनी खुली तीलियां लगेंगी?»",
+   "lesson": "up-math-g3-w06-d01",
+   "page": 39,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | मेरी संख्या बनाकर दिखाओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | मेरी संख्या बनाकर दिखाओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "पाठ्यपुस्तक line: dash in 'पृष्ठ 16-28' may be an en dash",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो table: printed '70 %' with a ? icon between 'ने' and 'प्रश्नों'; written as per profile",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «सौ / दस / खुले»",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «एक सौ पचपन (155) में इकाई के स्थान पर कौन-सी संख्या है?»",
+   "lesson": "up-math-g3-w06-d02",
+   "page": 40,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | बनाओ मेरी संख्या» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | बनाओ मेरी संख्या» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: the paragraph 'अब मैं 127 के स्थानीय मान पर बात करूंगा...' has no bullet marker; written as a text item",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो figure: blank boxes rendered as □",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «127 = 100 + 20 + 7»",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «127 / 100 / 20 / 7»",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.4): «110 = 100 + 10 + 0»",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «135= □ + □ + □ / 421= □ + □ + □»",
+   "lesson": "up-math-g3-w06-d03",
+   "page": 41,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w06-d05",
+   "page": 42,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w06-d06",
+   "page": 42,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | संख्या रेखा बनाएं» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w07-d01",
+   "page": 43,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | संख्या रेखा बनाएं» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w07-d01",
+   "page": 43,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: bullet '145 गिनती माला पर इस संख्या के दाईं ओर होगा या बाईं ओर?' wraps across columns; joined as one item (printed with a bullet, not a ? icon)",
+   "lesson": "up-math-g3-w07-d01",
+   "page": 43,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | शून्य का लेन-देन» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | शून्य का लेन-देन» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: 'कंकड' in first bullet appears printed without nukta",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'सून्य' copied as printed (misprint of शून्य)",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «5 + 0 = ?»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «0 + ? = 8»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.33): «4 + 0 = ---? / 0 + 4 = ---? / 6 - 0 = ---? / 8 + 0 = ---?»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «4 + 0 = ---?»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «0 + 4 = ---?»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «8 + 0 = ---?»",
+   "lesson": "up-math-g3-w07-d02",
+   "page": 44,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | सबसे पहले सौ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w07-d03",
+   "page": 45,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | सबसे पहले सौ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w07-d03",
+   "page": 45,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «23 + 27 = ?»",
+   "lesson": "up-math-g3-w07-d03",
+   "page": 45,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «43 + 19 = ?»",
+   "lesson": "up-math-g3-w07-d03",
+   "page": 45,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «35 + 55 = ?»",
+   "lesson": "up-math-g3-w07-d03",
+   "page": 45,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w07-d05",
+   "page": 46,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w07-d06",
+   "page": 46,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरी संख्या रेखा» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w08-d01",
+   "page": 47,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरी संख्या रेखा» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w08-d01",
+   "page": 47,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ / आप करो: '23 + 12 = - ?' and '34 + 16 = - ?' — small dash before ? copied as printed",
+   "lesson": "up-math-g3-w08-d01",
+   "page": 47,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.75): «इसके बाद 10 की कूद से कौन-सी संख्या पर पहुंच जाऊंगा?»",
+   "lesson": "up-math-g3-w08-d01",
+   "page": 47,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.85): «44 + 15 = - ? संख्या रेखा की मदद से हल करें।»",
+   "lesson": "up-math-g3-w08-d01",
+   "page": 47,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | संख्या ग्रिड के साथ जोड़ना» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w08-d02",
+   "page": 48,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | संख्या ग्रिड के साथ जोड़ना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w08-d02",
+   "page": 48,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'पाठ4' printed without space",
+   "lesson": "up-math-g3-w08-d02",
+   "page": 48,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «33 + 17 = ?»",
+   "lesson": "up-math-g3-w08-d02",
+   "page": 48,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | संख्या ग्रिड के साथ जोड़ना-घटना» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w08-d03",
+   "page": 49,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | संख्या ग्रिड के साथ जोड़ना-घटना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w08-d03",
+   "page": 49,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो: line '42 - 34 = ?' has no bullet or ? icon; written as a text item",
+   "lesson": "up-math-g3-w08-d03",
+   "page": 49,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3 heading: 'जोड़ना-घटना' copied as printed (likely misprint of घटाना)",
+   "lesson": "up-math-g3-w08-d03",
+   "page": 49,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w08-d05",
+   "page": 50,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w08-d06",
+   "page": 50,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरा आयत ढूंढें» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w09-d01",
+   "page": 51,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरा आयत ढूंढें» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w09-d01",
+   "page": 51,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in words like 'अलग-अलग', 'कब-कब', '5-5' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w09-d01",
+   "page": 51,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3 item: 'ढूँढें' in 'मेरा आयात ढूँढें' — chandrabindu/anusvara form read from small print.",
+   "lesson": "up-math-g3-w09-d01",
+   "page": 51,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | क्या यह हमारी आकृति है?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w09-d02",
+   "page": 52,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | क्या यह हमारी आकृति है?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w09-d02",
+   "page": 52,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'अलग-अलग', 'जैसे-चेहरे', '2-2', 'उदाहरण -' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w09-d02",
+   "page": 52,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | आईने का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w09-d03",
+   "page": 53,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | आईने का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w09-d03",
+   "page": 53,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: line 'अब मैं बोर्ड पर कुछ सममितीय चित्र बनाऊंगा। जैसे- माला और रंगोली।' has no bullet marker; written as a text item after the '?' question.",
+   "lesson": "up-math-g3-w09-d03",
+   "page": 53,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'अलग-अलग', 'कौन-सी', '5-5', '177-191' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w09-d03",
+   "page": 53,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w09-d05",
+   "page": 54,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w09-d06",
+   "page": 54,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | दिखाओ और बताओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w10-d01",
+   "page": 55,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | दिखाओ और बताओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w10-d01",
+   "page": 55,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3: 'बच्चों को 4-4 के समूह में बांटें।' is on its own line without a bullet marker; joined to the preceding bullet 'पाठ 6, पृष्ठ संख्या 78।'.",
+   "lesson": "up-math-g3-w10-d01",
+   "page": 55,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'दस-दस', 'सौ-सौ', 'घर-I', '64-81', '4-4' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w10-d01",
+   "page": 55,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | चुटकी, ताली और थपकी का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | चुटकी, ताली और थपकी का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: line 'मैं बच्चों से पूछूंगा कि 245 ...' has no bullet marker; written as a text item.",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो: '423 = _H + _T + _O' — blank-underscore spacing read from small print.",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'कौन-सी', 'अलग-अलग', 'घर-I', '64-81' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.82): «इसके बाद मैं बच्चों को 245 को सौ के ब्लॉक, दस के ब्लॉक और इकाई ब्लॉक के रूप में दिखाऊंगा।»",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.71): «शिक्षक मेज पर सौ के ब्लॉक, दस के ब्लॉक और कुछ इकाई ब्लॉक रखें।»",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «तीन सौ पचपन (355) में इकाई के स्थान पर कौन-सा अंक हैं ?»",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.66): «211 को सौ, दस के ब्लॉक और इकाई ब्लॉक से कैसे दिखाएंगे ?»",
+   "lesson": "up-math-g3-w10-d02",
+   "page": 56,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | मेरे आगे कौन ? मेरे पीछे कौन ?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | मेरे आगे कौन ? मेरे पीछे कौन ?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Objective: brackets appear printed as '(दाएं )' / '(बाएं )' with a gap before ')'; written without the space.",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3 heading: spacing before '?' in 'मेरे आगे कौन ? मेरे पीछे कौन ?' is unclear (may be 'कौन?').",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'आगे-पीछे', 'कौन-सी', 'एक-एक', '4-4', 'घर-I' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «मैं 102 के आगे के बॉक्स में 103 लिखूंगा।»",
+   "lesson": "up-math-g3-w10-d03",
+   "page": 57,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w10-d05",
+   "page": 58,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w10-d06",
+   "page": 58,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | झंडे का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w11-d01",
+   "page": 59,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | झंडे का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w11-d01",
+   "page": 59,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3: last question 'क्या यह संख्या 208 के पहले आती है ?' has no '?' icon; written as a text item.",
+   "lesson": "up-math-g3-w11-d01",
+   "page": 59,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: opening brackets in '(10-10 के अन्तराल से।' and 'जैसे-(200 से ...' are not closed in print; kept as printed.",
+   "lesson": "up-math-g3-w11-d01",
+   "page": 59,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Dashes in 'जो-जो', 'कौन-सी', '200-300', '10-10', 'घर-I' may be printed as en dashes; written as hyphens.",
+   "lesson": "up-math-g3-w11-d01",
+   "page": 59,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | खजाने की खोज» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w11-d02",
+   "page": 60,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | खजाने की खोज» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w11-d02",
+   "page": 60,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | जादुई गिनती» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w11-d03",
+   "page": 61,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | जादुई गिनती» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w11-d03",
+   "page": 61,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत first bullet: 'जैसे-235।' printed across a line break as 'जैसे-' / '235 ।'; joined without space.",
+   "lesson": "up-math-g3-w11-d03",
+   "page": 61,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w11-d05",
+   "page": 62,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w11-d06",
+   "page": 62,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | नोट का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w12-d01",
+   "page": 63,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | नोट का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w12-d01",
+   "page": 63,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ last bullet: '100+20+3' spacing around '+' not certain.",
+   "lesson": "up-math-g3-w12-d01",
+   "page": 63,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «शिक्षक बच्चों को डाइन्स ब्लॉक की मदद से 60 कैसे बनेगा इस पर बातचीत करें। डाइन्स ब्लॉक से 7»",
+   "lesson": "up-math-g3-w12-d01",
+   "page": 63,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | हमारा गुणा बताओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w12-d02",
+   "page": 64,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | हमारा गुणा बताओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w12-d02",
+   "page": 64,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत last bullet: printed 'चिह्न' vs 'चिन्ह' — read as 'चिह्न'; verify.",
+   "lesson": "up-math-g3-w12-d02",
+   "page": 64,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | साथी कार्ड ढूंढो» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w12-d03",
+   "page": 65,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | साथी कार्ड ढूंढो» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w12-d03",
+   "page": 65,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ figure: the blank after '2 x 0 =' printed as a dash line; written as '-----'.",
+   "lesson": "up-math-g3-w12-d03",
+   "page": 65,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो first bullet: the board sums are printed as a column with '?' blanks; joined with single spaces.",
+   "lesson": "up-math-g3-w12-d03",
+   "page": 65,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w12-d05",
+   "page": 66,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w12-d06",
+   "page": 66,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | संख्याओं के साथ लुका-छिपी» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | संख्याओं के साथ लुका-छिपी» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ third bullet: 'कहूगा' appears printed without anusvara; copied as seen.",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें first bullet prints 'पाठ 6' (other references say पाठ 7); copied as printed.",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणित खेल second bullet: quote marks printed as ‘गुणा’ के लिए बोर्ड’ (unbalanced); copied as printed.",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.26): «___ x ___ =12 ___ x ___ =12»",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | बराबर कदमों की छलांग» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w14-d02",
+   "page": 70,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | बराबर कदमों की छलांग» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w14-d02",
+   "page": 70,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | संख्या रेखा पर बराबर कूद» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w14-d03",
+   "page": 71,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | संख्या रेखा पर बराबर कूद» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w14-d03",
+   "page": 71,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w14-d05",
+   "page": 72,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w14-d06",
+   "page": 72,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | इबारती खजाने की खोज» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w15-d01",
+   "page": 73,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | इबारती खजाने की खोज» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w15-d01",
+   "page": 73,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | टेनग्राम का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w15-d02",
+   "page": 74,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | टेनग्राम का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w15-d02",
+   "page": 74,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: the '?' icon sits beside the line 'समान रूप से बांटने पर बातचीत करें।'; split as bullet 'बच्चों के साथ चॉकलेट और पराठे को समान रूप से बांटने पर बातचीत करें।' plus question 'दोनों हिस्से बराबर हैं या नहीं यह कैसे पता कर सकते हैं ?'",
+   "lesson": "up-math-g3-w15-d02",
+   "page": 74,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | मेरा साथी कौन?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w15-d03",
+   "page": 75,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | मेरा साथी कौन?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w15-d03",
+   "page": 75,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w15-d05",
+   "page": 76,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w15-d06",
+   "page": 76,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरी संख्या» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w16-d01",
+   "page": 77,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरी संख्या» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w16-d01",
+   "page": 77,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.73): «समूह में बच्चों को कोई दो अंक चुनने और उन अंकों से जितनी संभव हों, उतनी दो या तीन अंक वाली»",
+   "lesson": "up-math-g3-w16-d01",
+   "page": 77,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | तंबोला» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w16-d02",
+   "page": 78,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | तंबोला» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w16-d02",
+   "page": 78,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | संख्याओं की खोजबीन» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w16-d03",
+   "page": 79,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | संख्याओं की खोजबीन» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w16-d03",
+   "page": 79,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: 'संख्या रेखा पर ‘600’ कहां आएगा ?' has no icon of its own; joined to the preceding '?' question.",
+   "lesson": "up-math-g3-w16-d03",
+   "page": 79,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w16-d05",
+   "page": 80,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w16-d06",
+   "page": 80,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | खजाने की खोज» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w17-d01",
+   "page": 81,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | खजाने की खोज» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w17-d01",
+   "page": 81,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 01'; key day written as '1' (leading zero dropped as for week).",
+   "lesson": "up-math-g3-w17-d01",
+   "page": 81,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ: '501 से 50 के अंतराल के बाद कौन-सी संख्या होगी ?' has no ? icon of its own; joined to the preceding question item.",
+   "lesson": "up-math-g3-w17-d01",
+   "page": 81,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3 first bullet: 'कार्डो' (no anusvara visible) read as printed.",
+   "lesson": "up-math-g3-w17-d01",
+   "page": 81,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | मेरे जैसा ढूंढो» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w17-d02",
+   "page": 82,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | मेरे जैसा ढूंढो» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w17-d02",
+   "page": 82,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 02'; key day written as '2'.",
+   "lesson": "up-math-g3-w17-d02",
+   "page": 82,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3: 'उदाहरण - 345, 862 आदि।' printed on its own line without bullet; kept as a text item.",
+   "lesson": "up-math-g3-w17-d02",
+   "page": 82,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | तंबोला» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w17-d03",
+   "page": 83,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | तंबोला» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w17-d03",
+   "page": 83,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 03'; key day written as '3'.",
+   "lesson": "up-math-g3-w17-d03",
+   "page": 83,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो last bullet: 'आठ सौ सताइस' followed by 'नौ सौ तीन।' on the next line with no comma visible between them; copied as read.",
+   "lesson": "up-math-g3-w17-d03",
+   "page": 83,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w17-d05",
+   "page": 84,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w17-d06",
+   "page": 84,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | अंकों से संख्या बनाओ» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | अंकों से संख्या बनाओ» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 01'; key day written as '1'.",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: 'शिक्षक बच्चों द्वारा बनाई गई संख्या को ...' printed without a bullet; kept as a text item.",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो: dash placeholders in '582 = --- + -- +-' copied approximately (number of dashes hard to count).",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.8): «256, 200, 50, 6»",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «582 = --- + -- +-, --- = 800 + 30 + 4»",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «582 = --- + -- +-»",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «--- = 800 + 30 + 4»",
+   "lesson": "up-math-g3-w18-d01",
+   "page": 85,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | मेरी संख्या बड़ी» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w18-d02",
+   "page": 86,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | मेरी संख्या बड़ी» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w18-d02",
+   "page": 86,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 02'; key day written as '2'.",
+   "lesson": "up-math-g3-w18-d02",
+   "page": 86,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "कालांश 3 first bullet: 'बाटें' (without anusvara) read as printed.",
+   "lesson": "up-math-g3-w18-d02",
+   "page": 86,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | सबसे छोटी, सबसे बड़ी» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | सबसे छोटी, सबसे बड़ी» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 03'; key day written as '3'.",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.67): «117, 127, 177, 271, 727, 712»",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.79): «समूह में दो बच्चे इन अंकों (बिना पुनरावृत्ति) से बनने वाली सभी संख्याओं को एक ग्रिड में लि»",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.82): «समूह के अन्य दो बच्चे इन अंकों (पुनरावृत्ति के साथ) से बनने वाली संख्याओं को एक दूसरे ग्रि»",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.72): «इन अंकों को दोहराने से बनने वाली 3 अंकों की सबसे छोटी संख्या क्या होगी ?»",
+   "lesson": "up-math-g3-w18-d03",
+   "page": 87,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w18-d05",
+   "page": 88,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w18-d06",
+   "page": 88,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरी संख्या» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w19-d01",
+   "page": 89,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरी संख्या» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w19-d01",
+   "page": 89,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 01'; key day written as '1'.",
+   "lesson": "up-math-g3-w19-d01",
+   "page": 89,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | सबसे सटीक अंदाजा» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w19-d02",
+   "page": 90,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | सबसे सटीक अंदाजा» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w19-d02",
+   "page": 90,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3: bullet 'सभी समूहों को अपने-अपने सदस्यों के' continues at top of the right column 'अनुमानों एव मापों ...' (printed 'एव' without anusvara); joined as one bullet.",
+   "lesson": "up-math-g3-w19-d02",
+   "page": 90,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | कौन किससे लम्बा?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w19-d03",
+   "page": 91,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | कौन किससे लम्बा?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w19-d03",
+   "page": 91,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: the question 'यदि दरवाजे की चौड़ाई एक मीटर और' continues in the right column; 'डस्टर छोटा है या फोन?' has no own icon so it is kept in the same bullet.",
+   "lesson": "up-math-g3-w19-d03",
+   "page": 91,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «0 1 2 3 4 5 6 7 CM»",
+   "lesson": "up-math-g3-w19-d03",
+   "page": 91,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «मैं बच्चों को चार-चार के समूह में बांट दूंगा।»",
+   "lesson": "up-math-g3-w19-d03",
+   "page": 91,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w19-d05",
+   "page": 92,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w19-d06",
+   "page": 92,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | किसना अनुमान ज्यादा पास?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w21-d01",
+   "page": 95,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | किसना अनुमान ज्यादा पास?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w21-d01",
+   "page": 95,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3 heading printed 'किसना अनुमान ज्यादा पास?' (likely misprint of 'किसका'); copied as printed.",
+   "lesson": "up-math-g3-w21-d01",
+   "page": 95,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.62): «समूह में बच्चों को बर्तनों की धारिता का अनुमान लीटर में लगाने और मापने को कहें।»",
+   "lesson": "up-math-g3-w21-d01",
+   "page": 95,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | किसका वजन कितना?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w21-d02",
+   "page": 96,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | किसका वजन कितना?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w21-d02",
+   "page": 96,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: 'किन वस्तुओं का वजन 500 ग्राम के बराबर या कम है?' has no own icon; kept in the same bullet as the preceding question.",
+   "lesson": "up-math-g3-w21-d02",
+   "page": 96,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: question 'यदि एक सेब ...' continues into the right column ('होता हो तो, ...'); joined as one bullet.",
+   "lesson": "up-math-g3-w21-d02",
+   "page": 96,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | मेरा वजन कितना? मैं कितना लंबा?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w21-d03",
+   "page": 97,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | मेरा वजन कितना? मैं कितना लंबा?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w21-d03",
+   "page": 97,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "हम करें: the dot leader in '200 सेंटीमीटर = ....... मीटर?' — exact number of dots uncertain.",
+   "lesson": "up-math-g3-w21-d03",
+   "page": 97,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 3: 'सबसे पहले उत्तर देने वाले समूह से पूछें ...' has no own icon; kept in the same bullet as '1200 ग्राम दाल = ---किग्रा---ग्राम?'.",
+   "lesson": "up-math-g3-w21-d03",
+   "page": 97,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Intro 'संसाधन' line is printed without a separate left-column 'नये शब्द' alignment; order kept left column top to bottom.",
+   "lesson": "up-math-g3-w21-d03",
+   "page": 97,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w21-d05",
+   "page": 98,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w21-d06",
+   "page": 98,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | खेल जोड़ का» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w22-d01",
+   "page": 99,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | खेल जोड़ का» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w22-d01",
+   "page": 99,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "गणितीय बातचीत: '50 के एक समूह में 10-10 के कितने' continues in the right column as 'समूह चित्र में दिखाई दे रहे हैं?', which carries its own ? icon; treated as one question.",
+   "lesson": "up-math-g3-w22-d01",
+   "page": 99,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "आप करो: '345 + 334 = ?' and '506 + 153 = ?' share one ? icon on two lines; written as one bullet.",
+   "lesson": "up-math-g3-w22-d01",
+   "page": 99,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | जोड़ कर बताओ ?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w22-d02",
+   "page": 100,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | जोड़ कर बताओ ?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w22-d02",
+   "page": 100,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «12:30»",
+   "lesson": "up-math-g3-w22-d02",
+   "page": 100,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | ग्रिड को पूरा करो» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w22-d03",
+   "page": 101,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | ग्रिड को पूरा करो» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w22-d03",
+   "page": 101,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w22-d05",
+   "page": 102,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w22-d06",
+   "page": 102,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | घटाव का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w23-d01",
+   "page": 103,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | घटाव का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w23-d01",
+   "page": 103,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'645 - 355' and '800 - 589': the minus sign is printed as a short dash; written as '-'.",
+   "lesson": "up-math-g3-w23-d01",
+   "page": 103,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.71): «मैं 230 डाइन्स ब्लॉक में से 75 डाइन्स ब्लॉक को कम करके दिखाऊंगा।»",
+   "lesson": "up-math-g3-w23-d01",
+   "page": 103,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | ग्रिड पूरा करो» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w23-d02",
+   "page": 104,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | ग्रिड पूरा करो» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w23-d02",
+   "page": 104,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "दक्षता शिक्षण: आप करो, board picture: the tiny labels drawn on the green board are too small to read reliably; left out (the full-size table beside it is transcribed).",
+   "lesson": "up-math-g3-w23-d02",
+   "page": 104,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | संख्या रेखा पर उछल-कूद» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w23-d03",
+   "page": 105,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | संख्या रेखा पर उछल-कूद» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w23-d03",
+   "page": 105,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Number of dots in blanks ('.....', '.......') is approximate.",
+   "lesson": "up-math-g3-w23-d03",
+   "page": 105,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'पहुचेंगे' in period 3 read as printed (no anusvara on हु); verify.",
+   "lesson": "up-math-g3-w23-d03",
+   "page": 105,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w23-d05",
+   "page": 106,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w23-d06",
+   "page": 106,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | बैंक का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w24-d01",
+   "page": 107,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | बैंक का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w24-d01",
+   "page": 107,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Banknote pictures in 'मैं करूँ' and 'आप करो' carry tiny printed note text (e.g. ₹100); too small to transcribe, left out of figure text.",
+   "lesson": "up-math-g3-w24-d01",
+   "page": 107,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | लेन-देन का खेल» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w24-d02",
+   "page": 108,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | लेन-देन का खेल» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w24-d02",
+   "page": 108,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Currency poster in 'मैं करूँ' and banknote in 'आप करो' have tiny labels (poster title, '500'); too small to read reliably, left out of figure text.",
+   "lesson": "up-math-g3-w24-d02",
+   "page": 108,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | कैलेंडर पहेली» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | कैलेंडर पहेली» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'आप करो' figure: the May calendar's day grid is too small to transcribe reliably; only 'मई 2025' given.",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'‘कैलेंडर‘ पर' in गणितीय बातचीत: closing quote appears printed as an opening quote mark; kept as seen.",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "'बर्ष' (for वर्ष) in गणितीय बातचीत copied as printed.",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «सितंबर 2025 सोम मंगल बुध गुरु शुक्र शनि रवि 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 1»",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «मई 2025»",
+   "lesson": "up-math-g3-w24-d03",
+   "page": 109,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w24-d05",
+   "page": 110,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w24-d06",
+   "page": 110,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 1 | मेरे जैसा कौन?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w25-d01",
+   "page": 111,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 1 | मेरे जैसा कौन?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w25-d01",
+   "page": 111,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Badge prints 'दिवस 01'; day key written as '1' (leading zero dropped like week).",
+   "lesson": "up-math-g3-w25-d01",
+   "page": 111,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "नये शब्द prints 'सुई' while other lines print 'सूई'; copied each as seen.",
+   "lesson": "up-math-g3-w25-d01",
+   "page": 111,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.0): «11 12 1 2 3 4 5 6 7 8 9 10»",
+   "lesson": "up-math-g3-w25-d01",
+   "page": 111,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 2 | मेरा पैटर्न बताओ?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w25-d02",
+   "page": 112,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 2 | मेरा पैटर्न बताओ?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w25-d02",
+   "page": 112,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Blank-placeholder dashes ('____' / '----' / '---') reproduced approximately; exact count of dash characters not certain.",
+   "lesson": "up-math-g3-w25-d02",
+   "page": 112,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ figure: pattern park poster labels too small to read; left out.",
+   "lesson": "up-math-g3-w25-d02",
+   "page": 112,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.5): «211, 212, ____, ____, ____»",
+   "lesson": "up-math-g3-w25-d02",
+   "page": 112,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "minutes",
+   "msg": "«गणित खेल : 3 | किसके घर एक जैसे?» says 40 min, its steps add up to 20-20",
+   "lesson": "up-math-g3-w25-d03",
+   "page": 113,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«गणित खेल : 3 | किसके घर एक जैसे?» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w25-d03",
+   "page": 113,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Spelling of 'चिह्न' (vs 'चिहन') throughout is hard to distinguish at this resolution; written as चिह्न.",
+   "lesson": "up-math-g3-w25-d03",
+   "page": 113,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "मैं करूँ figure tally marks not transcribed (not text).",
+   "lesson": "up-math-g3-w25-d03",
+   "page": 113,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.55): «क्रिकेट 8 फुटबॉल 10 हॉकी 7»",
+   "lesson": "up-math-g3-w25-d03",
+   "page": 113,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«समेकन शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w25-d05",
+   "page": 114,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«रिमीडियल शिक्षण योजना» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-math-g3-w25-d06",
+   "page": 114,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 13–13 (assessment/review weeks?)",
+   "lesson": "up-math-g3-w14-d01",
+   "page": 69,
+   "doc": "up-math-g3"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 20–20 (assessment/review weeks?)",
+   "lesson": "up-math-g3-w21-d01",
+   "page": 95,
+   "doc": "up-math-g3"
+  }
+ ]
+}
