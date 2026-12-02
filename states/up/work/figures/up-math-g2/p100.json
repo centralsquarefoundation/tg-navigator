@@ -1,0 +1,17 @@
+{"pdf_page": 100, "figures": [
+  {"bbox": [0.115, 0.343, 0.3, 0.46],
+   "unit": {"week": "22", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Measuring a board with non-standard units: board = 7 pencils, board = 5 dusters"},
+  {"bbox": [0.08, 0.488, 0.305, 0.578],
+   "unit": {"week": "22", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Door measured in steps and a table of objects (wall, table, door, cupboard) with length column"},
+  {"bbox": [0.07, 0.605, 0.31, 0.7],
+   "unit": {"week": "22", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board showing book, door and cupboard"}
+]}

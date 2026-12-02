@@ -1,0 +1,17 @@
+{"pdf_page": 98, "figures": [
+  {"bbox": [0.1, 0.343, 0.33, 0.458],
+   "unit": {"week": "21", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "14 + 23 = 37 and 59 - 22 = 37; number tree 17 split into 8 + 9 and 19 - 2"},
+  {"bbox": [0.08, 0.488, 0.33, 0.575],
+   "unit": {"week": "21", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Number card 89 with blanks __ + __ = 89 and __ - __ = 89"},
+  {"bbox": [0.07, 0.605, 0.33, 0.7],
+   "unit": {"week": "21", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board matching addition and subtraction facts (34 + __ = 69, 17 + 15, 79 - 47)"}
+]}

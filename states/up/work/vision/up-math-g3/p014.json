@@ -1,0 +1,24 @@
+{
+  "pdf_page": 14,
+  "printed_page": "12",
+  "page_kind": "plan",
+  "header": "दिवस 5 (समेकन और आकलन)",
+  "units": [],
+  "shared": [
+    {"number": null, "heading": "दिवस 5 (समेकन और आकलन)", "minutes": null,
+     "items": [
+       {"type": "figure", "desc": "Flow of icons joined by arrows with thumbnails of sample pages below; the tracker splits into two groups.", "text": "समेकन शिक्षण योजना* (स्वयं निर्माण करें) → खोजें और जानें परियोजना कार्य समीक्षा → आकलन (मैंने सीख लिया) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह प्रश्नों पर कार्य → आकलन ट्रैकर (संदर्शिका) → समूह A / समूह B"}
+     ],
+     "sections": []},
+    {"number": null, "heading": "दिवस 6 (रिमीडियल और पुनरावृत्ति)", "minutes": null,
+     "items": [
+       {"type": "figure", "desc": "Flow of icons joined by arrows with thumbnails of sample pages below.", "text": "रिमीडियल शिक्षण योजना* (स्वयं निर्माण करें) → खोजें और जानें परियोजना कार्य समेकन → पुनरावृत्ति (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह प्रश्नों पर कार्य"},
+       {"type": "text", "text": "समूह A के बच्चों पर विशेष ध्यान।"},
+       {"type": "bullet", "text": "प्रक्रियात्मक प्रवाह- प्रतिदर्श प्रश्न संदर्शिका में उपलब्ध हैं।"},
+       {"type": "text", "text": "* समेकन और रिमीडियल शिक्षण योजना - उदाहरण के लिए 1 प्रतिदर्श संदर्शिका में उपलब्ध है।"}
+     ],
+     "sections": []}
+  ],
+  "uncertain": ["Small text inside sample page thumbnails not transcribed."],
+  "notes": "Explainer page for days 5 and 6 structure; no day badge. Classified as plan (weekly overview); two titled blocks put as two shared sections. Header holds the first title only."
+}

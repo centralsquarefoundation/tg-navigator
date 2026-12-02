@@ -1,0 +1,113 @@
+{
+  "pdf_page": 65,
+  "printed_page": "63",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "12", "day": "3"},
+      "keys_evidence": "calendar badge 'सप्ताह 12' / 'दिवस 03'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : शून्य, पाँच और पूर्ण दहाई संख्याओं के साथ एक अंकीय संख्या का गुणा करना।",
+        "संसाधन : मनके, डाइन्स ब्लॉक, गुणन तथ्य की पर्चियां।",
+        "नये शब्द : गुणा।",
+        "आवश्यक पूर्व ज्ञान : 0-99 तक की संख्या समझ एवं गुणा की समझ।",
+        "सामान्य भूल : शून्य से किसी संख्या को गुणा कर उसी संख्या को लिखना।",
+        "पाठ्यपुस्तक : पाठ 7। रक्षाबंधन। पृष्ठ 82-106",
+        "निपुण कोड: M-303.1"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Teacher pointing towards three children; an empty speech bubble.", "text": ""},
+                {"type": "bullet", "text": "बच्चों से 3 x 5 को समझाने एवं इसका उत्तर बताने को कहें।"},
+                {"type": "bullet", "text": "बच्चों को 4 x 5 का उत्तर बताने को कहें।"},
+                {"type": "bullet", "text": "5 से किसी संख्या को गुणा करने के पैटर्न पर बातचीत करें।"},
+                {"type": "bullet", "text": "5 को तीन से गुणा करने पर मिलने वाली संख्या का अंतिम अंक कितना आएगा ?"},
+                {"type": "bullet", "text": "5 को किसी संख्या से गुणा करने पर संख्या के अंतिम अंक एवं उत्तर के अंतिम अंक पर बातचीत करें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "Teacher at a board showing two beads and a multiplication sentence; arrow down to three children reading books.", "text": "2 के 0 समूह\n2 x 0 = -----"},
+                {"type": "bullet", "text": "मैं बच्चों के साथ मनकों की मदद से 2 के अलग-अलग समूह बना कर प्रश्न पूछूंगा।"},
+                {"type": "bullet", "text": "2 के दो समूह में कितने मनके हुए ?"},
+                {"type": "bullet", "text": "2 के 1 समूह में कितने मनके हुए ?"},
+                {"type": "bullet", "text": "2 के 0 समूह में कितने मनके हुए ?"},
+                {"type": "bullet", "text": "इसे हम गुणा तथ्य में कैसे लिखेंगे ?"},
+                {"type": "bullet", "text": "2 x 0 = 0 लिखकर दिखाऊंगा।"},
+                {"type": "bullet", "text": "बच्चों से अन्य संख्याओं के साथ ‘0’ की गुणा पर बातचीत करूंगा।"},
+                {"type": "bullet", "text": "डाइन्स ब्लॉक से पूर्ण दहाई संख्या का समूह बना कर इसी प्रकार पूर्ण दहाई के एक अंकीय संख्या के साथ गुणा एवं इसके पैटर्न को समझाऊंगा।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+              "items": [
+                {"type": "bullet", "text": "बच्चों को 5-5 के समूह में बांटें।"},
+                {"type": "bullet", "text": "प्रत्येक समूह को कुछ अंकों को चुनने को कहें। उदाहरण - 4, 5, 8, आदि।"},
+                {"type": "bullet", "text": "बच्चों को समूह में ली गई संख्याओं को 0, 5, 10 एवं 20 से गुणा करने को कहें। जैसे- 5 x 5, 5 x 0, 5 x 10, 5 x 20।"},
+                {"type": "bullet", "text": "बच्चों द्वारा किए गए काम को एक-दूसरे से साझा करने को कहें।"},
+                {"type": "bullet", "text": "गुणा के पैटर्न को साझा करने को भी कहें।"},
+                {"type": "bullet", "text": "क्या यह पैटर्न कोई अन्य अंक से गुणा करने पर प्राप्त होगा ?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Green board with two multiplication sums, a teacher pointing at it.", "text": "5 x 0 =\n5 x 10 ="},
+                {"type": "bullet", "text": "शिक्षक बोर्ड पर सवाल लिखें - 5 x 0 = ? 10 x 0 = ? 5 x 10 = ? 20 x 5 = ?"},
+                {"type": "bullet", "text": "पाठ 7, पेज 101 पर दिए गए प्रश्नों पर भी कार्य करवाएं।"},
+                {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 3 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 3 | साथी कार्ड ढूंढो", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three cheerful children.", "text": ""},
+            {"type": "bullet", "text": "बच्चों को दो-दो के समूह में बांटें।"},
+            {"type": "bullet", "text": "प्रत्येक समूह को एक-अंकीय संख्याओं के शून्य, पाँच एवं पूर्ण दहाई संख्याओं के साथ गुणा के कुछ तथ्यों के कार्ड एवं उनके उत्तरों के कार्ड अलग से दें।"},
+            {"type": "bullet", "text": "समूह को तथ्यों एवं उत्तरों को आपस में मिलाने को कहें।"},
+            {"type": "bullet", "text": "सबसे पहले उत्तर देने वाले समूह से पूछें कि आपने तेजी से इन्हें कैसे मिलाया ?"},
+            {"type": "bullet", "text": "कौन से उत्तर कार्ड का सबसे अधिक तथ्यों के साथ मिलान हुआ ?"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "मैं करूँ figure: the blank after '2 x 0 =' printed as a dash line; written as '-----'.",
+    "आप करो first bullet: the board sums are printed as a column with '?' blanks; joined with single spaces."
+  ],
+  "notes": "Period 1 has a 'गणितीय बातचीत:' band (10 मिनट) before the दक्षता शिक्षण cells; written as a level-2 section."
+}

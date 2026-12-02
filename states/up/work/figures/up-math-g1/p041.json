@@ -1,0 +1,6 @@
+{"pdf_page": 41, "figures": [
+  {"bbox": [0.07, 0.34, 0.32, 0.46], "unit": {"week": "15", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Number cards 11 to 20 with arrows showing forward and backward counting sequences"},
+  {"bbox": [0.10, 0.48, 0.29, 0.58], "unit": {"week": "15", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Number cards 1 to 20 and 20 to 1 with arrows showing order"},
+  {"bbox": [0.07, 0.61, 0.32, 0.705], "unit": {"week": "15", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with number sequences to complete"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "15", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: fill the blank counting backward from 11"}
+]}

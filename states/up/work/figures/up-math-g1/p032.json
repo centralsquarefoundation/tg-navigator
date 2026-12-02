@@ -1,0 +1,6 @@
+{"pdf_page": 32, "figures": [
+  {"bbox": [0.095, 0.343, 0.29, 0.46], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Four groups of books counted: 8, 6, 2 and 6"},
+  {"bbox": [0.075, 0.487, 0.32, 0.578], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Dot cards 5, 3, 6, 5 and matching dot rows counted for comparison"},
+  {"bbox": [0.07, 0.607, 0.33, 0.71], "unit": {"week": "12", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with number pairs 4 or 5, 9 or 3, 6 or 8, 7 or 3"},
+  {"bbox": [0.668, 0.818, 0.932, 0.877], "unit": {"week": "12", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: circle the smaller number (2 or 6) and the bigger number (3 or 1)"}
+]}

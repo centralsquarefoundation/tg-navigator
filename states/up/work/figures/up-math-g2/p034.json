@@ -1,0 +1,9 @@
+{"pdf_page": 34, "figures": [
+  {"bbox": [0.2, 0.395, 0.385, 0.487], "unit": {"week": "4", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Bar model: 19 books, 4 given away, 19 - 4 = 15 books"},
+  {"bbox": [0.48, 0.393, 0.61, 0.48], "unit": {"week": "4", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Matchsticks: 2 + 3 = 5 and 5 - 3 = 2 (before, then, now)"},
+  {"bbox": [0.71, 0.393, 0.875, 0.478], "unit": {"week": "4", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "4 + 3 = 7, 9 - 2 = 7 and number bond 17 split into 8 + 9 and 19 - 2"},
+  {"bbox": [0.18, 0.56, 0.75, 0.62], "unit": {"week": "4", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural fluency"},
+  {"bbox": [0.165, 0.745, 0.385, 0.825], "unit": {"week": "4", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Bar model word problem: 7 balls, 4 lost, how many left"},
+  {"bbox": [0.435, 0.745, 0.67, 0.83], "unit": {"week": "4", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Blocks showing 6 + 3 = 9, 9 - 3 = ? with arrows +3 and -3 between 6 and 9"},
+  {"bbox": [0.2, 0.835, 0.76, 0.89], "unit": {"week": "4", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet weekly revision to procedural fluency"}
+]}

@@ -1,0 +1,114 @@
+{
+  "pdf_page": 84,
+  "printed_page": "82",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "17", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 17'; block 'खोजें और जानें' subtitle 'अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन' (no 'दिवस 4' printed)",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "खोजें और जानें", "minutes": null,
+          "items": [
+            {"type": "text", "text": "अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन ‘खोजें और जानें’ कार्य बच्चों को दें।"},
+            {"type": "text", "text": "आप करो"},
+            {"type": "text", "text": "घर पर करने के लिए"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "17", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 17'; 'दिवस 5' beside 'समेकन शिक्षण योजना'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "समेकन शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "पूरी कक्षा के साथ: इस सप्ताह में सिखाए गए तीनों उद्देश्यों की सीख सुनिश्चित करें"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन: कार्यपत्रक"},
+                {"type": "text", "text": "मैंने सीख लिया"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें"},
+                {"type": "text", "text": "समूह A (50% से कम)"},
+                {"type": "text", "text": "समूह B (50% से बराबर या ज्यादा)"},
+                {"type": "text", "text": "रिमीडियल शिक्षण योजना"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keys": {"week": "17", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 17'; 'दिवस 6' beside 'रिमीडियल शिक्षण योजना'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "रिमीडियल शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "सभी बच्चों के साथ काम करें"},
+            {"type": "text", "text": "आकलन के अनुसार, बच्चों को समझने में हो रही कठिनाइयों के निवारण के लिए रिमीडियल योजना सोचें और बनाएँ"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "figure", "desc": "समूह A और समूह B से तीर साप्ताहिक पुनरावृत्ति कार्यपत्रक की ओर", "text": "समूह A समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "‘खोजें और जानें’ कार्य की समीक्षा करें"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "number": null, "heading": null, "minutes": null,
+      "items": [
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 501 से 999 तक की संख्याओं को संख्या चार्ट/ग्रिड पर दर्शाने को समझना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 101 से 999 तक की संख्याओं को इकाई, दहाई, सैकड़े और हजार में समझ पाना और स्थानीय मान लिख पाना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 101 से 999 तक की संख्याओं को शब्दों और अंकों में लिखना।"},
+        {"type": "text", "text": "तीनों शिक्षण उद्देश्य मिलाकर समझ पक्की करने के लिए ‘खोजें और जानें’ कार्य, समेकन और रिमीडियल शिक्षण योजना बनाएँ"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": [],
+  "notes": "Class 3 days 4-6 page for week 17; blank writing lines omitted."
+}

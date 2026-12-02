@@ -1,0 +1,22 @@
+{"pdf_page": 114, "figures": [
+  {"bbox": [0.08, 0.335, 0.315, 0.462],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Square paper folded into halves and quarters, labelled पूरा, आधा, एक-चौथाई"},
+  {"bbox": [0.065, 0.508, 0.335, 0.574],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "भाग या पूरा ? भाग को पूरा कीजिए -",
+   "desc": "Half and whole objects: glass, fruit, watermelon, bottle, pencil, screen"},
+  {"bbox": [0.06, 0.608, 0.328, 0.697],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with half and whole drawings of objects"},
+  {"bbox": [0.67, 0.818, 0.93, 0.878],
+   "unit": {"week": "25", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: shade one quarter of a square, an oval and a rectangle"}
+]}

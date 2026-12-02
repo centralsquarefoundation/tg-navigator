@@ -1,0 +1,100 @@
+{
+  "pdf_page": 109,
+  "printed_page": "107",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "24", "day": "3"},
+      "keys_evidence": "calendar badge 'सप्ताह 24' / 'दिवस 03'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : कैलेंडर में तारीख, दिन, महीनों को पहचानना।",
+        "संसाधन : कैलेंडर पोस्टर, सप्ताह दिन तथा महीनों के नाम लिखे कागज (कैलेंडर पजल) पिछले 2 वर्ष के कैलेंडर।",
+        "नये शब्द : सप्ताह, वर्ष।",
+        "आवश्यक पूर्व ज्ञान : कैलेंडर से परिचित हैं।",
+        "सामान्य भूल : महीनों के नाम क्रम से न बोलना।",
+        "पाठ्यपुस्तक : पाठ 13। समय-समय की बात । पृष्ठ 165–176",
+        "निपुण कोड: M-306"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Teacher talking with three children; an empty speech bubble.", "text": ""},
+               {"type": "bullet", "text": "गणित पोस्टर ‘कैलेंडर’ को कक्षा में लगाएं।"},
+               {"type": "bullet", "text": "‘कैलेंडर‘ पर बच्चों से बातचीत करें जैसे- महीनों और दिनों के नाम पर बातचीत।"},
+               {"type": "bullet", "text": "सप्ताह में कुल कितने दिन हैं ?"},
+               {"type": "bullet", "text": "कौन से महीने का कैलेंडर है ?"},
+               {"type": "bullet", "text": "पाठ 13, पृष्ठ 165 में दी गई कविता बच्चों के साथ गाएं।"},
+               {"type": "bullet", "text": "महीनों के नाम पहचानने के लिए बच्चों को पूरे बर्ष का कैलेंडर दिखाएं।"},
+               {"type": "bullet", "text": "शिक्षक बच्चों को एक साल में कितने महीने होते हैं यह भी बताएं।"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+             "items": [
+               {"type": "figure", "desc": "Board showing the September 2025 month calendar beside a teacher; arrow to three children reading books.", "text": "सितंबर 2025\nसोम मंगल बुध गुरु शुक्र शनि रवि\n1 2 3 4 5 6 7\n8 9 10 11 12 13 14\n15 16 17 18 19 20 21\n22 23 24 25 26 27 28\n29 30"},
+               {"type": "bullet", "text": "मैं बोर्ड पर सितंबर 2025 माह का कैलेंडर बनाऊँगा।"},
+               {"type": "bullet", "text": "इसके बाद बच्चों के साथ दिए गए प्रश्नों पर बातचीत करूंगा।"},
+               {"type": "bullet", "text": "इस माह में कितने रविवार हैं ?"},
+               {"type": "bullet", "text": "इस माह गुरुवार को पड़ने वाली तारीखें कौन-कौन सी हैं ?"},
+               {"type": "bullet", "text": "22 सितंबर के तीन दिन बाद कौन सी तारीख है ?"},
+               {"type": "bullet", "text": "एक स्कूल 7 सितंबर को एक हफ्ते के लिए बंद हो जाता है वह स्कूल कब खुलेगा ?"},
+               {"type": "bullet", "text": "सितंबर माह का अंतिम रविवार किस तारीख को है ?"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+             "items": [
+               {"type": "bullet", "text": "बच्चों को 2-2 के समूह में बांटें और प्रत्येक समूह को पिछले दो वर्षों के कैलेंडर दें।"},
+               {"type": "bullet", "text": "दोनों वर्षों के कैलेंडर में क्या समान और क्या अलग है ?"},
+               {"type": "bullet", "text": "दोनों वर्षों में दीपावली कौन-से माह और कौन सी तारीख को थी ?"},
+               {"type": "bullet", "text": "दोनों वर्ष में एक ही दिनांक पर पड़ने वाले त्यौहारों के नाम खोजिए।"},
+               {"type": "bullet", "text": "दोनों वर्षों के कैलेंडर में कुल कितने सप्ताह हैं ?"},
+               {"type": "bullet", "text": "जिन महीनों में पांच रविवार हों उन्हें ढूंढिए तथा उनके नाम लिखिए ?"},
+               {"type": "bullet", "text": "सितंबर के बाद का तीसरा महीना कौन-सा है ? नाम लिखिए ?"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Green board showing a May 2025 month calendar with the 5th circled, teacher pointing.", "text": "मई 2025"},
+               {"type": "bullet", "text": "शिक्षक बोर्ड पर प्रश्न का अभ्यास करने को दें।"},
+               {"type": "bullet", "text": "वर्ष के 12 महीनों के नाम लिखिए।"},
+               {"type": "bullet", "text": "वे महीने जिनमें 30 दिन से कम दिन होते हैं ?"},
+               {"type": "bullet", "text": "आपका जन्मदिन पांच जुलाई को होता है। आज 5 मई है। तो आपका जन्मदिन कितने दिनों के बाद आएगा ?"},
+               {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+             ], "sections": []}
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 3 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [{"type": "text", "text": "आप स्वयं करो"}],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 3 | कैलेंडर पहेली", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three children.", "text": ""},
+            {"type": "bullet", "text": "सभी बच्चों को 5 समूह में बांटें।"},
+            {"type": "bullet", "text": "प्रत्येक समूह को ‘कैलेंडर पजल’ के टुकड़े दिए जाए, जिन पर तारीख, दिन और महीने लिखे हों।"},
+            {"type": "bullet", "text": "समूह में इन टुकड़ों को सही क्रम से जोड़कर तारीख, दिन और महीने का संयोजन करने को कहें।"},
+            {"type": "bullet", "text": "सबसे पहले जो सही पजल पूरा करेगा, वह विजेता होगा।"},
+            {"type": "bullet", "text": "समूह से पूछें कि उन्होंने पजल जोड़ने के के लिए किन-किन तरीकों को अपनाया।"}
+          ],
+          "sections": [
+            {"number": null, "heading": null, "minutes": "20",
+             "items": [{"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}],
+             "sections": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "'आप करो' figure: the May calendar's day grid is too small to transcribe reliably; only 'मई 2025' given.",
+    "'‘कैलेंडर‘ पर' in गणितीय बातचीत: closing quote appears printed as an opening quote mark; kept as seen.",
+    "'बर्ष' (for वर्ष) in गणितीय बातचीत copied as printed."
+  ],
+  "notes": "Period 3 prints 'जोड़ने के के लिए' (doubled के across a line break); kept as printed."
+}

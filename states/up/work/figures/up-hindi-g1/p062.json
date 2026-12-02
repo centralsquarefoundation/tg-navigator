@@ -1,0 +1,17 @@
+{"pdf_page": 62, "figures": [
+  {"bbox": [0.432, 0.598, 0.487, 0.660],
+   "unit": {"week": "17", "day": "1"},
+   "section": "2.1",
+   "after_text": "की मात्रा 'से', 'क' पर 'ए' की मात्रा 'के' आदि।",
+   "desc": "Sequential grid of letters with the े matra: स से, क के, न ने"},
+  {"bbox": [0.873, 0.451, 0.932, 0.548],
+   "unit": {"week": "17", "day": "1"},
+   "section": "2.1",
+   "after_text": "उच्चारण करें, जैसे- त - ते, न - ने",
+   "desc": "Sequential grid of letters with the े matra: स से, म मे, त ते, र रे, क के"},
+  {"bbox": [0.873, 0.765, 0.932, 0.842],
+   "unit": {"week": "17", "day": "1"},
+   "section": "3.2",
+   "after_text": null,
+   "desc": "Sequential grid of letters and syllables: ह हा, ग गा, घ घा, च चा"}
+]}

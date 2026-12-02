@@ -1,0 +1,6 @@
+{"pdf_page": 19, "figures": [
+  {"bbox": [0.095, 0.34, 0.315, 0.455], "unit": {"week": "1", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Table with book on top, chair near it, bottle under it and bag far away, with labels"},
+  {"bbox": [0.085, 0.49, 0.30, 0.57], "unit": {"week": "1", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Pencil on a table with label 'पेंसिल मेज़ के ऊपर रखो'"},
+  {"bbox": [0.075, 0.615, 0.325, 0.71], "unit": {"week": "1", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a poster of a tree with animals near and far"},
+  {"bbox": [0.665, 0.82, 0.93, 0.88], "unit": {"week": "1", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: identify near, far, up, down objects - sun, car, chair"}
+]}

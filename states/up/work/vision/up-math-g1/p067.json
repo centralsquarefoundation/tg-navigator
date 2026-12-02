@@ -1,0 +1,88 @@
+{
+  "pdf_page": 67,
+  "printed_page": "65",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "21", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 21'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 81 से 87 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 83 और 90 पर परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon and procedural-flow banner", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "21", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 21'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "a bowl filled from cups; one bowl equals four cups", "text": "एक कटोरी = 4 कप गैर मानक इकाइयों का उपयोग करके वस्तु की धारिता के मापन को समझना"},
+           {"type": "figure", "desc": "number card 21 with 2 bundles and 1 stick, and place-value table", "text": "21 21 2 दहाई यानी 20 1 इकाई 21 से 50 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"},
+           {"type": "figure", "desc": "number card 51 with 5 bundles and 1 stick, and place-value table", "text": "51 51 5 दहाई यानी 50 1 इकाई 51 से 99 तक की संख्याओं को (बंडल के साथ) लिखना (संख्या नाम के साथ) और समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+           {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, then procedural flow", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "21", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 21'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "a bottle poured into small cups, with a blank table", "text": "धारिता इकाई परिणाम 1 बोतल = 6 छोटे कप"},
+              {"type": "figure", "desc": "number card 87 with 8 bundles and 7 sticks", "text": "87 87 8 दहाई यानी 80 और 7 = 87"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow: groups A and B to worksheet weekly revision, then procedural flow", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Printed range '8-10' uses an en dash in print."
+}

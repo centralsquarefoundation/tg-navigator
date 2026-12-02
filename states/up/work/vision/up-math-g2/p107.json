@@ -1,0 +1,78 @@
+{
+  "pdf_page": 107,
+  "printed_page": "105",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "23", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 23'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 84 से 92, 94, 96 और 97 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 92 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "worksheet icon and a dark label", "text": "प्रक्रियात्मक प्रवाह"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "23", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 23'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+          {"type": "figure", "desc": "three boxes of four apples each, with a speech bubble", "text": "4 के 3 समूह 3 बार 4 = 4 + 4 + 4 बार-बार जोड़ने को गुणा (x) के रूप में ऐसे लिखा जाता है। 3 x 4 = 4 + 4 + 4 = 12 1-10 तक की संख्याओं को बार-बार जोड़ कर गुणा की अवधारणा को समझना"},
+          {"type": "figure", "desc": "rows of dots in groups of three building the table of 3", "text": "3 का पहाड़ा 3 x 1 = 3 3 x 2 = 6 3 x 3 = 9 3 x 4 = 12 3 x 5 = 15 3 x 6 = 18 3 x 7 = 21 3 x 8 = 24 3 x 9 = 27 3 x 10 = 30 2,3 और 4 के गुणन तथ्य (पहाड़े) को निर्माण कर समझना"},
+          {"type": "figure", "desc": "24 flowers arranged in 4 groups of 6", "text": "24 फूल 1 2 3 4 प्रत्येक समूह में 6 फूल समूह की संख्या = 4 24 से 4 बार 6 फूलों के समूह निकाले गए हैं, तो समूहों की संख्या 4 है। 9 तक की संख्याओं का बराबर बँटवारा कर (ठोस वस्तु और चित्र और प्रतीक के साथ) भाग की अवधारणा को समझना"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+          {"type": "figure", "desc": "flow diagram: assessment tracker splits into two groups, both lead to the procedural-fluency label", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "23", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 23'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [], "sections": [
+          {"number": null, "heading": "समूह A", "minutes": null, "items": [
+            {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+            {"type": "figure", "desc": "speech bubble above four slips to be matched", "text": "उपयुक्त जोड़ी से मिलाकर समान गुणा तथ्यों को एक साथ रखें। 6 + 6 + 6 + 6 3 x 7 3 बार 7 4 बार 6"},
+            {"type": "figure", "desc": "number cards 1, 5, 9, a pile of pebbles, and three groups of five pebbles", "text": "1 5 9 5 के 3 समूह बनेंगे"}
+          ], "sections": []},
+          {"number": null, "heading": "समूह B", "minutes": null, "items": [
+            {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+          ], "sections": []}
+        ]},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "flow diagram: both groups lead to worksheet and weekly revision, then to the procedural-fluency label", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 4 कालांश 2 prints only a worksheet icon and the 'प्रक्रियात्मक प्रवाह' label (recorded as a figure)."
+}

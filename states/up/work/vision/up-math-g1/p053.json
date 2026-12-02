@@ -1,0 +1,38 @@
+{
+  "pdf_page": 53,
+  "printed_page": "51",
+  "page_kind": "plan",
+  "header": "सप्ताह 18 से 20",
+  "units": [],
+  "shared": [
+    {
+      "number": null, "heading": "सप्ताह 18 से 20", "minutes": null,
+      "items": [],
+      "sections": [
+        {"number": null, "heading": "सप्ताह 18", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3-संक्रिया"},
+           {"type": "bullet", "text": "1. 20 तक के घटाव को शाब्दिक प्रश्न के माध्यम से समझना"},
+           {"type": "bullet", "text": "2. जोड़ (योगफल 20 तक) और घटाव (दो अंक की संख्या से एक अंक की संख्या) के सम्बन्ध (20 तक की संख्याओं के साथ) को समझना"},
+           {"type": "bullet", "text": "3. 20 तक जोड़ और घटाव (दोनों पक्षों में मात्राओं को बराबर करते हुए) को समझना"}
+         ],
+         "sections": []},
+        {"number": null, "heading": "सप्ताह 19", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3 - मापन"},
+           {"type": "bullet", "text": "1. गैर मानक-गैर समान इकाइयों (उँगली, बित्ता आदि) का उपयोग कर लम्बाई/दूरी के मापन को समझना"},
+           {"type": "bullet", "text": "2. गैर मानक-गैर समान इकाइयों (बाहु, कदम आदि) का उपयोग कर मापन को समझना"},
+           {"type": "bullet", "text": "3. हल्का-भारी, सबसे हल्का और सबसे भारी को तुलना करते हुए समझना"}
+         ],
+         "sections": []},
+        {"number": null, "heading": "सप्ताह 20", "minutes": null,
+         "items": [
+           {"type": "bullet", "text": "सावधिक पुनरावृत्ति"}
+         ],
+         "sections": []}
+      ]
+    }
+  ],
+  "uncertain": [],
+  "notes": "Week-range overview page; the numbers '1.', '2.', '3.' are printed before each objective and kept in the item text."
+}

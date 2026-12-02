@@ -1,0 +1,22 @@
+{"pdf_page": 19, "figures": [
+  {"bbox": [0.09, 0.345, 0.305, 0.452],
+   "unit": {"week": "9", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Child with bottles in front and behind, and child with books on the right and left, with labels"},
+  {"bbox": [0.12, 0.49, 0.29, 0.565],
+   "unit": {"week": "9", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Boy with a pencil on his right side and the label 'पेंसिल को दाईं ओर रखो'"},
+  {"bbox": [0.085, 0.615, 0.295, 0.7],
+   "unit": {"week": "9", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with left and right hand prints"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "9", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: draw a blue bulb left and a yellow bulb right of a lamp, with lamp picture"}
+]}

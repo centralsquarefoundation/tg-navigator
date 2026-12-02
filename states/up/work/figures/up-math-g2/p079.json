@@ -1,0 +1,6 @@
+{"pdf_page": 79, "figures": [
+  {"bbox": [0.075, 0.338, 0.33, 0.46], "unit": {"week": "16", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": "दक्षता शिक्षण - मैं करूँ", "desc": "Bundles and loose sticks showing 24 + 15 = 39 with tens/ones columns"},
+  {"bbox": [0.075, 0.488, 0.31, 0.572], "unit": {"week": "16", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": "दक्षता शिक्षण - हम करें", "desc": "Bundles of ten and loose sticks with speech box 'हल करें: 23 + 34' split into tens and ones"},
+  {"bbox": [0.065, 0.605, 0.335, 0.705], "unit": {"week": "16", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": "दक्षता शिक्षण - आप करो", "desc": "Teacher beside board showing 24 + 34 and 35 + 41"},
+  {"bbox": [0.668, 0.82, 0.93, 0.875], "unit": {"week": "16", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": "70% से अधिक : अभ्यास कार्य", "desc": "Practice box: split into tens and ones and add 34 + 21, 46 + 33"}
+]}

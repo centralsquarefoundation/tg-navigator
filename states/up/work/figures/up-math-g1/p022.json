@@ -1,0 +1,22 @@
+{"pdf_page": 22, "figures": [
+  {"bbox": [0.09, 0.34, 0.315, 0.455],
+   "unit": {"week": "10", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Bottles matched one-to-one with lids, one bottle left without a lid, with label"},
+  {"bbox": [0.08, 0.487, 0.305, 0.57],
+   "unit": {"week": "10", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Children with black and white slips paired up, one child left alone"},
+  {"bbox": [0.065, 0.605, 0.33, 0.707],
+   "unit": {"week": "10", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with bats matched to balls"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "10", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: is there one pencil for each book? with pencils, books and yes/no boxes"}
+]}

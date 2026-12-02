@@ -106,6 +106,21 @@ function syncPickers() {
   const subjects = INDEX.guides.filter((g) => g.grade === GUIDE.grade);
   ss.innerHTML = subjects.map((g) => `<option value="${g.id}"${g.id === GUIDE.id ? ' selected' : ''}>${esc(subjectOf(g))}</option>`).join('');
 }
+// Other states published next to this one (deploy_pages.py writes ../states.json). Each state is its
+// own site at ../<id>/ with its own data and brand; choosing one opens that site.
+async function setupStatePicker() {
+  let states = [];
+  try { states = await getJSON('../states.json'); } catch { return; }
+  if (!Array.isArray(states) || states.length < 2) return;
+  const sel = $('#state-select');
+  sel.innerHTML = states.map((s) => `<option value="${esc(s.id)}"${s.id === INDEX.state.id ? ' selected' : ''}>${esc(L(s.label))}</option>`).join('');
+  sel.closest('label').hidden = false;
+  sel.addEventListener('change', (e) => {
+    const id = e.target.value;
+    if (id !== INDEX.state.id) location.href = `../${encodeURIComponent(id)}/${location.search}`;
+  });
+}
+function rememberState() { try { localStorage.setItem('tg:lastState', INDEX.state.id); } catch { /* private mode */ } }
 function setupPickers() {
   $('#grade-select').addEventListener('change', async (e) => {
     const grade = Number(e.target.value);
@@ -583,7 +598,7 @@ function viewPage(doc, n, from) {
 function viewGuide() {
   return `<h1>${t('मूल संदर्शिका', 'Original guide')}</h1>
   <p class="muted">${esc(gradeOf(GUIDE))} · ${esc(subjectOf(GUIDE))}. ${t('संदर्शिका के मूल पृष्ठ, जैसे छपे हैं।', 'The guide pages as printed.')}</p>
-  ${(GUIDE.sections || []).map((s) => `<a class="lesson-card" href="#/page/${s.doc || GUIDE.doc}/${s.pages[0]}"><span class="kicker">PDF ${t('पृष्ठ', 'pages')} ${s.pages[0]}–${s.pages[1]}</span><span class="summary">${esc(L(s.title))}</span><span class="open">${t('पृष्ठ खोलें →', 'Open pages →')}</span></a>`).join('')}
+  ${(GUIDE.sections || []).map((s) => `<a class="lesson-card" href="#/page/${s.doc || GUIDE.doc}/${s.pages[0]}"><span class="kicker">PDF ${t('पृष्ठ', s.pages[0] === s.pages[1] ? 'page' : 'pages')} ${s.pages[0] === s.pages[1] ? s.pages[0] : `${s.pages[0]}–${s.pages[1]}`}</span><span class="summary">${esc(L(s.title))}</span><span class="open">${t('पृष्ठ खोलें →', 'Open pages →')}</span></a>`).join('')}
   ${footer()}`;
 }
 
@@ -763,7 +778,8 @@ async function start() {
     return;
   }
   store = loadStore();
-  applyBrand(); applyScale(); setupPickers();
+  applyBrand(); applyScale(); setupPickers(); rememberState();
+  setupStatePicker();
   // a deep link to a lesson opens that lesson's guide directly (no download of the last-used guide first)
   const linked = (location.hash.match(/^#\/(?:lesson|teach)\/([^?/]+)/) || [])[1];
   await useGuide((linked && guideForLesson(linked)?.id) || store.data.guide || INDEX.guides[0].id);

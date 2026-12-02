@@ -1,0 +1,12 @@
+{"pdf_page": 108, "figures": [
+  {"bbox": [0.1, 0.338, 0.34, 0.457],
+   "unit": {"week": "24", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Calendar page for July with notes on days, months and 12 months in a year"},
+  {"bbox": [0.068, 0.612, 0.32, 0.705],
+   "unit": {"week": "24", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher at board with jumbled month and weekday names"}
+]}

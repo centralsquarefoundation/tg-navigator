@@ -1,0 +1,12 @@
+{"pdf_page": 35, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "5", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board showing towers of stacked coloured blocks; teacher and children below"},
+  {"bbox": [0.09, 0.64, 0.33, 0.72],
+   "unit": {"week": "5", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Teacher pointing at a board with names सूरज, संध्या, विजय, संजय, सुमनलता, राहुल and 'सबसे लंबे नामों की संख्या कितनी है'"}
+]}

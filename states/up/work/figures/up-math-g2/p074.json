@@ -1,0 +1,17 @@
+{"pdf_page": 74, "figures": [
+  {"bbox": [0.075, 0.344, 0.335, 0.453],
+   "unit": {"week": "15", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Tens-ones tables adding 25 + 13: first add ones, then add tens, answer 38"},
+  {"bbox": [0.072, 0.488, 0.335, 0.575],
+   "unit": {"week": "15", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Cards 23 + 5 and 35 + 12 to match with answer cards 28 and 47"},
+  {"bbox": [0.127, 0.607, 0.33, 0.693],
+   "unit": {"week": "15", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Board with column sums 24 + 4, 32 + 17, 34 + 13"}
+]}

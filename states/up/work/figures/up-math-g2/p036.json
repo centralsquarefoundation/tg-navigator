@@ -1,0 +1,6 @@
+{"pdf_page": 36, "figures": [
+  {"bbox": [0.075, 0.34, 0.335, 0.46], "unit": {"week": "5", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Oranges counted one by one versus in groups of 10, with captions"},
+  {"bbox": [0.07, 0.485, 0.33, 0.578], "unit": {"week": "5", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Number 26 shown as 26 single sticks and as 2 bundles of 10 and 6 sticks"},
+  {"bbox": [0.07, 0.605, 0.33, 0.705], "unit": {"week": "5", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at board with rows of leaves to count in groups of 10"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "5", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Dots to circle in groups of 10 with an answer box"}
+]}

@@ -1,0 +1,9 @@
+{"pdf_page": 38, "figures": [
+  {"bbox": [0.16, 0.395, 0.345, 0.49], "unit": {"week": "5", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "12 coloured blocks counted one by one, then in groups of 2, 3 and 4"},
+  {"bbox": [0.39, 0.395, 0.6, 0.477], "unit": {"week": "5", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Oranges counted one by one versus in groups of 10, with captions"},
+  {"bbox": [0.66, 0.38, 0.85, 0.48], "unit": {"week": "5", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "4 bundles of 10 matchsticks and 2 loose sticks = 42"},
+  {"bbox": [0.18, 0.56, 0.75, 0.62], "unit": {"week": "5", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural fluency"},
+  {"bbox": [0.2, 0.745, 0.425, 0.83], "unit": {"week": "5", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Number card 5 and bundles of 5 matchsticks counted 5, 10, 15 ... 30"},
+  {"bbox": [0.425, 0.74, 0.655, 0.83], "unit": {"week": "5", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Number card 32 matched to 3 bundles and 2 loose sticks"},
+  {"bbox": [0.2, 0.835, 0.76, 0.89], "unit": {"week": "5", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet weekly revision to procedural fluency"}
+]}

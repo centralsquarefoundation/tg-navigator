@@ -1,0 +1,121 @@
+{
+  "pdf_page": 44,
+  "printed_page": "42",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "15", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 15'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 41 से 45 और 50 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 47 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "worksheet icon and a 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "15", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 15'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+            {"type": "figure", "desc": "cards 11 → 20; numbers 11 to 20 forward and 20 to 11 backward", "text": "11 20 11 12 13 14 15 16 17 18 19 20 20 19 18 17 16 15 14 13 12 11 1 – 20 तक की संख्याओं को लिखना और आगे व पीछे के क्रम को समझना"},
+            {"type": "figure", "desc": "dot pictures comparing 12 and 18", "text": "कौन-सी संख्या बड़ी हैं? 12 या 18 12 और 18 और 10 के बराबर समूह है 8 इकाई बड़ी है संख्या 18 बड़ी है। 1 – 20 तक की संख्याओं (चित्रों और प्रतीकों के साथ) की तुलना को बड़े/छोटे उचित शब्दों के उपयोग के साथ समझना"},
+            {"type": "figure", "desc": "6 pebbles plus 2 pebbles counted on to 8", "text": "जोड़ : 6 और 2 6 7 8 8 1 – 9 की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) के जोड़ (Count on) को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+            {"type": "figure", "desc": "flow: assessment tracker splits into groups A and B, both leading to procedural fluency", "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "15", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 15'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "समूह A", "minutes": null,
+              "items": [
+                {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+                {"type": "figure", "desc": "number slips grid; ring of flowers with addition prompts", "text": "15 18 7 12 5 20 1 19 दो पर्चियाँ उठाएँगे, संख्याओं की तुलना करेंगे जोड़ें : 8 और 1 जोड़ें : 3 और 6 जोड़ें : 1 और 7"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "समूह B", "minutes": null,
+              "items": [
+                {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "flow: groups A and B lead to worksheet / weekly revision, then to procedural fluency", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 6 कालांश 2 prints 'समूह A' / 'समूह B' only as labels feeding a flow diagram, kept as one figure item. Day 5 objective caption for the comparison picture reads 'बड़े/छोटे उचित शब्दों' (differs from day-2 title 'बड़े/छोटे शब्दों'); copied as printed."
+}

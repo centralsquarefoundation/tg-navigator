@@ -1,0 +1,92 @@
+{
+  "pdf_page": 108,
+  "printed_page": "106",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "24", "day": "2"},
+      "keys_evidence": "calendar badge 'सप्ताह 24' / 'दिवस 02'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "शिक्षण उद्देश्य : 500 रुपये तक की राशियों के साथ जोड़ और घटाव से जुड़े इबारती प्रश्न हल करना।",
+        "संसाधन : खेल मुद्रा, भारतीय मुद्रा, पोस्टर।",
+        "नये शब्द : कितना जोड़ेंगे, कितना बचेगा, कुल खर्च।",
+        "आवश्यक पूर्व ज्ञान : नोटों और सिक्कों की पहचान, तीन अंकीय जोड़-घटाव की समझ।",
+        "सामान्य भूल : इबारती प्रश्न में जोड़ और घटाव की पहचान नहीं कर पाते हैं।",
+        "पाठ्यपुस्तक : पाठ 12। कुछ लेना, कुछ देना। पृष्ठ 150–164",
+        "निपुण कोड: M-302.2"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": "गणितीय बातचीत:", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Teacher talking with three children; an empty speech bubble.", "text": ""},
+               {"type": "bullet", "text": "पाठ 12, पेज 160 में बने चित्र ‘दुकान’ पर बातचीत करें।"},
+               {"type": "bullet", "text": "आप दुकान से क्या-क्या सामान खरीदते हैं ?"},
+               {"type": "bullet", "text": "बच्चों को उनके अनुभव साझा करने को कहें।"},
+               {"type": "bullet", "text": "यदि आपने दुकानदार से 55 रुपये के केले खरीदे और दुकानदार को 100 रुपये दिए तो वह आपको कितने रुपये वापस करेगा ?"},
+               {"type": "bullet", "text": "आपने इसे कैसे पता किया ?"},
+               {"type": "bullet", "text": "दुकानदार इसे कैसे करता है ?"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: मैं करूँ", "minutes": "7",
+             "items": [
+               {"type": "figure", "desc": "Board showing an Indian currency poster with notes and coins beside a teacher; arrow to three children reading books.", "text": ""},
+               {"type": "bullet", "text": "मैं बच्चों के साथ एक प्रश्न पर बातचीत करूंगा।"},
+               {"type": "bullet", "text": "सुबह रहीम चाचा के पास 120 रुपये थे। दोपहर तक उनके पास 350 रुपये हो गए। उन्होंने सुबह से कितने रुपये कमाए हैं ?"},
+               {"type": "bullet", "text": "इस समस्या के लिए बॉक्स आरेख बनाऊँगा (पाठ 12, पेज 160)"},
+               {"type": "bullet", "text": "रहीम चाचा ने 200 से ज्यादा कमाए या कम ?"},
+               {"type": "bullet", "text": "मैं बच्चों को भारतीय मुद्रा पोस्टर को दिखाकर समझाऊंगा।"},
+               {"type": "bullet", "text": "खेल मुद्रा एवं संख्या रेखा की मदद से इस प्रश्न का उत्तर निकाल कर दिखाऊंगा।"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: हम करें", "minutes": "13",
+             "items": [
+               {"type": "bullet", "text": "शिक्षक बच्चों को 4-4 के समूह में बांटें और प्रत्येक समूह को प्रश्न दें।"},
+               {"type": "bullet", "text": "महेश अंकल ने 140 रुपये का चावल और 115 रुपये की चीनी बेची। इस बिक्री से उन्होंने कितना पैसा कमाया है ?"},
+               {"type": "bullet", "text": "बच्चों को समस्या के लिए बॉक्स आरेख तथा संख्या रेखा बनाकर उत्तर बताने को कहें।"},
+               {"type": "bullet", "text": "इसके बाद खेल मुद्रा का उपयोग करके उत्तर खोजने को कहें।"},
+               {"type": "bullet", "text": "महेश अंकल को आज 311 रुपये की कमाई हुई है। अगर उनकी लागत 129 रुपये है तो उन्हें कितना फायदा हुआ ? बॉक्स आरेख तथा संख्या रेखा बनाकर उत्तर बताने को कहें।"}
+             ], "sections": []},
+            {"number": null, "heading": "दक्षता शिक्षण: आप करो", "minutes": "10",
+             "items": [
+               {"type": "figure", "desc": "Green board showing a 200 rupee note, teacher pointing.", "text": ""},
+               {"type": "bullet", "text": "शिक्षक बोर्ड पर प्रश्न लिखकर हल करने को कहें।"},
+               {"type": "bullet", "text": "मीरा ने टिकट खरीदने के लिए 200 रुपये का नोट दिया है। यदि टिकट का दाम 119 रुपये हो तो उसे कितने रुपये वापस मिले ?"},
+               {"type": "bullet", "text": "मेरे पास 175 रुपये हैं और मुझे 300 रुपये की वस्तु लेनी हैं तो मेरे पास कितने रुपये कम हैं ?"},
+               {"type": "table", "rows": [["क्या 70 % छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "उन बच्चों को चिह्नित करें और उनपर अगले 2 कालांशों में विशेष ध्यान दें।"]]}
+             ], "sections": []}
+          ]
+        },
+        {
+          "number": "2", "heading": "दक्षता अभ्यास कार्यपत्रक 2 + प्रक्रियात्मक प्रवाह", "minutes": "40",
+          "items": [{"type": "text", "text": "आप स्वयं करो"}],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल : 2 | लेन-देन का खेल", "minutes": "40",
+          "items": [
+            {"type": "figure", "desc": "Teacher gesturing towards three children.", "text": ""},
+            {"type": "bullet", "text": "दो बच्चों को दुकानदार के रूप में चुनें।"},
+            {"type": "bullet", "text": "उन्हें कक्षा में उपलब्ध सामान (पेंसिल, रबड़, आदि) एवं खेल मुद्रा के रूप में कुछ राशि दें।"},
+            {"type": "bullet", "text": "अन्य बच्चों को भी खेल मुद्रा दें।"},
+            {"type": "bullet", "text": "बच्चों को दुकान में जाकर सामान खरीदने को कहें।"},
+            {"type": "bullet", "text": "बच्चों को लेन-देन का हिसाब बताने को कहें।"},
+            {"type": "bullet", "text": "दुकानदार को पूरे दिन का हिसाब बताने को कहें।"}
+          ],
+          "sections": [
+            {"number": null, "heading": null, "minutes": "20",
+             "items": [{"type": "bullet", "text": "गणित खेल के पश्चात चिह्नित बच्चों के साथ रिमीडियल कार्य करें।"}],
+             "sections": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": ["Currency poster in 'मैं करूँ' and banknote in 'आप करो' have tiny labels (poster title, '500'); too small to read reliably, left out of figure text."],
+  "notes": "In 'आप करो' the '175 रुपये' question wraps from the left column into the right column above the 70% box; joined as one item."
+}

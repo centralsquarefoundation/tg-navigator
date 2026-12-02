@@ -1,0 +1,22 @@
+{"pdf_page": 79, "figures": [
+  {"bbox": [0.088, 0.33, 0.31, 0.457],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Bowl of fruits with a table: सेब 8, केले 6, संतरे 6, अंगूर 5"},
+  {"bbox": [0.068, 0.486, 0.315, 0.574],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Box with balls, sticks, pencils and a bottle to count"},
+  {"bbox": [0.062, 0.606, 0.333, 0.712],
+   "unit": {"week": "24", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with drawings of flowers, leaves, balls and pencils"},
+  {"bbox": [0.672, 0.818, 0.93, 0.875],
+   "unit": {"week": "24", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: three bats and five balls; the number of balls is more than bats by ___"}
+]}

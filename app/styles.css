@@ -2,7 +2,7 @@
  * No brand colours here. publish.py writes them into index.html as :root tokens from data:
  *   state.json brand.colors      --brand, --accent (+ derived --brand-tint, --on-brand, --brand-ink …)
  *   profile print_colors         per-guide lesson band and section band colours, as printed in the guide
- * The values below are only the app's neutral UI colours and a fallback section palette.
+ * The values below are only the app's neutral UI colours.
  * Type and touch sizes follow the inspiration project's teacher-tested rules:
  * body 17px/1.65, no text under 13px, controls ≥ 48px, 3px focus ring, no horizontal scroll at 320px. */
 
@@ -24,13 +24,8 @@
   --ok: #00805f;
   --ok-tint: #e3f6ef;
   --warn-tint: #fff1e6;
-  /* section bands, in printed order (CSF secondary palette, tinted for reading) */
-  --band-1: #ffd400; --band-1-tint: #fffbe0;
-  --band-2: #8fbaff; --band-2-tint: #eef4ff;
-  --band-3: #00cc99; --band-3-tint: #e6faf4;
-  --band-4: #ff6600; --band-4-tint: #fff0e6;
-  --band-5: #7030a0; --band-5-tint: #f4ecfa;
-  --on-band-1: var(--ink); --on-band-2: var(--ink); --on-band-3: var(--ink); --on-band-4: var(--ink); --on-band-5: #fff;
+  --warn: #b4530f;
+  /* --band-1 … --band-5 (fallback section colours) come from the state brand: see engine/theme.py */
   --radius: 12px;
   --radius-s: 8px;
   --shadow: 0 1px 2px rgba(15, 31, 51, .08), 0 2px 8px rgba(15, 31, 51, .06);
@@ -55,19 +50,22 @@ a { color: var(--brand-ink); }
 
 /* ---------- header ---------- */
 .top { position: sticky; top: 0; z-index: 20; background: var(--brand); color: var(--on-brand); box-shadow: var(--shadow); }
-.brand-row { display: flex; align-items: center; gap: 8px; padding: 8px 12px 6px; flex-wrap: wrap; max-width: 860px; margin: 0 auto; }
-.brand { display: flex; align-items: center; gap: 8px; color: var(--on-brand); text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; flex: 1 1 auto; min-width: 0; }
+.brand-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand size" "pick pick"; align-items: center; gap: 6px 8px; padding: 8px 12px 6px; max-width: 860px; margin: 0 auto; }
+/* The header has the same shape in every state: logos + title, text size, then the pickers.
+   Nothing here depends on how many logos a state has or how long its name is (they only wrap
+   inside their own cell), so pickers never move between states. */
+.brand { grid-area: brand; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--on-brand); text-decoration: none; font-weight: 700; font-size: calc(18px * var(--text-scale)); min-height: 44px; min-width: 0; }
 .brand-logos { display: flex; align-items: center; gap: 6px; flex: none; }
 .brand-logos img { height: 38px; width: auto; background: #fff; border-radius: 8px; padding: 2px; }
-.brand-name { line-height: 1.2; overflow: hidden; text-overflow: ellipsis; }
+.brand-name { line-height: 1.2; min-width: 0; flex: 1 1 12em; }
 .brand-name small { display: block; font-weight: 500; font-size: 13px; opacity: .85; }
-.pickers { display: flex; gap: 6px; flex: 1 1 100%; }
+.pickers { grid-area: pick; display: flex; gap: 6px; }
 .pickers label { flex: 1 1 0; min-width: 0; }
 .pickers select { width: 100%; min-height: 44px; border: 0; border-radius: var(--radius-s); padding: 4px 8px; font: inherit; font-size: var(--fs-small); font-weight: 600; color: var(--ink); background: #fff; }
 .tabs { display: flex; max-width: 860px; margin: 0 auto; }
 .tabs a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; color: var(--on-brand); text-decoration: none; font-weight: 600; font-size: var(--fs-small); border-bottom: 4px solid transparent; }
 .tabs a[aria-current="page"] { border-bottom-color: var(--accent); }
-@media (min-width: 600px) { .pickers { flex: 0 1 380px; } }
+@media (min-width: 900px) { .brand-row { grid-template-columns: minmax(0, 1fr) auto minmax(0, 400px); grid-template-areas: "brand size pick"; } }
 
 /* ---------- layout ---------- */
 main { max-width: 860px; margin: 0 auto; padding: 14px 12px 96px; }
@@ -121,7 +119,7 @@ p { margin: 0 0 10px; }
 .prevnext a { min-height: 44px; display: inline-flex; align-items: center; font-weight: 700; font-size: var(--fs-small); }
 .chips { position: sticky; top: var(--header-h, 140px); z-index: 10; display: flex; gap: 6px; overflow-x: auto; padding: 8px 2px; background: var(--bg); scrollbar-width: none; }
 .chips a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
-.notice { background: var(--warn-tint); border-left: 5px solid var(--band-4); padding: 10px 12px; border-radius: var(--radius-s); margin: 0 0 12px; font-size: var(--fs-small); }
+.notice { background: var(--warn-tint); border-left: 5px solid var(--warn); padding: 10px 12px; border-radius: var(--radius-s); margin: 0 0 12px; font-size: var(--fs-small); }
 .section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 12px; overflow: hidden; box-shadow: var(--shadow); scroll-margin-top: calc(var(--header-h, 140px) + 60px); }
 .section > header { display: flex; align-items: baseline; gap: 8px; padding: 10px 14px; background: var(--band); color: var(--on-band, var(--ink)); }
 .section > header .n { font-weight: 800; }
@@ -219,7 +217,7 @@ mark { background: var(--accent-tint); }
 .teach-nav .btn { flex: 1 1 0; }
 
 /* ---------- usability review fixes ---------- */
-.textsize { display: flex; gap: 4px; flex: none; }
+.textsize { grid-area: size; display: flex; gap: 4px; }
 .textsize button { min-width: 44px; min-height: 44px; border: 1px solid rgba(255, 255, 255, .6); background: transparent; color: var(--on-brand); border-color: currentColor; border-radius: var(--radius-s); font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
 body.teach-mode .top { display: none; }
 body.teach-mode .teach { padding-top: 8px; }

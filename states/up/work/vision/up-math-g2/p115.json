@@ -1,0 +1,124 @@
+{
+  "pdf_page": 115,
+  "printed_page": "113",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "25", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 25'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 123-129 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 129 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Worksheet icon and a 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "25", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 25'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+            {"type": "figure", "desc": "Coloured blocks beside a table of block counts by colour", "text": "रंग बॉक्स की संख्या 7 5 7 8 5"},
+            {"type": "text", "text": "परिवेश और चित्र से सूचनाओं को एकत्रित करने की प्रक्रिया और उनके वर्गीकरण को समझना"},
+            {"type": "figure", "desc": "Pictograph of smiley faces above cauliflower, brinjal, carrot and tomato", "text": "बच्चों की संख्या"},
+            {"type": "text", "text": "परिवेश और चित्र से एकत्रित और वर्गीकृत किए गए सूचनाओं की तुलना को समझना"},
+            {"type": "figure", "desc": "Square paper folded and torn into half and quarter", "text": "‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’ ‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’"},
+            {"type": "text", "text": "वस्तुओं का उपयोग कर आधे/चौथाई/पूरे और इनके आपसी सम्बन्ध को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Flow: assessment worksheet and tracker splitting into groups A and B, leading to procedural fluency", "text": "आकलन : कार्यपत्रक मैंने सीख लिया आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "25", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 25'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "समूह A", "minutes": null,
+              "items": [
+                {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+                {"type": "figure", "desc": "Table of fruits (pictures) and number of children, with a speech bubble", "text": "फल बच्चों की संख्या 2 6 7 3 आपस में चर्चा करके अपने पसंदीदा फल के आधार पर तालिका बनाएं"},
+                {"type": "figure", "desc": "Pictures of a half-filled glass, half an orange, a whole watermelon, a half-filled bottle, a pencil and half a computer screen", "text": "भाग या पूरा? भाग को पूरा कीजिए -"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "समूह B", "minutes": null,
+              "items": [
+                {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Flow: groups A and B to worksheet and weekly revision, then procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 5 कालांश 1 objective captions (target icon) are written as text items after each picture."
+}

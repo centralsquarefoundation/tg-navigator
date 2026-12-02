@@ -1,0 +1,22 @@
+{"pdf_page": 78, "figures": [
+  {"bbox": [0.064, 0.343, 0.345, 0.458],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Garden scene with trees, pond, children playing, a bench and a bicycle"},
+  {"bbox": [0.08, 0.485, 0.328, 0.575],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Shelf with baskets of different fruits"},
+  {"bbox": [0.075, 0.607, 0.343, 0.712],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with drawings of a pencil box, eraser, pencil, pen, ball and car"},
+  {"bbox": [0.672, 0.818, 0.93, 0.875],
+   "unit": {"week": "24", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: circle the things that come from trees (orange, lollipop, banana, apple, strawberry, carrot)"}
+]}

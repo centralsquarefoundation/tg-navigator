@@ -1,0 +1,126 @@
+{
+  "pdf_page": 114,
+  "printed_page": "112",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "25", "day": "3"},
+      "keys_evidence": "calendar badge 'सप्ताह 25' / 'दिवस 3'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "वस्तुओं का उपयोग कर आधे/चौथाई/पूरे और इनके आपसी सम्बन्ध को समझना",
+        "संसाधन : बोर्ड, चॉक, चौकोर कागज़।",
+        "नए शब्द : आधा, पूरा, हिस्सा, भाग, एक-चौथाई।",
+        "आवश्यक पूर्व ज्ञान : बच्चे दैनिक जीवन में वस्तुओं के बँटवारे से परिचित हैं।",
+        "सामान्य भूल : प्रतीकात्मक रूप में सही से न दिखा पाना, दो हिस्से बराबर न कर पाना।",
+        "पाठ्यपुस्तक : -",
+        "निपुण कोड : M 204.2"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": "गणितीय बातचीत और दक्षता शिक्षण", "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत", "minutes": "10",
+              "items": [
+                {"type": "bullet", "text": "शिक्षक हाव-भाव के साथ कविता करवाएँ।"},
+                {"type": "bullet", "text": "बाबा लाये एक तरबूज, बोले छक कर खाओ खूब। उस घर में हैं लड़के चार, कैसे बाँटें करें विचार, बाबा बोले आओ करें बराबर टुकड़े चार, अलग-अलग तुम खाओ भाई, इसको कहते हैं चौथाई।"},
+                {"type": "bullet", "text": "अलग-अलग फलों में आधा और पूरा कैसे दिखता है, इस पर चर्चा करें।"},
+                {"type": "bullet", "text": "एक पूरे में कितने आधे?"},
+                {"type": "bullet", "text": "कितने आधे में एक पूरा?"},
+                {"type": "bullet", "text": "एक पूरे में कितने चौथाई?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "A square paper folded into half and then quarter; and a paper torn into two halves and then four quarters", "text": "‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’ ‘पूरा’ → ‘आधा’ → ‘एक-चौथाई’"},
+                {"type": "bullet", "text": "एक चौकोर कागज़ दिखाएँ और आधा मोड़कर कहें : ‘यह भाग पूरे कागज़ का आधा हिस्सा है।’"},
+                {"type": "bullet", "text": "फिर एक बार और मोड़कर कहें, ‘यह भाग पूरे कागज़ का एक-चौथाई हिस्सा है।’"},
+                {"type": "bullet", "text": "अब पूरे कागज़ को दो बराबर भागों में फाड़ें और समझाएँ, ‘दो आधे हिस्से मिलकर एक पूरा बनाते हैं।’"},
+                {"type": "bullet", "text": "इन आधे भागों को फिर से दो हिस्सों में फाड़कर बताएँ, ‘चार एक-चौथाई मिलकर एक पूरा बनाते हैं।’"},
+                {"type": "bullet", "text": "इसे बोर्ड पर चौकोर आकृति बनाकर शेडिंग से दिखाएँ।"},
+                {"type": "bullet", "text": "दो आधे मिलकर क्या बनाते हैं? क्या एक आधा, दो चौथाई के बराबर होता है?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
+              "items": [
+                {"type": "figure", "desc": "Pictures of a half-filled glass, half an orange, a whole watermelon, a half-filled bottle, a pencil and half a computer screen", "text": "भाग या पूरा? भाग को पूरा कीजिए -"},
+                {"type": "bullet", "text": "2-2 बच्चों की जोड़ियाँ बनाएँ।"},
+                {"type": "bullet", "text": "बच्चों को ऐसी तस्वीरें दें जो आधा, पूरा, या एक-चौथाई भाग दर्शाती हों।"},
+                {"type": "bullet", "text": "जोड़ियों में बच्चे पहचानेंगे कि दी गई तस्वीर आधी है, पूरी है या एक-चौथाई है।"},
+                {"type": "bullet", "text": "अगर चित्र आधा या एक-चौथाई है, तो बच्चे बताएँगे कि पूरा बनाने के लिए ऐसे कितने हिस्सों की आवश्यकता होगी।"},
+                {"type": "bullet", "text": "अगर यह आधा या एक-चौथाई है, तो पूरा बनाने के लिए कितने आधे हिस्से चाहिए?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "Teacher beside a green board with partial drawings of a butterfly, umbrella, apple, pencil, kite and other shapes", "text": null},
+                {"type": "bullet", "text": "बोर्ड पर कुछ चित्र बनाएँ, कुछ आधे, कुछ एक-चौथाई, और कुछ पूरे।"},
+                {"type": "bullet", "text": "बच्चों को बोर्ड पर बुलाकर यह पहचानने को कहें कि चित्र आधा है, एक-चौथाई है या पूरा। बाकी बच्चे वही अभ्यास अपनी कॉपी में करेंगे।"},
+                {"type": "bullet", "text": "एक पूरे में कितने चौथाई होते हैं?"},
+                {"type": "bullet", "text": "चार आधे मिलकर कितने बनेंगे? कैसे?"},
+                {"type": "table", "rows": [["क्या 70% छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "रिमीडियल कार्य के लिए बच्चों की पहचान करें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "कार्यपत्रक + प्रक्रियात्मक प्रवाह अभ्यास", "minutes": "30+10",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल एवं रिमीडियल कार्य", "minutes": "20+20",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणित खेल", "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "3-3 बच्चों के समूह बनाएँ।"},
+                {"type": "bullet", "text": "आधा, पूरा, चौथाई वाले 36 कार्ड बनाएँ।"},
+                {"type": "bullet", "text": "प्रत्येक समूह को 12 मिलेजुले कार्ड दें।"},
+                {"type": "bullet", "text": "सभी समूह में पहले 4 कार्ड रखें।"},
+                {"type": "bullet", "text": "फिर दो कार्ड मिलाकर एक नया कार्ड बनाने को कहें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "70% से कम : रिमीडियल कार्य", "minutes": null,
+              "items": [
+                {"type": "bullet", "text": "इस समूह के बच्चों के साथ आज की गई ‘हम करें’ गतिविधि को पुन: करवाएँ।"},
+                {"type": "bullet", "text": "गतिविधि के दौरान बच्चों को सक्रिय सहयोग दें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
+              "items": [
+                {"type": "figure", "desc": "A square, an oval and a rectangle to shade", "text": "एक चौथाई भाग को पेंसिल से शेड कीजिए -"},
+                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "गणितीय बातचीत: the poem (italic) runs from the left column into the middle column; joined as one bullet",
+    "आप करो: 'चार आधे मिलकर कितने बनेंगे? कैसे?' has a plain • bullet, not a '?' icon"
+  ],
+  "notes": "Several bullets continue from the middle column into the right column (गणितीय बातचीत, हम करें); each joined as one item."
+}

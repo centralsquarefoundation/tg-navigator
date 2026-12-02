@@ -1,0 +1,63 @@
+{
+  "pdf_page": 18,
+  "printed_page": "16",
+  "page_kind": "plan",
+  "header": "सप्ताह 1 से 6",
+  "units": [],
+  "shared": [
+    {
+      "number": null,
+      "heading": "सप्ताह 1 से 6 पुनरावृत्ति कार्य",
+      "minutes": null,
+      "items": [],
+      "sections": [
+        {"number": null, "heading": "सप्ताह 1", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संख्या पूर्व अवधारणा"},
+           {"type": "bullet", "text": "1. दूर-पास और ऊपर-नीचे की अवधारणा को समझना"},
+           {"type": "bullet", "text": "2. दाएं-बाएं और आगे-पीछे की अवधारणा को समझना"},
+           {"type": "bullet", "text": "3. वर्गीकरण और क्रम को समझना"}
+         ], "sections": []},
+        {"number": null, "heading": "सप्ताह 2", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संख्या ज्ञान"},
+           {"type": "bullet", "text": "1. 10 के समहू में गिनती (टेन फ्रेम) को समझना"},
+           {"type": "bullet", "text": "2. 1 - 20 तक की संख्या (ठोस वस्तुओ और चित्रों के साथ) की गिनती (कविता/कहानी का निर्माण) को समझना"},
+           {"type": "bullet", "text": "3. 1 से 20 तक के संख्याओं की गिनती को गिनने के सिद्धांत (Order irrelevency and abstraction) के साथ समझना"}
+         ], "sections": []},
+        {"number": null, "heading": "सप्ताह 3", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संक्रिया"},
+           {"type": "bullet", "text": "1. 20 तक के जोड़ (ठोस वस्तुओं और चित्रों के साथ) को समझना"},
+           {"type": "bullet", "text": "2. 20 तक के जोड़ को शाब्दिक प्रश्न के माध्यम से समझना"},
+           {"type": "bullet", "text": "3. 20 तक के घटाव (ठोस वस्तुओं और चित्रों के साथ) को समझना"}
+         ], "sections": []},
+        {"number": null, "heading": "सप्ताह 4", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संक्रिया"},
+           {"type": "bullet", "text": "1. 20 तक के घटाव को शाब्दिक प्रश्न के माध्यम से समझना"},
+           {"type": "bullet", "text": "2. जोड़ (योगफल 20 तक) और घटाव (दो अंक की संख्या से 1 एक अंक की संख्या) के सम्बन्ध (20 तक की संख्याओं के साथ) को समझना"},
+           {"type": "bullet", "text": "3. 20 तक जोड़ और घटाव (दोनों पक्षों में मात्राओं को बराबर करते हुए) को समझना"}
+         ], "sections": []},
+        {"number": null, "heading": "सप्ताह 5", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संख्या ज्ञान"},
+           {"type": "bullet", "text": "1. बंडल (2,3,4,5 और 10) बनाना और समझना"},
+           {"type": "bullet", "text": "2. 10-10 के बंडल में 100 तक की संख्याओं (20, 30, 40, 50, 60, 70, 80, 90, 100) गिनती को समझना"},
+           {"type": "bullet", "text": "3. स्थानीयमान प्रणाली में शून्य के उपयोग को समझना"}
+         ], "sections": []},
+        {"number": null, "heading": "सप्ताह 6", "minutes": null,
+         "items": [
+           {"type": "text", "text": "1, 2 व 3- संख्या ज्ञान"},
+           {"type": "bullet", "text": "1. 50 तक की संख्याओं (ठोस वस्तुओं और चित्रों के साथ) को खुले और 10 के बंडल में समझना"},
+           {"type": "bullet", "text": "2. 50 तक की संख्याओं (चित्रों और प्रतीक के साथ) को इकाई और दहाई में समझना"},
+           {"type": "bullet", "text": "3. 50 तक की संख्याओं (चित्रों और प्रतीक के साथ) की तुलना को समझना"}
+         ], "sections": []}
+      ]
+    }
+  ],
+  "uncertain": [
+    "सप्ताह 2 item 2: 'वस्तुओ' appears printed without anusvara; copied as seen."
+  ],
+  "notes": "Big title 'सप्ताह 1 से 6'; the calendar badge beside 'पुनरावृत्ति कार्य' prints 'सप्ताह 1 से 4' although six week circles follow. Week circles print 'सप्ताह' and the number on two lines."
+}

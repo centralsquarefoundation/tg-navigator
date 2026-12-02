@@ -1,0 +1,22 @@
+{"pdf_page": 101, "figures": [
+  {"bbox": [0.09, 0.34, 0.32, 0.458],
+   "unit": {"week": "22", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Simple balance with two pans, then book on one pan and pencil on the other, book side lower"},
+  {"bbox": [0.1, 0.485, 0.305, 0.578],
+   "unit": {"week": "22", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Pairs of objects (pencil/book, balls, full/empty bottle, bottle/clay) and a light/heavy table"},
+  {"bbox": [0.07, 0.605, 0.33, 0.705],
+   "unit": {"week": "22", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: paper-bottle, rubber ball-balloon, book-chalk"},
+  {"bbox": [0.675, 0.822, 0.93, 0.875],
+   "unit": {"week": "22", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": "वस्तुओं को तराजू में रखकर संतुलित कीजिए -",
+   "desc": "Balance with four apples on one side and two apples plus an empty box on the other"}
+]}

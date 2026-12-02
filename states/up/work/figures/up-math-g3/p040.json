@@ -1,0 +1,17 @@
+{"pdf_page": 40, "figures": [
+  {"bbox": [0.11, 0.225, 0.25, 0.34],
+   "unit": {"week": "6", "day": "2"},
+   "section": "गणितीय बातचीत:",
+   "after_text": null,
+   "desc": "Three concentric circles labelled सौ, दस and खुले drawn on the floor"},
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "6", "day": "2"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board showing 145 as one hundred-bundle, four ten-bundles and five loose sticks; teacher and children below"},
+  {"bbox": [0.09, 0.64, 0.33, 0.72],
+   "unit": {"week": "6", "day": "2"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Teacher pointing at a board showing 114 as one hundred-bundle, one ten-bundle and four loose sticks"}
+]}

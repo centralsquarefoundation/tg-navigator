@@ -1,0 +1,22 @@
+{"pdf_page": 112, "figures": [
+  {"bbox": [0.09, 0.342, 0.32, 0.457],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Coloured blocks with a table of block counts by colour"},
+  {"bbox": [0.1, 0.483, 0.33, 0.578],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Table of favourite fruits and number of children"},
+  {"bbox": [0.068, 0.608, 0.325, 0.705],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher at board with drawings of books, pencils and erasers to group"},
+  {"bbox": [0.67, 0.82, 0.93, 0.877],
+   "unit": {"week": "25", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: which colour of dots is most"}
+]}

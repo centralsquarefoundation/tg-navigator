@@ -1,0 +1,6 @@
+{"pdf_page": 24, "figures": [
+  {"bbox": [0.095, 0.343, 0.315, 0.457], "unit": {"week": "2", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Bowl of 10 pebbles and bowl with 1 pebble: 10 और 1 = 11"},
+  {"bbox": [0.075, 0.488, 0.34, 0.578], "unit": {"week": "2", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Circled group of 10 pebbles and 4 pebbles making 14"},
+  {"bbox": [0.08, 0.61, 0.31, 0.7], "unit": {"week": "2", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board with pictures of pears to count"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "2", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: count the flowers and write the number in the box"}
+]}

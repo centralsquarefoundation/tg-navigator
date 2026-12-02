@@ -1,0 +1,6 @@
+{"pdf_page": 69, "figures": [
+  {"bbox": [0.08, 0.34, 0.33, 0.46], "unit": {"week": "22", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Triangle-square rows: a pattern, a non-pattern, and extending the pattern by repeating the unit"},
+  {"bbox": [0.08, 0.485, 0.31, 0.575], "unit": {"week": "22", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Red and blue block pattern, extended by repeating the unit"},
+  {"bbox": [0.06, 0.605, 0.335, 0.71], "unit": {"week": "22", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at a board with circle-triangle patterns"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "22", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Practice box: पैटर्न आगे बढ़ाइए with up-down arrows and blank boxes"}
+]}

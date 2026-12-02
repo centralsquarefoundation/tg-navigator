@@ -1,0 +1,78 @@
+{
+  "pdf_page": 77,
+  "printed_page": "75",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "15", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 15'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 51-57 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ।"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "कार्यपत्रक का चिह्न और 'प्रक्रियात्मक प्रवाह' पट्टी", "text": "प्रक्रियात्मक प्रवाह"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "15", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 15'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+          {"type": "figure", "desc": "दहाई-इकाई तालिका में 25 + 13 का खड़ा जोड़", "text": "दहाई इकाई 2 5 + 1 3 8 पहले इकाई जोड़ी दहाई इकाई 3 8 फिर दहाई जोड़ी 50 तक की संख्याओं (ठोस वस्तुओं, चित्रों और प्रतीकों के साथ) के जोड़ (बिना पुनर्समूहन-योग 50 तक) को समझना"},
+          {"type": "figure", "desc": "दहाई-इकाई में 45 + 23 का खड़ा जोड़", "text": "दहाई इकाई 4 5 + 2 3 8 6 8 99 तक की संख्याओं (चित्रों और प्रतीकों के साथ) के जोड़ (बिना पुनर्समूहन-योग 99 तक) को समझना"},
+          {"type": "figure", "desc": "पुनर्समूहन के साथ 27 + 19 का खड़ा जोड़, बंडल और तीलियों के साथ", "text": "दहाई इकाई 1 2 7 + 1 9 6 4 6 50 तक की संख्याओं (ठोस वस्तुओं, चित्रों और प्रतीकों के साथ) के जोड़ (पुनर्समूहन-योगफल 50 तक) को समझना"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+          {"type": "figure", "desc": "प्रवाह चित्र", "text": "आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "15", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 15'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [], "sections": [
+          {"number": null, "heading": "समूह A", "minutes": null, "items": [
+            {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+            {"type": "figure", "desc": "तीली-बंडल और खुली तीलियों के साथ दहाई-इकाई तालिका में 53 + 25 = 78", "text": "दहाई इकाई 5 3 + 2 5 7 8"},
+            {"type": "figure", "desc": "10 तीलियाँ = 1 बंडल का चित्र और दहाई-इकाई तालिका में 33 + 17", "text": "10 इकाई = 1 दहाई हल करें - दहाई इकाई 3 3 + 1 7"}
+          ], "sections": []},
+          {"number": null, "heading": "समूह B", "minutes": null, "items": [
+            {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+          ], "sections": []}
+        ]},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "प्रवाह चित्र", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "दिवस 5 कालांश 1: three pictures with objective captions (target icon) are written as one figure each, caption text in 'text'."
+}

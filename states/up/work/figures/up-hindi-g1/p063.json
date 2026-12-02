@@ -1,0 +1,12 @@
+{"pdf_page": 63, "figures": [
+  {"bbox": [0.330, 0.590, 0.450, 0.619],
+   "unit": {"week": "17", "day": "2"},
+   "section": "2.1",
+   "after_text": "वर्ण/अक्षर को पहले अलग-अलग उच्चारण करें, फिर इन्हें",
+   "desc": "Blending boxes: ते + ल = तेल"},
+  {"bbox": [0.850, 0.740, 0.932, 0.818],
+   "unit": {"week": "17", "day": "2"},
+   "section": "3.2",
+   "after_text": "बोर्ड पर वर्ण एवं अक्षर का क्रमिक ग्रिड बनाएँ और",
+   "desc": "Sequential grid of letters and syllables: द दा दी, घ घा घी, ग गा गी, ह हा ही"}
+]}

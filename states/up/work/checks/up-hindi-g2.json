@@ -1,0 +1,1671 @@
+{
+ "guide": "up-hindi-g2",
+ "crosscheck": {
+  "reread": {
+   "agree": 0,
+   "disagree": 0,
+   "not_reread": 138
+  },
+  "textlayer": null,
+  "echo": null,
+  "pages": {
+   "up-hindi-g2": {
+    "agree": 138,
+    "disagree": 0,
+    "numbering_jumps": []
+   }
+  },
+  "reference": {
+   "agree": 138,
+   "disagree": 0,
+   "not_in_reference": 0
+  }
+ },
+ "counts": {
+  "error": 0,
+  "warn": 90,
+  "info": 114
+ },
+ "lessons": 138,
+ "groups": 23,
+ "textcheck": {
+  "checked": 5512,
+  "exact": 5198,
+  "close": 307,
+  "mismatch": 7
+ },
+ "issues": [
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: the matra symbol after 'वर्णों में' is printed as ‘ा’ (shown with a placeholder mark); transcribed as ‘ा’.",
+   "lesson": "up-hindi-g2-w01-d03",
+   "page": 21,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Matra 'ी' in the period-2 aim and in 2.2 is printed with a placeholder mark inside quotes; transcribed as ‘ी’.",
+   "lesson": "up-hindi-g2-w01-d04",
+   "page": 22,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1: the matra inside quotes is read as ‘ी’ (printed with spaces around the sign); could be ‘ि’ — the glyph appears to be the long-i sign",
+   "lesson": "up-hindi-g2-w01-d05",
+   "page": 23,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.75): «कुछ शब्दों को बोर्ड पर लिखें, जैसे- नील, नीला, ताली, लाल, बाली, काला, तार, सीमा, तारा, रसम»",
+   "lesson": "up-hindi-g2-w01-d05",
+   "page": 23,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.85): «अब आप एक-एक बच्चे को बारी-बारी से अपने पास बुलाएँ और डिजिटल कार्यपुस्तिका से ‘मैंने सीख लि»",
+   "lesson": "up-hindi-g2-w01-d06",
+   "page": 24,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.2: the line 'गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।' at the top of the right column is printed without an arrow; given as 'text' as printed.",
+   "lesson": "up-hindi-g2-w02-d01",
+   "page": 25,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Matra 'े' (period-2 aim and 2.2) is printed with a placeholder mark inside quotes; transcribed as ‘े’.",
+   "lesson": "up-hindi-g2-w02-d02",
+   "page": 26,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Matra 'ो' (period-2 aim and 2.2) is printed with a placeholder mark inside quotes; transcribed as ‘ो’.",
+   "lesson": "up-hindi-g2-w02-d04",
+   "page": 28,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.83): «कुछ चित्र को बोर्ड पर बनाएँ या डिजिटल कार्यपुस्तिका से दिखाएँ, जैसे- समोसा, बोतल, कील, कोय»",
+   "lesson": "up-hindi-g2-w02-d04",
+   "page": 28,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: an arrow is printed before the wrapped line 'पूछें, जैसे-', splitting the sentence of the previous bullet; kept as a separate bullet as printed.",
+   "lesson": "up-hindi-g2-w02-d05",
+   "page": 29,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: matras ‘ा’ and ‘ो’ are printed with placeholder marks inside quotes.",
+   "lesson": "up-hindi-g2-w02-d05",
+   "page": 29,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "‘मैंने सीख लिया’ (aim, 2.2 heading and bullets): at this resolution the anusvara on मैंने vs मैने is hard to confirm; written as मैंने.",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «अब एक-एक बच्चे को बारी-बारी से अपने पास बुलाएँ और डिजिटल कार्यपुस्तिका से ‘मैंने सीख लिया’»",
+   "lesson": "up-hindi-g2-w02-d06",
+   "page": 30,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.2: the line 'गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।' at the top of the right column has no visible '>' marker; recorded as text.",
+   "lesson": "up-hindi-g2-w03-d01",
+   "page": 31,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: a small stray mark is printed between 'शब्द' and 'बनाकर' (looks like a detached matra sign); left out.",
+   "lesson": "up-hindi-g2-w03-d02",
+   "page": 32,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim and 2.2: the matra shown in quotes is printed as a detached 'ु' sign (on a dotted circle); written as ‘ ु ’.",
+   "lesson": "up-hindi-g2-w03-d02",
+   "page": 32,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.81): «कुछ चित्र को बोर्ड पर बनाएँ या डिजिटल कार्यपुस्तिका से दिखाएँ, जैसे- थरमस, वकील, डमरू, मोर»",
+   "lesson": "up-hindi-g2-w03-d03",
+   "page": 33,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.2: the line 'गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।' at the top of the right column has no visible '>' marker; recorded as text.",
+   "lesson": "up-hindi-g2-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: commas after 'कू' and 'मू' are partly hidden by the matra glyph; read as 'क - कू, म - मू, न - नू'.",
+   "lesson": "up-hindi-g2-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim and 2.2: matra in quotes printed as a detached 'ू' sign; written as ‘ ू ’.",
+   "lesson": "up-hindi-g2-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: first cell read as 'कृ' (could be 'कू').",
+   "lesson": "up-hindi-g2-w03-d04",
+   "page": 34,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1: the two matra signs in quotes are printed detached; read as ‘ ू ’ and ‘ ी ’.",
+   "lesson": "up-hindi-g2-w03-d05",
+   "page": 35,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «अब एक-एक बच्चे को बारी-बारी से अपने पास बुलाएँ और डिजिटल कार्यपुस्तिका से ‘मैंने सीख लिया’»",
+   "lesson": "up-hindi-g2-w03-d06",
+   "page": 36,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2 second bullet: the matra signs in quotes are printed detached; read as ‘ े ’ and ‘ ु ’.",
+   "lesson": "up-hindi-g2-w04-d01",
+   "page": 37,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim and 2.2: the matra signs in quotes are printed detached; read as ‘ ि ’ and ‘ ी ’.",
+   "lesson": "up-hindi-g2-w04-d02",
+   "page": 38,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim and 2.2: the matra signs in quotes are printed detached; read as ‘ ो ’ and ‘ ौ ’.",
+   "lesson": "up-hindi-g2-w04-d03",
+   "page": 39,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: the blanks are printed as runs of dots; dot count ('......') approximate.",
+   "lesson": "up-hindi-g2-w04-d03",
+   "page": 39,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.2: the line 'गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।' at the top of the right column has no visible '>' marker; recorded as text.",
+   "lesson": "up-hindi-g2-w04-d04",
+   "page": 40,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2 aim: the sign in quotes is printed detached (anusvara on a placeholder dash); written as ‘ ं ’.",
+   "lesson": "up-hindi-g2-w04-d04",
+   "page": 40,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: blanks printed as runs of dots; dot count ('......') approximate.",
+   "lesson": "up-hindi-g2-w04-d04",
+   "page": 40,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1 second bullet: the vowel-sign symbols inside quotes (read as ‘ ा ’ and ‘ ु ’) are small glyphs; best reading.",
+   "lesson": "up-hindi-g2-w04-d05",
+   "page": 41,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "textlayer-mismatch",
+   "msg": "vision and PDF text differ (similarity 0.84): «अब एक-एक बच्चे को बारी-बारी से अपने पास बुलाएँ और डिजिटल कार्यपुस्तिका से ‘मैंने सीख लिया’»",
+   "lesson": "up-hindi-g2-w04-d06",
+   "page": 42,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells are small; read as पि थ झू चा / ज नै चे खी / सि गो नु बि / शे फि टु को (झू, नै, टु least certain).",
+   "lesson": "up-hindi-g2-w05-d02",
+   "page": 44,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells are small; read as कौ झे फि ख / रै छि मी टी / घ था दु का / जि ध नी ल (रै, छि least certain).",
+   "lesson": "up-hindi-g2-w05-d04",
+   "page": 46,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: the vowel-sign in brackets after 'मात्रा' read as '(ा)'.",
+   "lesson": "up-hindi-g2-w05-d05",
+   "page": 47,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w05-d06",
+   "page": 48,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 2 but found 1.3 under 1",
+   "lesson": "up-hindi-g2-w06-d01",
+   "page": 49,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 4 but found 1.3 under 1",
+   "lesson": "up-hindi-g2-w06-d01",
+   "page": 49,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells are small; read as ह बी अ ची / म ब ही का / हा ती स रा / पा घी चा दी.",
+   "lesson": "up-hindi-g2-w06-d01",
+   "page": 49,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells are small; read as री अ खा गो / हि बे झ ओ / हो दि दै तो / ऊ अं मू स (झ, दै least certain).",
+   "lesson": "up-hindi-g2-w06-d02",
+   "page": 50,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: exact number of dashes in ‘हुश्श! -------वे बोलीं’ not certain (about 7).",
+   "lesson": "up-hindi-g2-w06-d03",
+   "page": 51,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: exact number of dashes in ‘माला ने -------पायल उतार दी’ not certain (about 7).",
+   "lesson": "up-hindi-g2-w06-d04",
+   "page": 52,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w06-d06",
+   "page": 54,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid, row 4 cell 2: read as 'दू' (could be 'ढू'); small print.",
+   "lesson": "up-hindi-g2-w07-d02",
+   "page": 56,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: exact number of dashes in ‘मेरा नाम ------खाना खाओ’ not certain (about 6).",
+   "lesson": "up-hindi-g2-w07-d03",
+   "page": 57,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: exact number of dashes in ‘जिस दिन -------सो जाते’ not certain (about 7).",
+   "lesson": "up-hindi-g2-w07-d04",
+   "page": 58,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: 'ढु' (row 2), 'ङ' (row 3) read with low certainty.",
+   "lesson": "up-hindi-g2-w07-d04",
+   "page": 58,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: row 3 cell 2 read as 'ड़ा' with low certainty.",
+   "lesson": "up-hindi-g2-w07-d05",
+   "page": 59,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w07-d06",
+   "page": 60,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as म अ के ची / सा दे नी बे / का दे हे ती / आ ली ले दी",
+   "lesson": "up-hindi-g2-w08-d01",
+   "page": 61,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as वे औ क्ष ई / छि त्र थै अ / यो फू डी भै / उ ढू ठि बे",
+   "lesson": "up-hindi-g2-w08-d02",
+   "page": 62,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as प ले ची ता / से का बे ली / गे ती अ मे / ला दे पी हा",
+   "lesson": "up-hindi-g2-w08-d03",
+   "page": 63,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as थी के लो रै / ब खो ति री / पे ऋ स श / मो कु झ नौ",
+   "lesson": "up-hindi-g2-w08-d04",
+   "page": 64,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "empty-section",
+   "msg": "«नोटबुक/कॉपी पर कार्य» has no content",
+   "lesson": "up-hindi-g2-w08-d05",
+   "page": 65,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "items-before-steps",
+   "msg": "«‘मैंने सीख लिया’ आकलन प्रक्रिया» has its own lines and sub-steps; the app shows its lines first — check they are not a page-break continuation",
+   "lesson": "up-hindi-g2-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w08-d06",
+   "page": 66,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as म अ के ची / सा दे नी बे / का दे हे ती / आ ली ले दी",
+   "lesson": "up-hindi-g2-w09-d01",
+   "page": 67,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as थी के लो रै / ब खो ति री / पे ऋ स श / मो कु झ नौ",
+   "lesson": "up-hindi-g2-w09-d02",
+   "page": 68,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2 second bullet: no danda visible after 'प्रतिक्रिया लें'; kept without",
+   "lesson": "up-hindi-g2-w09-d02",
+   "page": 68,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as के अ घा ही / गा पी ल ते / पे आ नी चा / सी बा रे द",
+   "lesson": "up-hindi-g2-w09-d03",
+   "page": 69,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1 second bullet: 'मे' appears printed without anusvara; kept as printed",
+   "lesson": "up-hindi-g2-w09-d03",
+   "page": 69,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small letters; read as ने ता आ प / बी सै नी म / अ ने क म / ही रा सा तौ",
+   "lesson": "up-hindi-g2-w09-d04",
+   "page": 70,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w09-d06",
+   "page": 72,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: first row read as 'धी धे टा के'; the first two cells could be other similar letters.",
+   "lesson": "up-hindi-g2-w10-d01",
+   "page": 73,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small; cells read as printed to the best of reading (e.g. 'ड़', 'ऋ', 'धे').",
+   "lesson": "up-hindi-g2-w10-d02",
+   "page": 74,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.1: 'कार्यपुस्तिका मे अँगुली' appears printed without anusvara on 'मे'; kept as read.",
+   "lesson": "up-hindi-g2-w10-d03",
+   "page": 75,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: cell read as 'धि' (row 4) could be 'थि'.",
+   "lesson": "up-hindi-g2-w10-d03",
+   "page": 75,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small; cell 'टु' (row 1) could be another similar letter.",
+   "lesson": "up-hindi-g2-w10-d04",
+   "page": 76,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w10-d06",
+   "page": 78,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: first row read as 'ढी धे धि इ'; these cells could be other similar letters.",
+   "lesson": "up-hindi-g2-w11-d01",
+   "page": 79,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid is small: cells 'ठी', 'थि', 'ढे' (row 3) could be similar letters.",
+   "lesson": "up-hindi-g2-w11-d02",
+   "page": 80,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: line-end 'बहुवचन-' followed by 'गायें' on the next line read as the printed '- ' pattern, not a split word.",
+   "lesson": "up-hindi-g2-w11-d02",
+   "page": 80,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cell row 3 col 3 read as 'झौ'",
+   "lesson": "up-hindi-g2-w11-d03",
+   "page": 81,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells read as 'ठ', 'टु', 'ठी' (small print)",
+   "lesson": "up-hindi-g2-w11-d04",
+   "page": 82,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: the two matra signs in brackets after 'मात्रा' are small; read as ‘ ि’ and ‘ े ’",
+   "lesson": "up-hindi-g2-w11-d05",
+   "page": 83,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid row 1 col 1 read as 'गें'",
+   "lesson": "up-hindi-g2-w11-d05",
+   "page": 83,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w11-d06",
+   "page": 84,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells 'भि', 'ठी', 'थि' are small; best reading",
+   "lesson": "up-hindi-g2-w12-d02",
+   "page": 86,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells 'ठ', 'घू', 'ढ़', 'ढि', 'धि' are small; best reading",
+   "lesson": "up-hindi-g2-w12-d03",
+   "page": 87,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 materials label: printed 'हरी-भरी धरती’' with only a closing quote, kept as printed",
+   "lesson": "up-hindi-g2-w12-d04",
+   "page": 88,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells 'खि', 'टु', 'ढि', 'ठी' are small; best reading",
+   "lesson": "up-hindi-g2-w12-d04",
+   "page": 88,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w12-d06",
+   "page": 90,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '50' is printed in a small box next to 'कार्यपुस्तिका' (workbook page); written as 'कार्यपुस्तिका 50'.",
+   "lesson": "up-hindi-g2-w14-d01",
+   "page": 92,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '51' printed in a small box next to 'कार्यपुस्तिका'; written as 'कार्यपुस्तिका 51'.",
+   "lesson": "up-hindi-g2-w14-d02",
+   "page": 93,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 material reads 'पाठ-12 ‘तालाब’' (other periods/days print पाठ-13); copied as printed.",
+   "lesson": "up-hindi-g2-w14-d03",
+   "page": 94,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '52' and '53' printed in small boxes next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w14-d03",
+   "page": 94,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '54' printed in a small box next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w14-d04",
+   "page": 95,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "empty-section",
+   "msg": "«नोटबुक/कॉपी पर कार्य» has no content",
+   "lesson": "up-hindi-g2-w14-d05",
+   "page": 96,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '55' printed in a small box next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w14-d05",
+   "page": 96,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 blank-word examples: number of dots in 'ब ... री, ... मली, सू ... ज, मछ..., कि.... ब' copied as best seen.",
+   "lesson": "up-hindi-g2-w14-d05",
+   "page": 96,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 एवं 3 materials: '55' printed in a small box next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w14-d06",
+   "page": 97,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '56' printed in a small box next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w15-d01",
+   "page": 98,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '57' printed in a small box next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w15-d02",
+   "page": 99,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: a '>' marker is printed before 'संबंधित कुछ बंद छोर के प्रश्न पूछें, जैसे-', splitting one sentence over two bullets; kept as two bullets as printed.",
+   "lesson": "up-hindi-g2-w15-d02",
+   "page": 99,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 materials: '58' and '59' printed in small boxes next to 'कार्यपुस्तिका'.",
+   "lesson": "up-hindi-g2-w15-d03",
+   "page": 100,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1 and 2.1: the '>' marker of the 'पाठ के कठिन शब्दों...' bullet is printed on its second line; treated as one bullet.",
+   "lesson": "up-hindi-g2-w15-d03",
+   "page": 100,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 first bullet: the number of dots in the blanks 'आ..... मी, दु.....न, खिड़..., .....ठाई, कि.....न' is approximate",
+   "lesson": "up-hindi-g2-w15-d05",
+   "page": 102,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w15-d06",
+   "page": 103,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 material label 'पाठ-16 ‘गिलहरी और कौआ' appears to have no closing quote as printed; copied without it",
+   "lesson": "up-hindi-g2-w16-d01",
+   "page": 104,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: number of dots in 'पेड़......' approximate",
+   "lesson": "up-hindi-g2-w16-d01",
+   "page": 104,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: dash count in '-------' approximate",
+   "lesson": "up-hindi-g2-w16-d02",
+   "page": 105,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: the line 'कुछ बंद छोर के प्रश्न पूछें, जैसे-' carries its own '>' marker as printed, so kept as a separate bullet",
+   "lesson": "up-hindi-g2-w16-d02",
+   "page": 105,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1 and 2.1: 'मे अँगुली' appears printed without anusvara; copied as seen",
+   "lesson": "up-hindi-g2-w16-d03",
+   "page": 106,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'मे अँगुली' appears printed without anusvara; copied as seen",
+   "lesson": "up-hindi-g2-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1 aim: dash count in '-----' approximate",
+   "lesson": "up-hindi-g2-w16-d04",
+   "page": 107,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 first bullet: dot/dash counts in the blanks 'फ....ल, भा... त, के---ल, ......पक, उ.....ला' are approximate",
+   "lesson": "up-hindi-g2-w16-d05",
+   "page": 108,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w16-d06",
+   "page": 109,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1: 'मे अँगुली' appears printed without anusvara; copied as seen",
+   "lesson": "up-hindi-g2-w17-d01",
+   "page": 110,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 2 but found 2.1 under 2",
+   "lesson": "up-hindi-g2-w17-d02",
+   "page": 111,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 2 but found 2.3 under 2",
+   "lesson": "up-hindi-g2-w17-d02",
+   "page": 111,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Section 2: second step printed '2.1 गतिविधि 3' (between 2.1 and 2.3); kept as printed, likely misprint for 2.2.",
+   "lesson": "up-hindi-g2-w17-d02",
+   "page": 111,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 2 aim prints 'पाठ-17' while period 1 material prints 'पाठ-13' for the same lesson 'बरसात और मेंढक'; both kept as printed.",
+   "lesson": "up-hindi-g2-w17-d02",
+   "page": 111,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cell row 4 col 3 read as 'नू' (small print).",
+   "lesson": "up-hindi-g2-w17-d02",
+   "page": 111,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: line 'बच्चों ने कितने शब्द सही पढ़ें...' has no arrow and is joined to the previous bullet; the next bullet 'अंत में ...' wraps with a second stray arrow before 'संबंधित', treated as one bullet.",
+   "lesson": "up-hindi-g2-w17-d03",
+   "page": 112,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: 'पढ़ें' vs 'पढ़े' in 'सही पढ़ें' read at small size.",
+   "lesson": "up-hindi-g2-w17-d03",
+   "page": 112,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: line 'अंत में सभी बच्चों से ...' is printed without an arrow, kept as 'text'.",
+   "lesson": "up-hindi-g2-w17-d04",
+   "page": 113,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: exact number of dots '......' and dashes '-----' in the blank-fill example sentences is approximate.",
+   "lesson": "up-hindi-g2-w17-d05",
+   "page": 114,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w17-d06",
+   "page": 115,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: line 'बच्चों ने कितने शब्द सही पढ़ें...' printed without an arrow, joined to the preceding bullet.",
+   "lesson": "up-hindi-g2-w18-d01",
+   "page": 116,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: 'बच्चों ने कितने शब्द सही पढ़ें...' has no arrow (joined to preceding bullet); a stray second arrow is printed before 'संबंधित कुछ बंद छोर...', treated as continuation of the 'अंत में' bullet.",
+   "lesson": "up-hindi-g2-w18-d02",
+   "page": 117,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells read at small size.",
+   "lesson": "up-hindi-g2-w18-d02",
+   "page": 117,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid cells read at small size.",
+   "lesson": "up-hindi-g2-w18-d03",
+   "page": 118,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: the three standalone matra signs in '(‘ा’, ‘ि’, ‘ ु’)' are small; read as aa, i and u matras (third may be ू).",
+   "lesson": "up-hindi-g2-w18-d05",
+   "page": 120,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: number of dashes '-----' in the blank-fill sentences is approximate.",
+   "lesson": "up-hindi-g2-w18-d05",
+   "page": 120,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w18-d06",
+   "page": 121,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: 'ची कू - चीकू,' — the comma after चीकू is printed oddly close/low; read as a comma.",
+   "lesson": "up-hindi-g2-w19-d01",
+   "page": 122,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "1.1 and 2.1: 'मे अँगुली' appears printed without anusvara (मे, not में); copied as seen.",
+   "lesson": "up-hindi-g2-w19-d03",
+   "page": 124,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: the matra marks in '(ा, ि)' are printed as standalone signs; transcribed as ा and ि.",
+   "lesson": "up-hindi-g2-w19-d05",
+   "page": 126,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w19-d06",
+   "page": 127,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.2: 'पाठयपुस्तक' appears printed without the halant (not पाठ्यपुस्तक); copied as seen.",
+   "lesson": "up-hindi-g2-w21-d01",
+   "page": 129,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w21-d06",
+   "page": 134,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 letter grid: small cells; read as transcribed (row 1 'पे ड़ा खी र इ', row 4 'ह ग ज क ती').",
+   "lesson": "up-hindi-g2-w22-d02",
+   "page": 136,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w22-d06",
+   "page": 140,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: cells are small; read as printed best effort",
+   "lesson": "up-hindi-g2-w23-d02",
+   "page": 142,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w23-d06",
+   "page": 146,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 grid: small cells, read best effort",
+   "lesson": "up-hindi-g2-w24-d02",
+   "page": 148,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2 jumbled-word lines: exact spacing around the '/' separators is approximate",
+   "lesson": "up-hindi-g2-w24-d03",
+   "page": 149,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: 'सही पढ़ें' vs 'पढ़े' — read as पढ़ें (anusvara dot is faint)",
+   "lesson": "up-hindi-g2-w24-d04",
+   "page": 150,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w24-d06",
+   "page": 152,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.1: the sentence 'अंत में सभी बच्चों से प्रवाहपूर्ण पठन अभ्यास-35 क्रम 2 से संबंधित कुछ बंद छोर के प्रश्न पूछें, जैसे-' is printed with a second '>' arrow at the start of its second line; transcribed as two bullets as printed.",
+   "lesson": "up-hindi-g2-w25-d02",
+   "page": 154,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "3.2: letter grid printed to the right of the second and third bullets; placed as a table after the second bullet.",
+   "lesson": "up-hindi-g2-w25-d02",
+   "page": 154,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 2 but found 1.3 under 1",
+   "lesson": "up-hindi-g2-w25-d05",
+   "page": 157,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "expected 4 but found 1.3 under 1",
+   "lesson": "up-hindi-g2-w25-d05",
+   "page": 157,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "Period 1: two step bars are both printed '1.3' ('सृजनात्मक गतिविधि पर कार्य' and 'लेखन कार्य'); no '1.2' printed. Kept as printed.",
+   "lesson": "up-hindi-g2-w25-d05",
+   "page": 157,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "transcriber-note",
+   "msg": "2.3: the three matra signs in brackets are small; read as ‘ा’, ‘ै’, ‘ौ’ (second and third uncertain, could be ‘े’/‘ो’).",
+   "lesson": "up-hindi-g2-w25-d05",
+   "page": 157,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.1 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.2 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "warn",
+   "code": "numbering",
+   "msg": "step 2.3 under 2 एवं 3",
+   "lesson": "up-hindi-g2-w25-d06",
+   "page": 158,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 13–13 (assessment/review weeks?)",
+   "lesson": "up-hindi-g2-w14-d01",
+   "page": 92,
+   "doc": "up-hindi-g2"
+  },
+  {
+   "level": "info",
+   "code": "week-gap",
+   "msg": "no day pages for week(s) 20–20 (assessment/review weeks?)",
+   "lesson": "up-hindi-g2-w21-d01",
+   "page": 129,
+   "doc": "up-hindi-g2"
+  }
+ ]
+}

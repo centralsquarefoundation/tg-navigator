@@ -1,0 +1,22 @@
+{"pdf_page": 106, "figures": [
+  {"bbox": [0.088, 0.34, 0.328, 0.46],
+   "unit": {"week": "23", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "24 flowers split into 4 groups of 6"},
+  {"bbox": [0.075, 0.488, 0.307, 0.575],
+   "unit": {"week": "23", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Number cards 1, 5, 9 and pebbles shared into 3 groups of 5"},
+  {"bbox": [0.068, 0.604, 0.315, 0.7],
+   "unit": {"week": "23", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher at board with 30 oranges drawn"},
+  {"bbox": [0.67, 0.82, 0.93, 0.877],
+   "unit": {"week": "23", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: share apples into 4 groups and write the count"}
+]}

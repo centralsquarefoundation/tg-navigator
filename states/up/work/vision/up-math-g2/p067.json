@@ -1,0 +1,89 @@
+{
+  "pdf_page": 67,
+  "printed_page": "65",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "12", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 12'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 32, 33, 35-39 और 44-49 में दिए गए हैं। पृष्ठ 49 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon and 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "12", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 12'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "labelled triangle, square and rectangle showing edges and corners (day 1 activity)", "text": "कोना किनारा त्रिकोण 3 किनारे, 3 कोने कोना किनारा वर्ग 4 समान भुजाएँ और 4 कोने कोना किनारा आयत 4 कोने और 2-2 असमान भुजाएँ परिवेश की विभिन्न वस्तुओं और चित्रों में 2डी आकृतियों (आयत,वर्ग और त्रिभुज) का वर्णन कर समझना"},
+           {"type": "figure", "desc": "circle and oval with radius lines (day 2 activity)", "text": "वृत्त कोई कोने नहीं केंद्र से हर दिशा में समान दूरी अंडाकार कोई कोना नहीं केंद्र से हर दिशा में समान दूरी परिवेश की विभिन्न वस्तुओं और चित्रों में 2डी आकृतियों (अंडाकार और वृत्त) का वर्णन कर समझना"},
+           {"type": "figure", "desc": "triangle, square and circle with labels and a curved-line design (day 3 activity)", "text": "सीधी रेखाओं से बना है सीधी रेखाओं से बना है घुमावदार रेखा से बना है डिजाइन घुमावदार से बना है रेखाओं के माध्यम से आकृतिया को बनाकर समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram: assessment worksheet and tracker split into groups A and B, leading to procedural fluency", "text": "आकलन : कार्यपत्रक मैंने सीख लिया आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "12", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 12'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "circle, triangle, square and rectangle", "text": "आकृतियों को पहचानें"},
+              {"type": "figure", "desc": "a pink oval and a blue circle", "text": "आकृतियों को पहचानें"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram: groups A and B to worksheet / weekly revision, then procedural fluency", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [
+    "Day 5 कालांश 1 figures: small label text read at low resolution (e.g. oval label appears to read 'केंद्र से हर दिशा में समान दूरी', rectangle '2-2 असमान भुजाएँ', 'डिजाइन घुमावदार से बना है')."
+  ],
+  "notes": "Day 6 says 'दिवस 2 और 3 की गतिविधियाँ' but the pictures are the day 1 and day 2 'हम करें' shapes, as printed."
+}

@@ -1,0 +1,122 @@
+{
+  "pdf_page": 31,
+  "printed_page": "29",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "12", "day": "1"},
+      "keys_evidence": "calendar badge 'सप्ताह 12' / 'दिवस 1'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [
+        "1 से 9 तक की संख्याओं को लिखना और इनके सीधे व उलटे क्रम को समझना",
+        "संसाधन : चॉक, संख्या कार्ड, पर्चियाँ।",
+        "नए शब्द : क्रम, आगे गिनना, पीछे गिनना।",
+        "आवश्यक पूर्व ज्ञान : 1 से 9 तक गिनना और संख्या की समझ।",
+        "सामान्य भूल : उलटे क्रम से गिनती करने में गलती करना।",
+        "पाठ्यपुस्तक : पाठ-3। पृष्ठ संख्या 29 से 30",
+        "निपुण कोड : M 101.2"
+      ],
+      "sections": [
+        {
+          "number": "1", "heading": "गणितीय बातचीत और दक्षता शिक्षण", "minutes": "40",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणितीय बातचीत", "minutes": "10",
+              "items": [
+                {"type": "bullet", "text": "मेज़ पर 6 चॉक रखें और पूछें कि कितनी चॉक हैं।"},
+                {"type": "bullet", "text": "अब मेज़ पर 8 चॉक रख दें। पूछें कि कितनी चॉक हैं? कैसे पता किया?"},
+                {"type": "bullet", "text": "क्या 6 चॉक, 8 चॉक से अधिक है? क्यों?"},
+                {"type": "bullet", "text": "6, 3 से कितना बड़ा है? आप कैसे बताओगे?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - मैं करूँ", "minutes": "7",
+              "items": [
+                {"type": "figure", "desc": "number cards 1 and 9 joined by an arrow; numbers 1 to 9 forward and 9 to 1 backward with arrows", "text": "1 → 9 1 2 3 4 5 6 7 8 9 9 8 7 6 5 4 3 2 1"},
+                {"type": "bullet", "text": "1-9 तक के संख्या कार्ड क्रम में दिखाकर गिनती करें।"},
+                {"type": "bullet", "text": "समझाएँ कि संख्या के बढ़ते क्रम को आगे की गिनती कहते हैं।"},
+                {"type": "bullet", "text": "अब बच्चों के साथ 1-9 तक की गिनती बोलकर दोहराएँ।"},
+                {"type": "bullet", "text": "यही प्रक्रिया 9-1 की संख्या को पीछे की गिनती करने के लिए दोहराएँ।"},
+                {"type": "bullet", "text": "7 के आगे क्या आएगा? 6 या 8 ?"},
+                {"type": "bullet", "text": "आगे गिनने में अगली संख्या अधिक होती हैं या कम?"},
+                {"type": "bullet", "text": "क्या पीछे गिनने में संख्या क्रम घटता हैं? कैसे?"},
+                {"type": "bullet", "text": "क्या 8, 9 के आगे आता है? कैसे?"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - हम करें", "minutes": "13",
+              "items": [
+                {"type": "figure", "desc": "number cards 1 to 9 with arrow and speech bubbles 1, 9; cards 9 to 1 with arrow and bubbles 9, 1", "text": "1 9 1 → 9 9 1 9 → 1"},
+                {"type": "bullet", "text": "2-2 बच्चों के समूह बनाएँ और हर समूह को कम से कम एक संख्या कार्ड दें।"},
+                {"type": "bullet", "text": "बच्चें संख्या कार्ड 1-9 के क्रम में लगाकर 1-9 की संख्या बोलेंगे।"},
+                {"type": "bullet", "text": "ऐसे ही, 9-1 तक के संख्या कार्ड क्रम में लगाकर पीछे की गिनती करेंगें।"},
+                {"type": "bullet", "text": "4 के आगे क्या आएगा? 5 या 3 ?"},
+                {"type": "bullet", "text": "6 के पीछे क्या आएगा? 7 या 5 ?"},
+                {"type": "bullet", "text": "क्रम पूरा करें : 9, 8, __ , 6, 5, 4, __ , __ , 1"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "दक्षता शिक्षण - आप करो", "minutes": "10",
+              "items": [
+                {"type": "figure", "desc": "teacher beside a green board with number sequences and blanks", "text": "5, 6, 7, ___ 9, 8, 7,___ 2, 3, 4,___ 6, 5, 4,___"},
+                {"type": "bullet", "text": "बोर्ड पर कुछ संख्याओं को आगे या पीछे के क्रम में लिखें। जैसे, 2, 3, 4, __ ।"},
+                {"type": "bullet", "text": "कुछ बच्चों को बुलाकर बोर्ड पर आगे या पीछे की संख्या लिखने को कहें।"},
+                {"type": "bullet", "text": "बाकी बच्चे यही अभ्यास अपनी कॉपी में पूरा करें।"},
+                {"type": "bullet", "text": "5 के पीछे क्या आएगा? 4, 3 या 2 ?"},
+                {"type": "bullet", "text": "5 के आगे क्या आएगा? 6, 7 या 8 ?"},
+                {"type": "table", "rows": [["क्या 70% छात्रों ने प्रश्नों का सही उत्तर दिया ?"], ["नहीं", "रिमीडियल कार्य के लिए बच्चों की पहचान करें।"]]}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": "कार्यपत्रक + प्रक्रियात्मक प्रवाह अभ्यास", "minutes": "30+10",
+          "items": [
+            {"type": "text", "text": "आप स्वयं करो"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": "गणित खेल एवं रिमीडियल कार्य", "minutes": "20+20",
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "गणित खेल", "minutes": "20",
+              "items": [
+                {"type": "bullet", "text": "बच्चे 2-2 के समूह में खेलेंगे।"},
+                {"type": "bullet", "text": "1-9 तक के संख्या कार्ड बिना किसी क्रम के रखें। कुछ समूहों को इनको आगे के क्रम में और कुछ को इनको पीछे के क्रम में रखने को कहें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "70% से कम : रिमीडियल कार्य", "minutes": null,
+              "items": [
+                {"type": "bullet", "text": "इस समूह के बच्चों के साथ आज की गई ‘हम करें’ गतिविधि को पुन: करवाएँ।"},
+                {"type": "bullet", "text": "गतिविधि के दौरान बच्चों को सक्रिय सहयोग दें।"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "70% से अधिक : अभ्यास कार्य", "minutes": null,
+              "items": [
+                {"type": "figure", "desc": "practice question box", "text": "7 से पीछे गिनते हुए रिक्त स्थान में सही संख्या लिखिए - 7, 6, 5, ___"},
+                {"type": "text", "text": "इस समूह के बच्चों को दिए गए प्रश्न की तरह 8-9 नए प्रश्न बनाकर नोटबुक में हल करने के लिए कहें।"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Bullets 'यही प्रक्रिया 9-1 ...' (मैं करूँ) and 'ऐसे ही, 9-1 ...' (हम करें) wrap from the middle column into the top of the right column; joined as one item."
+}

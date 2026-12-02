@@ -1,6 +1,8 @@
 # TG Navigator — teacher guides to a mobile lesson app, for any state
 
 - **Live (Haryana):** https://centralsquarefoundation.github.io/tg-navigator/haryana/
+- **Uttar Pradesh 2026–27** (Mathematics and भाषा, Classes 1–3): `states/up/`, same app; choose the
+  state from the “राज्य” dropdown in the header.
 - **Add a state (MP, …):** follow [docs/NEW_STATE.md](docs/NEW_STATE.md) — a new folder `states/<state>/`, no app or engine code.
 
 Turns a state's printed **Teacher Guide PDFs** into a **mobile lesson app** for teachers: pick
@@ -8,7 +10,7 @@ class and subject, see today's lesson, browse the year by week/chapter, open a d
 periods, steps and timings, mark it taught, keep notes, and open the original guide page behind
 every lesson. One shared app and engine; everything state-specific is configuration.
 
-First state: **Haryana 2026–27** (Mathematics G1–3, Hindi G1–3, Balvatika-3), CSF-branded with the
+States: **Haryana 2026–27** and **Uttar Pradesh 2026–27**. First state: **Haryana 2026–27** (Mathematics G1–3, Hindi G1–3, Balvatika-3), CSF-branded with the
 Haryana Government and NIPUN Haryana logos.
 
 ```

@@ -1,0 +1,87 @@
+{
+  "pdf_page": 93,
+  "printed_page": "91",
+  "page_kind": "plan",
+  "header": "सावधिक पुनरावृत्ति",
+  "units": [],
+  "shared": [
+    {
+      "number": null, "heading": "सावधिक पुनरावृत्ति", "minutes": null,
+      "items": [
+        {"type": "text", "text": "सप्ताह 14 से 19 तक किए गए साप्ताहिक कार्य की पुनरावृत्ति और रिमीडियल कार्य"}
+      ],
+      "sections": [
+        {
+          "number": null, "heading": "सावधिक पुनरावृत्ति", "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "Three icons: green pencil-refresh icon, dashed empty circle, green plan icon", "text": "सावधिक पुनरावृत्ति (कार्यपुस्तिका) रिक्त कालांश रिमीडियल कार्य (स्वयं निर्माण करें)"},
+            {"type": "text", "text": "शिक्षक आवश्यकता अनुसार बच्चों के साथ रिमीडियल कार्य करें और अवधारणा को स्पष्ट करें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संक्रिया"},
+            {"type": "bullet", "text": "2 से 10 तक की संख्याओं का पहाड़ा बनाना।"},
+            {"type": "bullet", "text": "भाग (दो अंकीय तक की संख्याओं से एक अंकीय संख्या) की अवधारणा को बराबर बँटवारा और बार-बार घटाव के उपयोग से समझना।"},
+            {"type": "bullet", "text": "विभिन्न तरीकों से भाग (दो अंकीय तक की संख्याओं से एक अंकीय संख्या) के प्रश्न हल करना तथा विभाजन तथ्यों का उपयोग करना।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संक्रिया, संख्या ज्ञान"},
+            {"type": "bullet", "text": "गुणा और भाग के इबारती प्रश्न हल करना।"},
+            {"type": "bullet", "text": "विभिन्न वस्तुओं के साथ पूरे और आधे को पहचानना और दिखाना एवं आधा-दोगुना को समझना।"},
+            {"type": "bullet", "text": "विभिन्न वस्तुओं के साथ एक चौथाई और तीन चौथाई को पहचानना और दिखाना।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संख्या ज्ञान"},
+            {"type": "bullet", "text": "501 से 999 तक की संख्याओं,वस्तुओं और चित्रों के साथ इकाई, दहाई और सैकड़े में समझना और स्थानीय मान लिखना।"},
+            {"type": "bullet", "text": "501 से 999 तक की संख्याओं को शब्दों और अंकों में लिखना।"},
+            {"type": "bullet", "text": "501 से 999 तक की संख्याओं को संख्या रेखा पर दर्शाने को समझना।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "4", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संख्या ज्ञान"},
+            {"type": "bullet", "text": "501 से 999 तक की संख्याओं को संख्या चार्ट/ग्रिड पर दर्शाने को समझना।"},
+            {"type": "bullet", "text": "101 से 999 तक की संख्याओं को इकाई, दहाई और सैकड़े में समझ पाना (वस्तु और चित्र के साथ) और स्थानीय मान लिख पाना।"},
+            {"type": "bullet", "text": "101 से 999 तक की संख्याओं को शब्दों और अंकों में लिखना।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "5", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संख्या ज्ञान"},
+            {"type": "bullet", "text": "100 से 999 तक की संख्याओं को विस्तारित रूप मे लिखना और स्थानीय मान के अनुसार अंकों से संख्या निर्माण करना।"},
+            {"type": "bullet", "text": "तीन अंकीय संख्याओं की तुलना और बड़ा/छोटा/बराबर को समझना।"},
+            {"type": "bullet", "text": "तीन अंकों से बड़ी और छोटी संख्या (अंकों की पुनरावृत्ति के साथ और बिना पुनरावृत्ति) का निर्माण करना।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "6", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "संख्या ज्ञान, मापन"},
+            {"type": "bullet", "text": "तीन अंकीय संख्याओं को अवरोही और आरोही क्रम में लगाना।"},
+            {"type": "bullet", "text": "गैर-मानक इकाइयों का उपयोग करते हुए मानक इकाई की आवश्यकता को समझना और उपयोग करना।"},
+            {"type": "bullet", "text": "लम्बाई की तुलना किलोमीटर, मीटर और सेंटीमीटर में करके दैनिक जीवन की समस्याओं को हल करना।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "uncertain": [],
+  "notes": "Periodic revision page for weeks 14-19 (no 'सप्ताह 20' badge printed). The week circles print only the digits 1-6, not 'सप्ताह N', so each sub-section has number = the printed digit and heading null (profile expected 'सप्ताह N' headings)."
+}

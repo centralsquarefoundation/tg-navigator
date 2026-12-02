@@ -1,0 +1,122 @@
+{
+  "pdf_page": 29,
+  "printed_page": "27",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "11", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 11'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य पाठ्यपुस्तक ‘आनंदमय गणित’ के पृष्ठ 20, 21 और 25 से 28 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास कार्य बच्चों से हल कराएँ।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "worksheet icon and a dark label", "text": "प्रक्रियात्मक प्रवाह"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "11", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 11'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+            {"type": "figure", "desc": "number card 6 traced in a box, six balls numbered 1 to 6", "text": "6 → 6 1 2 3 4 5 6 1 से 9 तक की संख्याओं की मात्रात्मक (ठोस वस्तुओं और चित्रों के साथ) अवधारणा (कविता/कहानी का निर्माण) को समझना"},
+            {"type": "figure", "desc": "two rows of five bottles, numbered and by position", "text": "वस्तुओं की संख्या 1 2 3 4 5 वस्तुओं का क्रम पहली दूसरी तीसरी चौथी पाँचवीं 1 से 9 तक की संख्या की मात्रा और क्रमांक व दोनों के अन्तर (Cardinality and Ordinality) को समझना"},
+            {"type": "figure", "desc": "row of five cubes and row of five flowers, numbered", "text": "1 2 3 4 5 1 2 3 4 5 1 से 9 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की विभिन्न व्यवस्थाओं (Number Conservation) में गिनती को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+            {"type": "figure", "desc": "flow diagram from assessment tracker to two groups to procedural fluency", "text": "आकलन ट्रैकर → समूह A समूह B → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "11", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 11'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": null, "minutes": null,
+          "items": [],
+          "sections": [
+            {
+              "number": null, "heading": "समूह A", "minutes": null,
+              "items": [
+                {"type": "text", "text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -"},
+                {"type": "figure", "desc": "speech bubble 7, seven coins numbered 1 to 7 and arrow to traced 7", "text": "7 1 2 3 4 5 6 7 → 7"},
+                {"type": "figure", "desc": "two rows of six pebbles, second pebble circled in second row", "text": "6 दूसरा"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": "समूह B", "minutes": null,
+              "items": [
+                {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+              ],
+              "sections": []
+            }
+          ]
+        },
+        {
+          "number": "2", "heading": null, "minutes": null,
+          "items": [
+            {"type": "figure", "desc": "flow diagram: both groups to worksheet and weekly revision, then procedural fluency", "text": "समूह A समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+            {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+          ],
+          "sections": []
+        },
+        {
+          "number": "3", "heading": null, "minutes": null,
+          "items": [
+            {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 5 कालांश 1 shows three objective pictures, each with its objective caption, recorded as figure items."
+}

@@ -1,0 +1,9 @@
+{"pdf_page": 55, "figures": [
+  {"bbox": [0.205, 0.395, 0.42, 0.525], "unit": {"week": "9", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Number-name chart up to 100 with 31 split into tens and ones (इकतीस)"},
+  {"bbox": [0.44, 0.395, 0.665, 0.525], "unit": {"week": "9", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Bundles of 100 showing 300, with caption on counting hundreds to 900"},
+  {"bbox": [0.69, 0.38, 0.935, 0.532], "unit": {"week": "9", "day": "5"}, "section": "1", "after_text": "उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।", "desc": "Dienes blocks for 243 as 2 hundreds, 4 tens, 3 ones"},
+  {"bbox": [0.185, 0.56, 0.75, 0.618], "unit": {"week": "9", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to groups A and B to procedural fluency"},
+  {"bbox": [0.165, 0.732, 0.415, 0.825], "unit": {"week": "9", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "86 split into 8 and 6 with number names (छियासी)"},
+  {"bbox": [0.44, 0.735, 0.64, 0.828], "unit": {"week": "9", "day": "6"}, "section": "समूह A", "after_text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Hundred, ten and one blocks with 678 = 6 hundreds + 7 tens + 8 ones"},
+  {"bbox": [0.2, 0.837, 0.75, 0.892], "unit": {"week": "9", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: groups A and B to worksheet / weekly revision to procedural fluency"}
+]}

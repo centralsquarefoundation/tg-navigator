@@ -1,0 +1,6 @@
+{"pdf_page": 64, "figures": [
+  {"bbox": [0.1, 0.345, 0.315, 0.458], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Triangle, square and rectangle with sides (किनारा) and corners (कोना) labelled"},
+  {"bbox": [0.08, 0.488, 0.325, 0.57], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Speech bubble 'आकृतियों को पहचानें' with circle, triangle, square and rectangle"},
+  {"bbox": [0.06, 0.605, 0.325, 0.705], "unit": {"week": "12", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at a board with triangles, squares and rectangles in different orientations"},
+  {"bbox": [0.67, 0.818, 0.93, 0.875], "unit": {"week": "12", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: write number of sides and corners of a square and a triangle"}
+]}

@@ -1,0 +1,22 @@
+{"pdf_page": 81, "figures": [
+  {"bbox": [0.088, 0.343, 0.335, 0.458],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Labelled cube (घन) and cylinder (बेलन) with faces, edges and corners counted"},
+  {"bbox": [0.08, 0.492, 0.345, 0.57],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "3D shapes with names: घन, घनाभ, गोला, शंकु, बेलन"},
+  {"bbox": [0.062, 0.606, 0.336, 0.712],
+   "unit": {"week": "25", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with a ball, lemon, battery, bottle and cube"},
+  {"bbox": [0.672, 0.818, 0.93, 0.875],
+   "unit": {"week": "25", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: circle the spherical objects among the given things"}
+]}

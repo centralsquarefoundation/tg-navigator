@@ -1,0 +1,17 @@
+{"pdf_page": 25, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "2", "day": "3"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board showing blocks in groups of 2 (1, 2 and 3 groups); children reading below"},
+  {"bbox": [0.09, 0.645, 0.33, 0.725],
+   "unit": {"week": "2", "day": "3"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with 6 + 6 + 6 + 6 ="},
+  {"bbox": [0.645, 0.81, 0.95, 0.88],
+   "unit": {"week": "2", "day": "3"},
+   "section": "3",
+   "after_text": "सवाल पर्ची में सवाल निम्नलिखित तरीके के हों-",
+   "desc": "Circle groups showing 3 बार एक = 3 X 1 = 3, then 3 बार दो and 3 बार तीन with blank boxes to fill"}
+]}

@@ -1,0 +1,17 @@
+{"pdf_page": 60, "figures": [
+  {"bbox": [0.085, 0.343, 0.315, 0.443],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Hands holding a pencil box (हल्का: कम वजन) and a bottle (भारी: अधिक वजन)"},
+  {"bbox": [0.075, 0.485, 0.3, 0.573],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Speech bubbles asking lightest/heaviest object, with bottle, pencil, school bag and lunch box"},
+  {"bbox": [0.075, 0.608, 0.325, 0.71],
+   "unit": {"week": "19", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board 'तुलना करें' with pencil, box, eraser, chair and ball"}
+]}

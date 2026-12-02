@@ -1,0 +1,22 @@
+{"pdf_page": 72, "figures": [
+  {"bbox": [0.075, 0.34, 0.343, 0.462],
+   "unit": {"week": "14", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Number line 30-51 showing 33 + 15 as a jump of +10 then +5, landing on 48"},
+  {"bbox": [0.08, 0.485, 0.255, 0.577],
+   "unit": {"week": "14", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Slips 'संख्या रेखा पर हल करें': 13 + 26, 28 + 19, 25 + 18, 19 + 26"},
+  {"bbox": [0.127, 0.606, 0.327, 0.694],
+   "unit": {"week": "14", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Board with a number line and sums 17 + 13, 27 + 12, 24 + 25 to fill in"},
+  {"bbox": [0.668, 0.82, 0.932, 0.876],
+   "unit": {"week": "14", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet snippet: solve 67 + 24 on a number line"}
+]}

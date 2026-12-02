@@ -1,0 +1,22 @@
+{"pdf_page": 77, "figures": [
+  {"bbox": [0.064, 0.344, 0.345, 0.458],
+   "unit": {"week": "24", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Coins and ₹10, ₹20 notes; a ₹5 coin shown as 5 pebbles"},
+  {"bbox": [0.083, 0.482, 0.335, 0.579],
+   "unit": {"week": "24", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Coins matched to a bundle of 10 sticks and 4 single sticks, making ₹14"},
+  {"bbox": [0.062, 0.606, 0.333, 0.712],
+   "unit": {"week": "24", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with ₹10 note + ₹5 coin = ? and ₹5+₹5+₹1+₹1 coins = ?"},
+  {"bbox": [0.672, 0.818, 0.93, 0.877],
+   "unit": {"week": "24", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: write the total value of three coins added together"}
+]}

@@ -1,0 +1,44 @@
+{
+  "pdf_page": 30,
+  "printed_page": "28",
+  "page_kind": "plan",
+  "header": "सप्ताह 12 से 14",
+  "units": [],
+  "shared": [
+    {
+      "number": null, "heading": "सप्ताह 12 से 14", "minutes": null,
+      "items": [],
+      "sections": [
+        {
+          "number": null, "heading": "सप्ताह 12", "minutes": null,
+          "items": [
+            {"type": "text", "text": "1, 2 व 3- संख्या ज्ञान और गिनती"},
+            {"type": "bullet", "text": "1. 1 से 9 तक की संख्याओं को लिखना और इनके सीधे व उल्टे क्रम को समझना"},
+            {"type": "bullet", "text": "2. 1 से 9 तक की संख्याओं की तुलनात्मक अवधारणा को समझना"},
+            {"type": "bullet", "text": "3. शून्य की अवधारणा (मात्रात्मक और प्रतीकात्मक) को समझना"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "सप्ताह 13", "minutes": null,
+          "items": [
+            {"type": "bullet", "text": "सावधिक पुनरावृत्ति"}
+          ],
+          "sections": []
+        },
+        {
+          "number": null, "heading": "सप्ताह 14", "minutes": null,
+          "items": [
+            {"type": "text", "text": "1, 2 व 3- संख्या ज्ञान और गिनती"},
+            {"type": "bullet", "text": "1. 10 के समूह में गिनती (टेन फ्रेम) को समझना"},
+            {"type": "bullet", "text": "2. 1-20 तक की संख्या (ठोस वस्तुओं और चित्रों के साथ) की गिनती (कविता/कहानी का निर्माण) को समझना"},
+            {"type": "bullet", "text": "3. 1 से 20 तक के संख्याओं की गिनती को गिनने के सिद्धान्त (Order irrelevency and abstraction) के साथ समझना"}
+          ],
+          "sections": []
+        }
+      ]
+    }
+  ],
+  "uncertain": [],
+  "notes": "Week-range overview page; list numbers kept in item text as printed. 'irrelevency' is printed so."
+}

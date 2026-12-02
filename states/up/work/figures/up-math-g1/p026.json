@@ -1,0 +1,22 @@
+{"pdf_page": 26, "figures": [
+  {"bbox": [0.1, 0.345, 0.3, 0.452],
+   "unit": {"week": "11", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Number card 6 with the written numeral 6, and six counters numbered 1 to 6"},
+  {"bbox": [0.08, 0.488, 0.31, 0.573],
+   "unit": {"week": "11", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Number 7, seven counters numbered 1 to 7, an arrow and the written numeral 7"},
+  {"bbox": [0.075, 0.612, 0.325, 0.707],
+   "unit": {"week": "11", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with 3 watermelon slices and 5 pears"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "11", "day": "1"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: count the objects and write the number, with 8 stars and an empty box"}
+]}

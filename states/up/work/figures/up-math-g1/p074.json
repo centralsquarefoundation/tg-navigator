@@ -1,0 +1,6 @@
+{"pdf_page": 74, "figures": [
+  {"bbox": [0.085, 0.34, 0.33, 0.46], "unit": {"week": "23", "day": "3"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "4 groups of 3 pencils: 3 + 3 + 3 + 3 = 12, 3 के 4 समूह, 4 बार 3"},
+  {"bbox": [0.08, 0.488, 0.325, 0.578], "unit": {"week": "23", "day": "3"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "4 groups of 5 dots: 5 + 5 + 5 + 5 = 20"},
+  {"bbox": [0.06, 0.61, 0.32, 0.71], "unit": {"week": "23", "day": "3"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at a board with 3 के 2 समूह, 4 के 5 समूह, 2 बार 6, 5 बार 3"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "23", "day": "3"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Practice box: कुल कितने हैं? groups of 3 dots with blank boxes"}
+]}

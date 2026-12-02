@@ -117,8 +117,9 @@ def verify(cfg, g, pack):
             continue
         ls = [l for l in pack['lessons'] if l['group'] == grp['id']]
         text = squeeze(' '.join(t for l in ls for t in [*l['intro'], *all_text(l['sections'] + l.get('shared', []))]))
-        if squeeze(grp['name']) not in text:
-            add('error', 'group-name-not-in-source', f"name «{grp['name']}» for {grp['key']!r} is not printed in that group's lessons",
+        missing = [n for n in grp['name'].split(' · ') if squeeze(n) not in text]
+        if missing:
+            add('error', 'group-name-not-in-source', f"name «{' · '.join(missing)}» for {grp['key']!r} is not printed in that group's lessons",
                 page=grp['pages'][0], doc=grp.get('doc'))
     for grp in pack['groups']:
         if seq == 'chapter-days' and not grp.get('opener_page'):

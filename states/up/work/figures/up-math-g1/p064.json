@@ -1,0 +1,17 @@
+{"pdf_page": 64, "figures": [
+  {"bbox": [0.115, 0.34, 0.31, 0.457],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Pouring cups of water into a bowl: एक कटोरी = 4 कप"},
+  {"bbox": [0.08, 0.488, 0.35, 0.574],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Bottle, glass and cups with a table धारिता / इकाई / परिणाम; 1 बोतल = 6 छोटे कप"},
+  {"bbox": [0.07, 0.607, 0.33, 0.71],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board of containers each = __ कटोरी"}
+]}

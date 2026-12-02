@@ -1,0 +1,12 @@
+{"pdf_page": 81, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "17", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board showing a number-grid pattern: 511 in the centre with arrows to empty boxes and +20; children reading below"},
+  {"bbox": [0.09, 0.645, 0.27, 0.72],
+   "unit": {"week": "17", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with grid cells 930 and 980 joined by arrows through an empty cell"}
+]}

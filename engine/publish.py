@@ -143,13 +143,13 @@ def main():
         if f.is_file():
             dest = site / f.relative_to(ROOT / 'app')
             dest.parent.mkdir(parents=True, exist_ok=True)
-            text_types = ('.html', '.js', '.css', '.webmanifest')
+            text_types = ('.html', '.js', '.css', '.webmanifest', '.svg')
             if f.suffix in text_types:
                 s = f.read_text(encoding='utf-8').replace('__VERSION__', digest)
                 s = s.replace('__DATA_FILES__', ', '.join(json.dumps(x) for x in files))
                 s = s.replace('__BRAND_FILES__', ', '.join(json.dumps(x) for x in brand_files))
                 s = s.replace('__THEME_CSS__', theme.css_root(tokens))
-                s = s.replace('__THEME_COLOR__', tokens['brand'])
+                s = s.replace('__THEME_COLOR__', tokens['brand']).replace('__ON_THEME_COLOR__', tokens['on-brand'])
                 s = s.replace('__APP_NAME__', (cfg.get('appTitle') or {}).get('hi', ''))
                 dest.write_text(s, encoding='utf-8')
             else:

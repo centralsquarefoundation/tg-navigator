@@ -1,0 +1,12 @@
+{"pdf_page": 61, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.485],
+   "unit": {"week": "11", "day": "3"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board with a place-value table सैकड़ा, दहाई, इकाई and the words एक सौ चार, teacher pointing"},
+  {"bbox": [0.09, 0.645, 0.35, 0.72],
+   "unit": {"week": "11", "day": "3"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with lines 110, 213 and तीन सौ चार to complete"}
+]}

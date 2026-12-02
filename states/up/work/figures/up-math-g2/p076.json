@@ -1,0 +1,22 @@
+{"pdf_page": 76, "figures": [
+  {"bbox": [0.083, 0.343, 0.312, 0.46],
+   "unit": {"week": "15", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Tens-ones tables adding 27 + 19 with regrouping 16 ones into 1 ten and 6, answer 46"},
+  {"bbox": [0.075, 0.485, 0.316, 0.57],
+   "unit": {"week": "15", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "10 sticks = 1 bundle (10 इकाई = 1 दहाई) and a tens-ones table for 33 + 17"},
+  {"bbox": [0.127, 0.607, 0.328, 0.692],
+   "unit": {"week": "15", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Board with sums 25 + 18 and 36 + 9"},
+  {"bbox": [0.668, 0.82, 0.932, 0.876],
+   "unit": {"week": "15", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet snippet: add in columns 36 + 14 and 37 + 9"}
+]}

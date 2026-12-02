@@ -1,0 +1,98 @@
+{
+  "pdf_page": 19,
+  "printed_page": "17",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "1", "day": "1"},
+      "keys_evidence": "yellow tabs 'सप्ताह 1' and 'दिवस 1' in the top header band",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": "1", "heading": "मौखिक भाषा विकास पर कार्य", "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": null, "minutes": null,
+             "items": [
+               {"type": "text", "text": "विद्यालय और साथियों से जुड़ाव।"},
+               {"type": "text", "text": "SEL और मौखिक खेल"},
+               {"type": "text", "text": "खेल से संबंधित सामग्री पहले से एकत्र कर लें।"}
+             ], "sections": []},
+            {"number": "1.1", "heading": "खेल गतिविधि", "minutes": "7–10",
+             "items": [
+               {"type": "bullet", "text": "‘करके दिखाओ’ गतिविधि को निर्देश एवं उदाहरण देकर समझाएँ।"},
+               {"type": "bullet", "text": "गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।"},
+               {"type": "bullet", "text": "आवश्यकतानुसार गतिविधि के समाप्त होने पर चर्चा करें।"}
+             ], "sections": []},
+            {"number": "1.2", "heading": "सामाजिक एवं भावनात्मक विकास गतिविधि", "minutes": "10–15",
+             "items": [
+               {"type": "bullet", "text": "‘परिचय’ गतिविधि को निर्देश एवं उदाहरण देकर समझाएँ।"},
+               {"type": "bullet", "text": "गतिविधि के चरणों के अनुसार इन्हें क्रियान्वित करवाएँ।"},
+               {"type": "bullet", "text": "आवश्यकतानुसार गतिविधि के समाप्त होने पर चर्चा करें।"}
+             ], "sections": []},
+            {"number": "1.3", "heading": "लेखन कार्य", "minutes": "10–12",
+             "items": [
+               {"type": "bullet", "text": "बच्चों को आज की गतिविधि से संबंधित कोई चित्र बनाकर, उसमें रंग भरने और अपने साथी के साथ बातचीत करने को कहें।"},
+               {"type": "bullet", "text": "बच्चे जब चित्र बना लें तो उनके चित्र को ‘बच्चों के कोना’ में लगा दें।"},
+               {"type": "bullet", "text": "3-4 बच्चों को बुलाकर, चित्र पर हुई चर्चा को सभी के साथ साझा करने को कहें।"}
+             ], "sections": []}
+          ]
+        },
+        {
+          "number": "2", "heading": "कार्यपुस्तिका (भाग-1) पर कार्य", "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": null, "minutes": null,
+             "items": [
+               {"type": "text", "text": "चयनित वर्णों (क, र) को पहचानना और उन्हें मिलाकर पढ़ना।"},
+               {"type": "text", "text": "डिजिटल कार्यपुस्तिका"},
+               {"type": "text", "text": "वर्ण पहचान के चरण पहले से देख लें।"}
+             ], "sections": []},
+            {"number": "2.1", "heading": "गतिविधि-1 और 2", "minutes": "15–17",
+             "items": [
+               {"type": "bullet", "text": "बोर्ड पर ‘क’ और ‘र’ वर्ण को अन्य वर्ण (8-10) के साथ लिखें। फिर 4-5 बच्चों को बुलाकर ‘क’ और ‘र’ वर्ण पहचानने और उस पर गोला लगाने को कहें। फिर बच्चों को कॉपी/नोटबुक में ‘क’ और ‘र’ वर्ण को पाँच-पाँच बार लिखने को कहें।"}
+             ], "sections": []},
+            {"number": "2.2", "heading": "गतिविधि-3", "minutes": "7–10",
+             "items": [
+               {"type": "bullet", "text": "‘क’ और ‘र’ वर्ण से शुरू होने वाले कुछ शब्दों को बोर्ड पर लिखें। फिर उन शब्दों को पढ़ें और बच्चों से उन शब्दों की पहली ध्वनि पहचानकर उसका प्रतीक बोर्ड पर लिखवाने का अभ्यास करवाएँ, जैसे रबर का पहला वर्ण ‘र’ आदि। इसके बाद बच्चों को नोटबुक/कॉपी में शब्दों का पहला वर्ण लिखने को कहें ।"}
+             ], "sections": []},
+            {"number": "2.3", "heading": "गतिविधि-4", "minutes": "7–10",
+             "items": [
+               {"type": "bullet", "text": "बच्चों को नोटबुक/कॉपी में कटहल का चित्र बनाकर उसमें रंग भरने को कहें। जब बच्चे चित्र बना लें तो अपने साथियों को दिखाने को कहें।"}
+             ], "sections": []}
+          ]
+        },
+        {
+          "number": "3", "heading": "कार्यपुस्तिका (भाग-2) पर कार्य", "minutes": "40",
+          "items": [],
+          "sections": [
+            {"number": null, "heading": null, "minutes": null,
+             "items": [
+               {"type": "text", "text": "बच्चों द्वारा पठन अभ्यास एवं रिमीडियल शिक्षण कार्य करना।"},
+               {"type": "text", "text": "डिजिटल कार्यपुस्तिका पठन अभ्यास-1"},
+               {"type": "text", "text": "पठन अभ्यास के शब्दों की सूची तैयार रखें।"}
+             ], "sections": []},
+            {"number": "3.1", "heading": "पठन अभ्यास कार्य", "minutes": "35–37",
+             "items": [
+               {"type": "bullet", "text": "पठन अभ्यास-1 के शब्दों को बोर्ड पर लिखें। फिर पढ़कर सुनाएँ और बच्चों से अंगुली रखकर अनुसरण करने को कहें।"},
+               {"type": "bullet", "text": "फिर बच्चों को जोड़ियों में पढ़ने को कहें।"},
+               {"type": "bullet", "text": "अंत में, पठन अभ्यास-1 के कुछ शब्दों जैसे- कर, मन, कम आदि पर बच्चों के संदर्भ और परिवेश से जोड़ते हुए चर्चा करें।"},
+               {"type": "bullet", "text": "फिर शब्दों को कॉपी में लिखने और पढ़ने को कहें।"}
+             ], "sections": []}
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {"number": null, "heading": "क्या आप जानते हैं?", "minutes": null,
+     "items": [
+       {"type": "text", "text": "कहानी और कविता सुनना-सुनाना बच्चों की भाषा, कल्पना और अभिव्यक्ति को बढ़ाता है।"}
+     ], "sections": []}
+  ],
+  "uncertain": [],
+  "notes": "Step 1.2 continues from the left column into the top of the right column (two bullets) before step 1.3. Step 3.1's first bullet wraps from the bottom of the left column into the top of the right column ('और बच्चों से अंगुली रखकर अनुसरण करने को कहें।'); kept as one bullet. Each period's aim line is printed in a coloured bar with a target icon; materials and tick-box lines follow in a yellow strip."
+}

@@ -1,0 +1,87 @@
+{
+  "pdf_page": 63,
+  "printed_page": "61",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "11", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 11'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "खोजें और जानें : इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 32-43 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 41 पर एक परियोजना कार्य दिया गया है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [{"type": "figure", "desc": "worksheet icon and 'प्रक्रियात्मक प्रवाह' label", "text": "प्रक्रियात्मक प्रवाह"}],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "11", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 11'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [
+           {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+           {"type": "figure", "desc": "number sequences and number line with +4 jumps (day 1 activity)", "text": "28 32 36 40 44 यह एक पैटर्न है। 54 58 59 60 61 यह एक पैटर्न नहीं है। दो संख्याओं के बीच का अंतर 4 है। +4 +4 +4 +4 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 संख्या के आधार पर बने पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
+           {"type": "figure", "desc": "flower-leaf pattern and non-pattern with repeating unit boxes (day 2 activity)", "text": "यह एक पैटर्न है यह एक पैटर्न नहीं है ? पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ को पहचानकर उसे आगे दोहराएँ। ठोस वस्तुओं और चित्रों के आधार पर पैटर्न की पहचान और आगे बढ़ाने की प्रक्रिया को समझना"},
+           {"type": "figure", "desc": "cuboid and cylinder traced on paper and cut out (day 3 activity)", "text": "परिवेश की विभिन्न वस्तुओं और चित्रों में 2डी आकृतियों (आयत, वर्ग, त्रिभुज, अंडाकार और वृत्त) को पहचानकर समझना"}
+         ],
+         "sections": []},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram: assessment worksheet and tracker split into groups A and B, leading to procedural fluency", "text": "आकलन : कार्यपत्रक मैंने सीख लिया आकलन ट्रैकर समूह A समूह B प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "11", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 11'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null,
+         "items": [],
+         "sections": [
+           {"number": null, "heading": "समूह A", "minutes": null,
+            "items": [
+              {"type": "text", "text": "दिवस 1 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+              {"type": "figure", "desc": "two number sequences with blanks to fill", "text": "16, 18, 20, ___, ___, ___ +2 +2 +2 68, 63, 58, ___, ___, ___"},
+              {"type": "figure", "desc": "matchstick bundle pattern and its repeating unit in boxes", "text": "यह एक पैटर्न है पैटर्न को आगे बढ़ाने के लिए ‘दोहराई जाने वाली इकाई’ का दोहराव।"}
+            ],
+            "sections": []},
+           {"number": null, "heading": "समूह B", "minutes": null,
+            "items": [{"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}],
+            "sections": []}
+         ]},
+        {"number": "2", "heading": null, "minutes": null,
+         "items": [
+           {"type": "figure", "desc": "flow diagram: groups A and B to worksheet / weekly revision, then procedural fluency", "text": "समूह A समूह B कार्यपत्रक साप्ताहिक पुनरावृत्ति प्रक्रियात्मक प्रवाह"},
+           {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+         ],
+         "sections": []},
+        {"number": "3", "heading": null, "minutes": null,
+         "items": [{"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}],
+         "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 6 कालांश 1 says 'दिवस 1 और 3 की गतिविधियाँ' but the pictures shown are from day 1 (number sequences) and day 2 (matchstick pattern), as printed."
+}

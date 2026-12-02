@@ -1,0 +1,22 @@
+{"pdf_page": 28, "figures": [
+  {"bbox": [0.088, 0.348, 0.308, 0.46],
+   "unit": {"week": "11", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Five blocks and five flowers, each numbered 1 to 5"},
+  {"bbox": [0.075, 0.485, 0.335, 0.575],
+   "unit": {"week": "11", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Number card 4, four counters numbered 1 to 4, and a speech bubble with 4"},
+  {"bbox": [0.07, 0.603, 0.325, 0.7],
+   "unit": {"week": "11", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with five bottles and six blocks"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "11", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: count the flowers and pick the right number from 5, 8, 9"}
+]}

@@ -1,0 +1,17 @@
+{"pdf_page": 96, "figures": [
+  {"bbox": [0.115, 0.343, 0.305, 0.458],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": "दक्षता शिक्षण - मैं करूँ",
+   "desc": "Balance of 66 - 39 and ? - 16: equal difference on both sides, 66 - 39 = 43 - 16"},
+  {"bbox": [0.115, 0.49, 0.285, 0.578],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "दक्षता शिक्षण - हम करें",
+   "desc": "Matching slips with equal differences: 33 - 19 / 49 - 24, 62 - 37 / 58 - 19, 87 - 48 / 48 - 34"},
+  {"bbox": [0.07, 0.605, 0.31, 0.708],
+   "unit": {"week": "21", "day": "1"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": "दक्षता शिक्षण - आप करो",
+   "desc": "Teacher beside a board: 17 - 7 = 13 - __, 35 - 28 = 26 - __, 57 - 32 = __ - 44, 78 - 49 = __ - 33"}
+]}

@@ -1,0 +1,93 @@
+{
+ "id": "up-math",
+ "subject": {
+  "hi": "गणित",
+  "en": "Mathematics"
+ },
+ "hierarchy": {
+  "keys": [
+   "week",
+   "day"
+  ],
+  "labels": {
+   "week": {
+    "hi": "सप्ताह",
+    "en": "Week"
+   },
+   "day": {
+    "hi": "दिवस",
+    "en": "Day"
+   }
+  },
+  "group_by": "week",
+  "unit_label": "day"
+ },
+ "layout_notes": [
+  "One teaching unit = one day. Each week prints three single-day pages (days 1, 2, 3) and then ONE page that holds days 4, 5 and 6 together (three units on that page).",
+  "Single-day page: top-left a calendar badge with two lines 'सप्ताह 09' and 'दिवस 2'. Key 'week' = the number after सप्ताह WITHOUT leading zero ('09' -> '9'), key 'day' = the number after दिवस. Classes 1-2 print the day's objective as a large title beside the badge; Class 3 prints it after a target icon as 'शिक्षण उद्देश्य : …'. Put that title line first in the unit's 'intro', exactly as printed (Class 3: including the words 'शिक्षण उद्देश्य :').",
+  "Below the title a strip of labelled facts: 'संसाधन : …', 'नए शब्द : …', 'आवश्यक पूर्व ज्ञान : …', 'सामान्य भूल : …', 'पाठ्यपुस्तक : …', 'निपुण कोड : M 101.1'. Each becomes one 'intro' line with its label, e.g. 'संसाधन : बोतल, किताब।', in reading order (left column top to bottom, then middle, then right). Icons are not text.",
+  "Period bars 'कालांश 1 <title> … 40 मिनट' are level-1 sections: number = the digit after कालांश ('1'), heading = the title printed in the bar (e.g. 'गणितीय बातचीत और दक्षता शिक्षण'), minutes = the printed minutes text ('40', or '30+10', '20+20' exactly as printed). Class 3 prints some periods as a bar 'कालांश 2' / 'कालांश 3' at the right end of a coloured row whose title is on the left (e.g. 'दक्षता अभ्यास कार्यपत्रक', 'गणित खेल :'): same rule.",
+  "Inside a period, the named sub-bands with their own minutes ('गणितीय बातचीत ⏱10 मिनट', 'दक्षता शिक्षण - मैं करूँ ⏱7 मिनट', 'दक्षता शिक्षण - हम करें', 'दक्षता शिक्षण - आप करो', 'गणित खेल ⏱20 मिनट', '70% से कम : रिमीडियल कार्य', '70% से अधिक : अभ्यास कार्य') are level-2 sections: number null, heading = the band text exactly as printed, minutes = its printed minutes or null. Text printed right of a period bar such as 'आप स्वयं करो' is an item of that period, type 'text'.",
+  "Inside a sub-band: a picture with labels on the left is ONE 'figure' item (labels in 'text'); then the text columns left to right, each top to bottom. Lines with • are 'bullet' items. Questions marked with a '?' icon are 'bullet' items (copy only the question text). The box 'क्या 70% छात्रों ने ? प्रश्नों का सही उत्तर दिया ?' with 'नहीं → रिमीडियल कार्य …' is a 'table' item: rows [['क्या 70% छात्रों ने प्रश्नों का सही उत्तर दिया ?'], ['नहीं', '<text beside नहीं>']].",
+  "Days 4-6 page: the badge shows only 'सप्ताह NN' (key week). In Classes 1-2 each day is a block under a dark bar 'दिवस 4' / 'दिवस 5' / 'दिवस 6' (key day = that number); inside, rows 'कालांश 1', 'कालांश 2', 'कालांश 3' are level-1 sections with number = the digit, heading null, minutes null unless printed, and the row text as items (a bold lead-in such as 'खोजें और जानें :' stays inside the item text). The heading 'दिवस 4, 5 और 6 की पाठयोजना' goes into the page 'header'.",
+  "Class 3 days 4-6 page: three large blocks 'खोजें और जानें' (day 4), 'समेकन शिक्षण योजना' with 'दिवस 5 ⏱40 मिनट', 'रिमीडियल शिक्षण योजना' with 'दिवस 6 ⏱40 मिनट'. The 'खोजें और जानें' block prints no 'दिवस 4'; its subtitle says 'अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन …': use key day '4' and quote that phrase in keys_evidence. Each block is one unit; its big title is a level-1 section (number null, heading = title, minutes as printed). The subtitle line and labelled items ('संसाधन: स्वयं सूची बनाएँ', 'आप करो', 'घर पर करने के लिए') are items. The coloured strips between blocks ('आकलन: कार्यपत्रक … मैंने सीख लिया …', 'समूह A / समूह B → …') belong to the block above them: level-2 sections, number null, heading null, items = their text in reading order. The three 'शिक्षण उद्देश्य' lines at the top of that page go into 'shared' (one section, heading null, bullet items) and also the arrow note beside them. Blank writing lines are not text.",
+  "Class 3 single-day page: period 1 has no title bar; 'कालांश 1' and '40 मिनट' are printed at the top right beside the objective. Make it level-1 section number '1', heading null, minutes '40'. Its row label 'दक्षता शिक्षण:' is printed once at the left with cells 'मैं करूँ (7 मिनट)', 'हम करें (13 मिनट)' beside it and later 'आप करो': write each cell as a level-2 section headed 'दक्षता शिक्षण: मैं करूँ', 'दक्षता शिक्षण: हम करें', 'दक्षता शिक्षण: आप करो' (the row label + the cell label, as printed), minutes from the cell. Period 2 and 3 headings are the whole printed line (e.g. 'दक्षता अभ्यास कार्यपत्रक 1 + प्रक्रियात्मक प्रवाह', 'गणित खेल : 1 | संख्याओं के साथ आंख मिचौली।'); a box at the end of period 3 with only minutes and a pointing-hand line is a level-2 section with heading null and its minutes.",
+  "Lines marked with a pointing-hand or arrow icon are 'bullet' items. A flow diagram (icons joined by arrows, e.g. 'आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह') is one 'figure' item with its labels in 'text', in arrow order; sentences printed beside it are 'text' items.",
+  "Side-by-side sub-blocks headed 'समूह A' and 'समूह B' inside a कालांश row are level-2 sections (number null, heading 'समूह A' / 'समूह B'), each with its own items.",
+  "A 'क्या आप जानते हैं?' or tip box that is not inside a period goes into 'shared' with that heading.",
+  "Pages without a day badge are not lesson pages: a week-range overview ('सप्ताह 1 से 6 पुनरावृत्ति कार्य', 'सप्ताह 14 से 19' with the weekly objectives) or a periodic revision page ('सावधिक पुनरावृत्ति' with a 'सप्ताह 13' / 'सप्ताह 20' badge) is page_kind 'plan': transcribe its content into 'shared' (heading = printed title; one sub-section per week circle/badge, heading = 'सप्ताह N' as printed, bullet items; right-aligned labels like '1, 2 व 3- संख्या ज्ञान' are 'text' items in that sub-section). Annual objective tables and weekly overview pages are also 'plan'.",
+  "Ignore the footer 'कक्षा N । आधारशिला क्रियान्वयन शिक्षक संदर्शिका । गणित' but record the printed page number at bottom right."
+ ],
+ "transcribe_shared_on": [
+  "lesson",
+  "plan"
+ ],
+ "checks": {
+  "key_pattern": {
+   "week": "^[0-9]+$",
+   "day": "^[1-6]$"
+  },
+  "sequence": "week-day",
+  "days_per_week": 6
+ },
+ "print_colors": {
+  "source": "Sampled from the page images: Math G2 pdf pp19, 22; Math G1 pdf p19. Class 3 prints other colours (see state.json guide up-math-g3).",
+  "lesson_band": "#357bad",
+  "sections": [
+   {
+    "heading": "गणितीय बातचीत",
+    "color": "#eeaa5a",
+    "tint": "#fbeee0"
+   },
+   {
+    "heading": "दक्षता शिक्षण",
+    "color": "#eeaa5a",
+    "tint": "#fbeee0"
+   },
+   {
+    "heading": "कार्यपत्रक",
+    "color": "#e68e8f",
+    "tint": "#f9e3e3"
+   },
+   {
+    "heading": "गणित खेल",
+    "color": "#c1a2c5",
+    "tint": "#f1e8f2"
+   },
+   {
+    "heading": "70% से कम",
+    "color": "#c1a2c5",
+    "tint": "#c8e8f7"
+   },
+   {
+    "heading": "70% से अधिक",
+    "color": "#c1a2c5",
+    "tint": "#c8e8f7"
+   }
+  ],
+  "default_section": {
+   "color": "#e0bed9",
+   "tint": "#f8f2f7"
+  }
+ }
+}

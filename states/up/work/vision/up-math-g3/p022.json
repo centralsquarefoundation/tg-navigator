@@ -1,0 +1,116 @@
+{
+  "pdf_page": 22,
+  "printed_page": "20",
+  "page_kind": "lesson",
+  "header": null,
+  "units": [
+    {
+      "keys": {"week": "1", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 01'; block prints no 'दिवस 4', subtitle says 'अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "खोजें और जानें", "minutes": null,
+          "items": [
+            {"type": "text", "text": "अनुदेशात्मक कार्य पूरा करने के बाद चौथे दिन ‘खोजें और जानें’ कार्य बच्चों को दें।"},
+            {"type": "text", "text": "आप करो"},
+            {"type": "text", "text": "घर पर करने के लिए"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": []
+        }
+      ]
+    },
+    {
+      "keys": {"week": "1", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 01'; block label 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "समेकन शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "पूरी कक्षा के साथ: इस सप्ताह में सिखाए गए तीनों उद्देश्यों की सीख सुनिश्चित करें"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन: कार्यपत्रक"},
+                {"type": "text", "text": "मैंने सीख लिया"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "आकलन ट्रैकर में सही उत्तर दर्ज करें"},
+                {"type": "bullet", "text": "समूह A (50% से कम)"},
+                {"type": "bullet", "text": "समूह B (50% से बराबर या ज्यादा)"},
+                {"type": "bullet", "text": "रिमीडियल शिक्षण योजना"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keys": {"week": "1", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 01'; block label 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {
+          "number": null, "heading": "रिमीडियल शिक्षण योजना", "minutes": "40",
+          "items": [
+            {"type": "text", "text": "सभी बच्चों के साथ काम करें"},
+            {"type": "text", "text": "आकलन के अनुसार, बच्चों को समझने में हो रही कठिनाइयों के निवारण के लिए रिमीडियल योजना सोचें और बनाएँ"},
+            {"type": "text", "text": "संसाधन: स्वयं सूची बनाएँ"}
+          ],
+          "sections": [
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "समूह A"},
+                {"type": "text", "text": "समूह B"},
+                {"type": "bullet", "text": "साप्ताहिक पुनरावृत्ति कार्यपत्रक"},
+                {"type": "text", "text": "आप स्वयं करो"},
+                {"type": "text", "text": "अगले कालांश में"}
+              ],
+              "sections": []
+            },
+            {
+              "number": null, "heading": null, "minutes": null,
+              "items": [
+                {"type": "text", "text": "‘खोजें और जानें’ कार्य की समीक्षा करें"}
+              ],
+              "sections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "number": null, "heading": null, "minutes": null,
+      "items": [
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 99 तक की संख्याओं के संख्या नाम को पहचान कर समझना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 99 तक की संख्याओं (चित्रों और प्रतीक के साथ) को इकाई और दहाई में (पहेलियों को बनाना) समझना।"},
+        {"type": "bullet", "text": "शिक्षण उद्देश्य: 99 तक की संख्याओं (चित्रों और प्रतीक के साथ)की तुलना (दो संख्याओं में) को समझना।"},
+        {"type": "text", "text": "तीनों शिक्षण उद्देश्य मिलाकर समझ पक्की करने के लिए ‘खोजें और जानें’ कार्य, समेकन और रिमीडियल शिक्षण योजना बनाएँ"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": [],
+  "notes": "Class 3 days 4-6 page. Day 4 block has no coloured strip below it. Day 5 block has two strips: 'आकलन: कार्यपत्रक … मैंने सीख लिया … आप स्वयं करो … अगले कालांश में' and the tracker row whose arrows lead to 'समूह A (50% से कम)' / 'समूह B (50% से बराबर या ज्यादा)' and then '→ रिमीडियल शिक्षण योजना' (arrow targets recorded as bullets). Day 6 block has two strips: 'समूह A / समूह B → साप्ताहिक पुनरावृत्ति कार्यपत्रक … आप स्वयं करो … अगले कालांश में', and a separate beige strip '‘खोजें और जानें’ कार्य की समीक्षा करें'. Blank writing lines omitted."
+}

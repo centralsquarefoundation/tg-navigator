@@ -1,0 +1,12 @@
+{"pdf_page": 23, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "2", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board showing 15 + 14; children reading below"},
+  {"bbox": [0.09, 0.645, 0.33, 0.725],
+   "unit": {"week": "2", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with coloured number cards 1, 2, 3, 4, 5"}
+]}

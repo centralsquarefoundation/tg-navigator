@@ -1,0 +1,9 @@
+{"pdf_page": 39, "figures": [
+  {"bbox": [0.205, 0.396, 0.375, 0.49], "unit": {"week": "14", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "Ten frames: full 10 frame and a frame of 5 completed to 10"},
+  {"bbox": [0.48, 0.388, 0.635, 0.48], "unit": {"week": "14", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "Bowl of 10 pebbles and bowl with 1 pebble: 10 और 1 = 11"},
+  {"bbox": [0.71, 0.378, 0.9, 0.478], "unit": {"week": "14", "day": "5"}, "section": "1", "after_text": "समेकन शिक्षण योजना : चित्र में दी गई", "desc": "15 blocks counted, rearranged and counted again"},
+  {"bbox": [0.18, 0.558, 0.755, 0.622], "unit": {"week": "14", "day": "5"}, "section": "2", "after_text": "आकलन : कार्यपत्रक मैंने सीख लिया", "desc": "Flow: assessment tracker to group A / group B to procedural fluency"},
+  {"bbox": [0.095, 0.736, 0.365, 0.832], "unit": {"week": "14", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Ten pebbles in two rows with speech bubble '10 हैं!'"},
+  {"bbox": [0.38, 0.733, 0.665, 0.834], "unit": {"week": "14", "day": "6"}, "section": "1", "after_text": "दिवस 1 और 2 की गतिविधियाँ बच्चों को कराएँ -", "desc": "Group of 10 pebbles and 4 pebbles making card 14"},
+  {"bbox": [0.2, 0.835, 0.75, 0.895], "unit": {"week": "14", "day": "6"}, "section": "2", "after_text": null, "desc": "Flow: group A / group B to worksheet and weekly revision to procedural fluency"}
+]}

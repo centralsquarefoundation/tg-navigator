@@ -1,0 +1,39 @@
+{
+  "pdf_page": 14,
+  "printed_page": "12",
+  "page_kind": "plan",
+  "header": "दिवस 5 (समेकन और आकलन)",
+  "units": [],
+  "shared": [
+    {
+      "number": null,
+      "heading": "दिवस 5 (समेकन और आकलन)",
+      "minutes": null,
+      "items": [
+        {
+          "type": "figure",
+          "desc": "Four icons joined by arrows, each above a thumbnail of the corresponding guide or workbook page (day 4-6 guide page, workbook 'मैंने सीख लिया' page, procedural-fluency page, weekly assessment tracker).",
+          "text": "कालांश 1 समेकन शिक्षण योजना (हर सप्ताह में सीखे गए तीनों उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें) → कालांश 2 आकलन (मैंने सीख लिया) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका) → आकलन ट्रैकर (संदर्शिका)"
+        }
+      ],
+      "sections": []
+    },
+    {
+      "number": null,
+      "heading": "दिवस 6 (रिमीडियल और पुनरावृत्ति)",
+      "minutes": null,
+      "items": [
+        {
+          "type": "figure",
+          "desc": "Three icons joined by arrows, each above a page thumbnail; arrows from the remedial-plan thumbnail point to group labels on both sides.",
+          "text": "कालांश 1 रिमीडियल शिक्षण योजना → कालांश 2 पुनरावृत्ति (साप्ताहिक पुनरावृत्ति) (कार्यपुस्तिका) → प्रक्रियात्मक प्रवाह (संदर्शिका)\nसमूह A (दिए गए दिवसों की गतिविधि करें।)\nसमूह B (दिए गए दिवसों के कार्यपत्रक के प्रक्रियात्मक प्रवाह के जैसे प्रश्न बच्चों को अभ्यास के लिए दें।)"
+        },
+        {"type": "text", "text": "* प्रक्रियात्मक प्रवाह - प्रतिदर्श प्रश्न संदर्शिका में उपलब्ध हैं (पृष्ठ संख्या 122-133)।"},
+        {"type": "text", "text": "* दिवस 5 और 6 में कालांश 3 रिक्त कालांश है जिसका उपयोग आवश्यकता अनुसार करें।"}
+      ],
+      "sections": []
+    }
+  ],
+  "uncertain": [],
+  "notes": "Explainer page for days 5 and 6 (no day badge), classed as 'plan' like pages 10-11. Two big titles on one page: header holds the first, both given as shared sections. Footnote prints page range 122-133 whereas the previous page prints 112-133; both copied as printed. Thumbnail text not transcribed; ' | ' separators not printed."
+}

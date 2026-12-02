@@ -1,0 +1,22 @@
+{"pdf_page": 27, "figures": [
+  {"bbox": [0.085, 0.338, 0.31, 0.462],
+   "unit": {"week": "11", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Five bottles labelled 1-5 (वस्तुओं की संख्या) and labelled पहली to पाँचवीं (वस्तुओं का क्रम)"},
+  {"bbox": [0.07, 0.485, 0.33, 0.578],
+   "unit": {"week": "11", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Six stones for the number 6, and a row of stones with the second one circled (दूसरा)"},
+  {"bbox": [0.075, 0.607, 0.315, 0.7],
+   "unit": {"week": "11", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with the numbers 9, 5, 6, 7, 3, 2"},
+  {"bbox": [0.67, 0.82, 0.932, 0.875],
+   "unit": {"week": "11", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: circle the fourth bird, with a row of birds"}
+]}

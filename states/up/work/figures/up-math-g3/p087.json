@@ -1,0 +1,12 @@
+{"pdf_page": 87, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "18", "day": "3"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board listing 117, 127, 177, 271, 727, 712; children reading below"},
+  {"bbox": [0.09, 0.645, 0.27, 0.72],
+   "unit": {"week": "18", "day": "3"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with the question: largest 3-digit number from 3, 2, 4 without repeating a digit"}
+]}

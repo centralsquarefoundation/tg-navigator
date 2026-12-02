@@ -1,0 +1,22 @@
+{"pdf_page": 83, "figures": [
+  {"bbox": [0.08, 0.343, 0.343, 0.458],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Handkerchief folded into halves (पूरा, हिस्सा), triangle split into two halves (आधा), flower with a part marked"},
+  {"bbox": [0.075, 0.49, 0.325, 0.565],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": "आधा या पूरा ? आधे का पूरा कीजिए -",
+   "desc": "Half and whole objects: glass, half fruit, watermelon, bottle, pencil"},
+  {"bbox": [0.068, 0.606, 0.333, 0.712],
+   "unit": {"week": "25", "day": "3"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board 'आधा या पूरा?' with half and whole drawings of a butterfly, apple, tree and building"},
+  {"bbox": [0.672, 0.818, 0.93, 0.875],
+   "unit": {"week": "25", "day": "3"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: identify whole or half sun (पूरा / आधा)"}
+]}

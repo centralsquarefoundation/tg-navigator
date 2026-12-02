@@ -1,0 +1,22 @@
+{"pdf_page": 109, "figures": [
+  {"bbox": [0.085, 0.34, 0.32, 0.45],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Clocks with hour and minute hands labelled, showing 7 o'clock"},
+  {"bbox": [0.085, 0.493, 0.32, 0.57],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Clock showing 5 o'clock with the question what time is it"},
+  {"bbox": [0.068, 0.612, 0.326, 0.695],
+   "unit": {"week": "24", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher at board with a clock to read and a clock face to draw 09:00"},
+  {"bbox": [0.67, 0.82, 0.93, 0.877],
+   "unit": {"week": "24", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Practice box: read the time on the clock"}
+]}

@@ -1,0 +1,12 @@
+{"pdf_page": 39, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "6", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Board with a table 'माचिस की तीलियाँ' (बंडल और तीलियां, 100, 10, 1, संख्या) showing bundles and loose sticks for 123; teacher and children below"},
+  {"bbox": [0.09, 0.64, 0.33, 0.72],
+   "unit": {"week": "6", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Teacher pointing at a board showing 129 as one hundred-bundle, two ten-bundles and nine loose sticks"}
+]}

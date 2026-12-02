@@ -1,0 +1,12 @@
+{"pdf_page": 69, "figures": [
+  {"bbox": [0.07, 0.38, 0.35, 0.60],
+   "unit": {"week": "14", "day": "1"},
+   "section": "दक्षता शिक्षण: मैं करूँ",
+   "after_text": null,
+   "desc": "Teacher at a board with a dot grid and '2 बार 4 = 8   2x4 = 8'; children reading below"},
+  {"bbox": [0.09, 0.645, 0.27, 0.725],
+   "unit": {"week": "14", "day": "1"},
+   "section": "दक्षता शिक्षण: आप करो",
+   "after_text": null,
+   "desc": "Green board with '__ x __ =12' written twice"}
+]}

@@ -1,0 +1,5 @@
+{"pdf_page": 46, "figures": [
+  {"bbox": [0.10, 0.335, 0.32, 0.46], "unit": {"week": "16", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "Before, then, now panels: 7 pebbles, 4 taken away, 3 left"},
+  {"bbox": [0.07, 0.605, 0.335, 0.71], "unit": {"week": "16", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher beside a board showing subtraction with crossed-out circles"},
+  {"bbox": [0.67, 0.82, 0.93, 0.875], "unit": {"week": "16", "day": "2"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: take 2 away from 4 with crossed circles"}
+]}

@@ -1,0 +1,78 @@
+{
+  "pdf_page": 103,
+  "printed_page": "101",
+  "page_kind": "lesson",
+  "header": "दिवस 4, 5 और 6 की पाठयोजना",
+  "units": [
+    {
+      "keys": {"week": "22", "day": "4"},
+      "keys_evidence": "badge 'सप्ताह 22'; dark bar 'दिवस 4'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "खोजें और जानें: इस सप्ताह पढ़ाए गए तीन शिक्षण उद्देश्यों से जुड़े अभ्यास कार्य ‘आनंदमय गणित’ के पृष्ठ 72-82 में दिए गए हैं। शिक्षक वही या उसी प्रकार के अभ्यास बच्चों से हल कराएँ। पृष्ठ 75, 80 और 82 पर परियोजना कार्य दिए गए है, उसे भी बच्चों से गृहकार्य में करवा सकते हैं।"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "worksheet icon and a dark label", "text": "प्रक्रियात्मक प्रवाह"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "22", "day": "5"},
+      "keys_evidence": "badge 'सप्ताह 22'; bar 'दिवस 5'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "समेकन शिक्षण योजना : चित्र में दी गई गतिविधियों के माध्यम से इस सप्ताह में सीखे गए तीनों शिक्षण उद्देश्यों की समझ पूरी कक्षा के साथ सुनिश्चित करें।"},
+          {"type": "figure", "desc": "a board measured with pencils and dusters", "text": "अमानक वस्तुओं से लम्बाई मापना बोर्ड = 7 पेंसिल बोर्ड = 5 डस्टर गैर मानक इकाइयों (पेंसिल, डस्टर, कदम आदि) का उपयोग कर मापन को समझना"},
+          {"type": "figure", "desc": "a simple balance, then the balance tipped by a book against a pencil", "text": "पलड़ा पलड़ा सरल संतुलन का प्रयोग से वस्तुओं के वजन की तुलना कर भार को समझना"},
+          {"type": "figure", "desc": "water poured from cups into a bowl; a bowl equal to four cups", "text": "= एक कटोरी = 4 गिलास गैर मानक इकाइयों की सहायता से विभिन्न पात्रों की तुलना कर धारिता को समझना"}
+        ], "sections": []},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "आकलन : कार्यपत्रक मैंने सीख लिया"},
+          {"type": "figure", "desc": "flow diagram: assessment tracker splits into two groups, both lead to the procedural-fluency label", "text": "आकलन ट्रैकर → समूह A / समूह B → प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    },
+    {
+      "keys": {"week": "22", "day": "6"},
+      "keys_evidence": "badge 'सप्ताह 22'; bar 'दिवस 6'",
+      "column": 1,
+      "continues_from_previous_page": false,
+      "intro": [],
+      "sections": [
+        {"number": "1", "heading": null, "minutes": null, "items": [], "sections": [
+          {"number": null, "heading": "समूह A", "minutes": null, "items": [
+            {"type": "text", "text": "दिवस 2 और 3 की गतिविधियाँ बच्चों को कराएँ -"},
+            {"type": "figure", "desc": "pairs of objects beside an empty two-column table", "text": "हल्का भारी"},
+            {"type": "figure", "desc": "a jug, a cup, a bowl, a spoon and a glass beside an empty two-column table", "text": "अनुमान परिणाम"}
+          ], "sections": []},
+          {"number": null, "heading": "समूह B", "minutes": null, "items": [
+            {"type": "text", "text": "सप्ताह के दिवस 1 से 3 के संदर्शिका में दिए गए प्रक्रियात्मक प्रवाह के प्रश्नों जैसे प्रश्न बच्चों को अभ्यास के लिए दें।"}
+          ], "sections": []}
+        ]},
+        {"number": "2", "heading": null, "minutes": null, "items": [
+          {"type": "figure", "desc": "flow diagram: both groups lead to worksheet and weekly revision, then to the procedural-fluency label", "text": "समूह A / समूह B → कार्यपत्रक साप्ताहिक पुनरावृत्ति → प्रक्रियात्मक प्रवाह"},
+          {"type": "text", "text": "संदर्शिका के अंत में दिए गए 8-10 प्रश्नों को हल करने के लिए दें।"}
+        ], "sections": []},
+        {"number": "3", "heading": null, "minutes": null, "items": [
+          {"type": "text", "text": "रिक्त कालांश का उपयोग आवश्यकता अनुसार करें।"}
+        ], "sections": []}
+      ]
+    }
+  ],
+  "shared": [],
+  "uncertain": [],
+  "notes": "Day 4 कालांश 2 prints only a worksheet icon and the 'प्रक्रियात्मक प्रवाह' label (recorded as a figure). Day 6 कालांश 1 has समूह A / समूह B sub-blocks."
+}

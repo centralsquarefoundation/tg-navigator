@@ -1,0 +1,22 @@
+{"pdf_page": 82, "figures": [
+  {"bbox": [0.075, 0.343, 0.33, 0.448],
+   "unit": {"week": "25", "day": "2"},
+   "section": "दक्षता शिक्षण - मैं करूँ",
+   "after_text": null,
+   "desc": "Shoe box labelled cuboid with 8 corners, 12 edges and 6 unequal faces"},
+  {"bbox": [0.075, 0.485, 0.33, 0.575],
+   "unit": {"week": "25", "day": "2"},
+   "section": "दक्षता शिक्षण - हम करें",
+   "after_text": null,
+   "desc": "Cone (शंकु) shown as a funnel and as a labelled drawing with curved face, flat face and corner"},
+  {"bbox": [0.062, 0.606, 0.333, 0.712],
+   "unit": {"week": "25", "day": "2"},
+   "section": "दक्षता शिक्षण - आप करो",
+   "after_text": null,
+   "desc": "Teacher beside a board with a brick, ball, party hat and ice-cream cone"},
+  {"bbox": [0.672, 0.818, 0.93, 0.875],
+   "unit": {"week": "25", "day": "2"},
+   "section": "70% से अधिक : अभ्यास कार्य",
+   "after_text": null,
+   "desc": "Worksheet box: circle the shape with the most corners and name it (cube, cuboid, cylinder, sphere, cone)"}
+]}

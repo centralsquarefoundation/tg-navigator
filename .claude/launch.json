@@ -4,8 +4,26 @@
     {
       "name": "haryana-site",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "build/haryana/site"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--directory",
+        "build/haryana/site"
+      ],
       "port": 8765
+    },
+    {
+      "name": "all-states",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8766",
+        "--directory",
+        "build/_gh-pages"
+      ],
+      "port": 8766
     }
   ]
 }

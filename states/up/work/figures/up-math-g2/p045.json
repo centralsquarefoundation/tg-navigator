@@ -1,0 +1,5 @@
+{"pdf_page": 45, "figures": [
+  {"bbox": [0.075, 0.345, 0.34, 0.458], "unit": {"week": "7", "day": "2"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "tens-ones tables comparing 85 with 58 and 85 with 89"},
+  {"bbox": [0.065, 0.485, 0.33, 0.575], "unit": {"week": "7", "day": "2"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "number cards 54, 69, 74, 87 with a speech bubble to pick two and compare"},
+  {"bbox": [0.06, 0.6, 0.33, 0.71], "unit": {"week": "7", "day": "2"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "teacher at a board asking which number is bigger: 46 or 38, 87 or 56"}
+]}

@@ -16,6 +16,8 @@ deploy it or follow its AGENTS.md/HANDOFF.md rules here. A local copy may exist 
 | Noto Sans Devanagari / Noto Sans fonts (OFL) | `app/fonts/` | none |
 | Teaching flow: आज · पूरा साल · सभी पाठ tabs, grade/subject pickers, lesson anatomy (banner → chips → sections → my note → “पढ़ा दिया है” → original pages), device-only teacher data | `app/` | rewritten as one data-driven app; CSF branding |
 | Type and touch rules (17px body, ≥48px controls, no text < 13px, 320px no scroll) | `app/styles.css` | CSF palette instead of UP palette |
+| UP Teacher Guide PDFs (from its git history, checksums match its manifest) | outside git, `TG_SOURCES` | re-transcribed with our pipeline; its own lesson text is condensed in places, so it was not imported |
+| Its week/day → page map for UP | `states/up/reference/*.json` | used only as an independent placement check (`crosscheck.py` reference) |
 | Principles: keep source wording, every lesson keeps its original page, never claim academic sign-off | everywhere | — |
 
 ## What we did not take, and why

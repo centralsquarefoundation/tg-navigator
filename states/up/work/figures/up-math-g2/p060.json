@@ -1,0 +1,6 @@
+{"pdf_page": 60, "figures": [
+  {"bbox": [0.075, 0.338, 0.338, 0.46], "unit": {"week": "11", "day": "1"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": null, "desc": "A number pattern and a non-pattern, with a number line 30-48 jumping +4"},
+  {"bbox": [0.075, 0.488, 0.3, 0.575], "unit": {"week": "11", "day": "1"}, "section": "दक्षता शिक्षण - हम करें", "after_text": null, "desc": "Pattern cards 16, 18, 20 (+2) and 68, 63, 58 with blanks to continue"},
+  {"bbox": [0.06, 0.605, 0.338, 0.705], "unit": {"week": "11", "day": "1"}, "section": "दक्षता शिक्षण - आप करो", "after_text": null, "desc": "Teacher at a board showing patterns 18, 22, 26 and 70, 65, 60 with blanks"},
+  {"bbox": [0.665, 0.818, 0.93, 0.875], "unit": {"week": "11", "day": "1"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": null, "desc": "Worksheet box: fill missing numbers in 10, 14, 18, __, 26, __, 34"}
+]}

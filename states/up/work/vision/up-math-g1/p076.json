@@ -1,0 +1,31 @@
+{
+  "pdf_page": 76,
+  "printed_page": "74",
+  "page_kind": "plan",
+  "header": "सप्ताह 24 से 25",
+  "units": [],
+  "shared": [
+    {"number": null, "heading": "सप्ताह 24 से 25", "minutes": null,
+     "items": [],
+     "sections": [
+       {"number": null, "heading": "सप्ताह 24", "minutes": null,
+        "items": [
+          {"type": "text", "text": "1 - धन, 2 व 3 - डेटा हैंडिलिंग"},
+          {"type": "bullet", "text": "1. 20 रुपये तक सिक्कों और नोटों की पहचान और उपयोग को समझना"},
+          {"type": "bullet", "text": "2. परिवेश/दिखाए गए चित्र से सूचनाओं को एकत्रित करने की प्रक्रिया और उनके वर्गीकरण को समझना"},
+          {"type": "bullet", "text": "3. परिवेश/दिखाए गए चित्र से एकत्रित और वर्गीकृत की गई सूचनाओं की तुलना को समझना"}
+        ],
+        "sections": []},
+       {"number": null, "heading": "सप्ताह 25", "minutes": null,
+        "items": [
+          {"type": "text", "text": "1, 2 व 3-आकार"},
+          {"type": "bullet", "text": "1. परिवेश के विभिन्न वस्तुओं के माध्यम से 3डी आकृतियों को पहचानना"},
+          {"type": "bullet", "text": "2. परिवेश के विभिन्न वस्तुओं के कोनों, किनारों और पृष्ठों को गिनकर 3डी आकृतियों को समझना"},
+          {"type": "bullet", "text": "3. वस्तुओं का उपयोग कर आधा-पूरा और इनके आपसी सम्बन्ध को समझना"}
+        ],
+        "sections": []}
+     ]}
+  ],
+  "uncertain": [],
+  "notes": "Week-range overview page (no day badge); printed list numbers kept inside the bullet text."
+}

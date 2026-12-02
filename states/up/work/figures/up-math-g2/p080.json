@@ -1,0 +1,6 @@
+{"pdf_page": 80, "figures": [
+  {"bbox": [0.075, 0.343, 0.315, 0.448], "unit": {"week": "16", "day": "3"}, "section": "दक्षता शिक्षण - मैं करूँ", "after_text": "दक्षता शिक्षण - मैं करूँ", "desc": "Estimating 37 + 26 by jumping to 40 and 30 on number strips, 40 + 30 = 70"},
+  {"bbox": [0.075, 0.488, 0.32, 0.575], "unit": {"week": "16", "day": "3"}, "section": "दक्षता शिक्षण - हम करें", "after_text": "दक्षता शिक्षण - हम करें", "desc": "Estimate-then-solve sums matched to number cards, and tens/ones addition 33 + 36 with estimate cards 80 and 40"},
+  {"bbox": [0.08, 0.612, 0.31, 0.682], "unit": {"week": "16", "day": "3"}, "section": "दक्षता शिक्षण - आप करो", "after_text": "दक्षता शिक्षण - आप करो", "desc": "Teacher beside board: 62 + 28 '70 से अधिक', 33 + 24 '60 से कम'"},
+  {"bbox": [0.668, 0.82, 0.93, 0.875], "unit": {"week": "16", "day": "3"}, "section": "70% से अधिक : अभ्यास कार्य", "after_text": "70% से अधिक : अभ्यास कार्य", "desc": "Practice box: estimate whether 56 + 35 is less or more than 50"}
+]}
