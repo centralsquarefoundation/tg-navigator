@@ -1,0 +1,880 @@
+{
+ "version": "305b2ff7c2",
+ "state": {
+  "id": "up",
+  "label": {
+   "hi": "उत्तर प्रदेश",
+   "en": "Uttar Pradesh"
+  },
+  "edition": "2026–27",
+  "appTitle": {
+   "hi": "शिक्षक संदर्शिका · उत्तर प्रदेश",
+   "en": "Teacher Guide · Uttar Pradesh"
+  },
+  "sourceNotice": {
+   "hi": "आधारशिला क्रियान्वयन शिक्षक संदर्शिका, सत्र 2026–2027 से। हर पाठ के साथ मूल पृष्ठ देखें।",
+   "en": "From the Aadharshila implementation Teacher Guides, session 2026–2027. Each lesson links to its original page."
+  },
+  "brand": {
+   "logos": [
+    {
+     "src": "brand/up-shasan-emblem.png",
+     "alt": {
+      "hi": "उत्तर प्रदेश शासन",
+      "en": "Government of Uttar Pradesh"
+     }
+    },
+    {
+     "src": "brand/samagra-shiksha.png",
+     "alt": {
+      "hi": "समग्र शिक्षा",
+      "en": "Samagra Shiksha"
+     }
+    },
+    {
+     "src": "brand/nipun-bharat.png",
+     "alt": {
+      "hi": "निपुण भारत",
+      "en": "NIPUN Bharat"
+     }
+    }
+   ],
+   "footerLogos": [
+    {
+     "src": "brand/csf-logo.png",
+     "alt": {
+      "hi": "सेंट्रल स्क्वेयर फाउंडेशन",
+      "en": "Central Square Foundation"
+     }
+    }
+   ],
+   "department": {
+    "hi": "बेसिक शिक्षा विभाग, उत्तर प्रदेश",
+    "en": "Basic Education Department, Uttar Pradesh"
+   },
+   "logosSource": "Cut from the vector logos printed on the cover of the UP Math G2 Teacher Guide 2026–27 (pdf page 1).",
+   "colorsSource": "Sampled from the page images: header band and week/day tabs, Hindi G2 pdf p19; Math G2 pdf p19 band #357bad."
+  }
+ },
+ "guides": [
+  {
+   "id": "up-hindi-g1",
+   "doc": "up-hindi-g1",
+   "subject": "hindi",
+   "subjectLabel": {
+    "hi": "भाषा (हिन्दी)",
+    "en": "Language (Hindi)"
+   },
+   "grade": 1,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-hindi-g1": 152
+   },
+   "sections": [
+    {
+     "doc": "up-hindi-g1",
+     "pages": [
+      43,
+      43
+     ],
+     "title": {
+      "hi": "सप्ताह 13 की योजना",
+      "en": "Week 13 plan"
+     }
+    },
+    {
+     "doc": "up-hindi-g1",
+     "pages": [
+      80,
+      80
+     ],
+     "title": {
+      "hi": "सप्ताह 20 की योजना",
+      "en": "Week 20 plan"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-hindi-g1",
+     "pages": [
+      15,
+      18
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-hindi-g1",
+     "pages": [
+      1,
+      152
+     ]
+    }
+   ],
+   "lessonCount": 90,
+   "file": "data/up-hindi-g1.json",
+   "bands": [
+    {
+     "color": "#faa74a",
+     "tint": "#ffefc2",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#f48b90",
+     "tint": "#fde6e1",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#d7bddb",
+     "tint": "#f8f2f7",
+     "on": "#0f1f33"
+    }
+   ]
+  },
+  {
+   "id": "up-math-g1",
+   "doc": "up-math-g1",
+   "subject": "math",
+   "subjectLabel": {
+    "hi": "गणित",
+    "en": "Mathematics"
+   },
+   "grade": 1,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-math-g1": 112
+   },
+   "sections": [
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      17,
+      17
+     ],
+     "title": {
+      "hi": "सप्ताह 9 से 11: साप्ताहिक उद्देश्य",
+      "en": "Weeks 9–11: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      30,
+      30
+     ],
+     "title": {
+      "hi": "सप्ताह 12 से 14: साप्ताहिक उद्देश्य",
+      "en": "Weeks 12–14: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      35,
+      35
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 13)",
+      "en": "Periodic revision (week 13)"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      40,
+      40
+     ],
+     "title": {
+      "hi": "सप्ताह 15 से 17: साप्ताहिक उद्देश्य",
+      "en": "Weeks 15–17: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      53,
+      53
+     ],
+     "title": {
+      "hi": "सप्ताह 18 से 20: साप्ताहिक उद्देश्य",
+      "en": "Weeks 18–20: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      62,
+      62
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 20)",
+      "en": "Periodic revision (week 20)"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      63,
+      63
+     ],
+     "title": {
+      "hi": "सप्ताह 21 से 23: साप्ताहिक उद्देश्य",
+      "en": "Weeks 21–23: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g1",
+     "pages": [
+      76,
+      76
+     ],
+     "title": {
+      "hi": "सप्ताह 24 से 25: साप्ताहिक उद्देश्य",
+      "en": "Weeks 24–25: weekly objectives"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-math-g1",
+     "pages": [
+      8,
+      14
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-math-g1",
+     "pages": [
+      1,
+      112
+     ]
+    }
+   ],
+   "lessonCount": 90,
+   "file": "data/up-math-g1.json",
+   "bands": [
+    {
+     "color": "#eeaa5a",
+     "tint": "#fbeee0",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#eeaa5a",
+     "tint": "#fbeee0",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#e68e8f",
+     "tint": "#f9e3e3",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#f1e8f2",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#c8e8f7",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#c8e8f7",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#e0bed9",
+     "tint": "#f8f2f7",
+     "on": "#0f1f33"
+    }
+   ],
+   "lessonBand": {
+    "color": "#357bad",
+    "on": "#ffffff"
+   }
+  },
+  {
+   "id": "up-hindi-g2",
+   "doc": "up-hindi-g2",
+   "subject": "hindi",
+   "subjectLabel": {
+    "hi": "भाषा (हिन्दी)",
+    "en": "Language (Hindi)"
+   },
+   "grade": 2,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-hindi-g2": 200
+   },
+   "sections": [
+    {
+     "doc": "up-hindi-g2",
+     "pages": [
+      91,
+      91
+     ],
+     "title": {
+      "hi": "सप्ताह 13 की योजना",
+      "en": "Week 13 plan"
+     }
+    },
+    {
+     "doc": "up-hindi-g2",
+     "pages": [
+      128,
+      128
+     ],
+     "title": {
+      "hi": "सप्ताह 20 की योजना",
+      "en": "Week 20 plan"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-hindi-g2",
+     "pages": [
+      15,
+      18
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-hindi-g2",
+     "pages": [
+      1,
+      200
+     ]
+    }
+   ],
+   "lessonCount": 138,
+   "file": "data/up-hindi-g2.json",
+   "bands": [
+    {
+     "color": "#faa74a",
+     "tint": "#ffefc2",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#f48b90",
+     "tint": "#fde6e1",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#d7bddb",
+     "tint": "#f8f2f7",
+     "on": "#0f1f33"
+    }
+   ]
+  },
+  {
+   "id": "up-math-g2",
+   "doc": "up-math-g2",
+   "subject": "math",
+   "subjectLabel": {
+    "hi": "गणित",
+    "en": "Mathematics"
+   },
+   "grade": 2,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-math-g2": 144
+   },
+   "sections": [
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      18,
+      18
+     ],
+     "title": {
+      "hi": "सप्ताह 1 से 6: साप्ताहिक उद्देश्य",
+      "en": "Weeks 1–6: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      43,
+      43
+     ],
+     "title": {
+      "hi": "सप्ताह 7 से 12: साप्ताहिक उद्देश्य",
+      "en": "Weeks 7–12: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      68,
+      68
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 13)",
+      "en": "Periodic revision (week 13)"
+     }
+    },
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      69,
+      69
+     ],
+     "title": {
+      "hi": "सप्ताह 14 से 19: साप्ताहिक उद्देश्य",
+      "en": "Weeks 14–19: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      94,
+      94
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 20)",
+      "en": "Periodic revision (week 20)"
+     }
+    },
+    {
+     "doc": "up-math-g2",
+     "pages": [
+      95,
+      95
+     ],
+     "title": {
+      "hi": "सप्ताह 21 से 25: साप्ताहिक उद्देश्य",
+      "en": "Weeks 21–25: weekly objectives"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-math-g2",
+     "pages": [
+      8,
+      15
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-math-g2",
+     "pages": [
+      1,
+      144
+     ]
+    }
+   ],
+   "lessonCount": 138,
+   "file": "data/up-math-g2.json",
+   "bands": [
+    {
+     "color": "#eeaa5a",
+     "tint": "#fbeee0",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#eeaa5a",
+     "tint": "#fbeee0",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#e68e8f",
+     "tint": "#f9e3e3",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#f1e8f2",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#c8e8f7",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c1a2c5",
+     "tint": "#c8e8f7",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#e0bed9",
+     "tint": "#f8f2f7",
+     "on": "#0f1f33"
+    }
+   ],
+   "lessonBand": {
+    "color": "#357bad",
+    "on": "#ffffff"
+   }
+  },
+  {
+   "id": "up-hindi-g3",
+   "doc": "up-hindi-g3",
+   "subject": "hindi",
+   "subjectLabel": {
+    "hi": "भाषा (हिन्दी)",
+    "en": "Language (Hindi)"
+   },
+   "grade": 3,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-hindi-g3": 200
+   },
+   "sections": [
+    {
+     "doc": "up-hindi-g3",
+     "pages": [
+      91,
+      91
+     ],
+     "title": {
+      "hi": "सप्ताह 13 की योजना",
+      "en": "Week 13 plan"
+     }
+    },
+    {
+     "doc": "up-hindi-g3",
+     "pages": [
+      128,
+      128
+     ],
+     "title": {
+      "hi": "सप्ताह 20 की योजना",
+      "en": "Week 20 plan"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-hindi-g3",
+     "pages": [
+      15,
+      18
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-hindi-g3",
+     "pages": [
+      1,
+      200
+     ]
+    }
+   ],
+   "lessonCount": 138,
+   "file": "data/up-hindi-g3.json",
+   "bands": [
+    {
+     "color": "#faa74a",
+     "tint": "#ffefc2",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#f48b90",
+     "tint": "#fde6e1",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c7a0cb",
+     "tint": "#f3eaf4",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#d7bddb",
+     "tint": "#f8f2f7",
+     "on": "#0f1f33"
+    }
+   ]
+  },
+  {
+   "id": "up-math-g3",
+   "doc": "up-math-g3",
+   "subject": "math",
+   "subjectLabel": {
+    "hi": "गणित",
+    "en": "Mathematics"
+   },
+   "grade": 3,
+   "gradeLabel": null,
+   "labels": {
+    "week": {
+     "hi": "सप्ताह",
+     "en": "Week"
+    },
+    "day": {
+     "hi": "दिवस",
+     "en": "Day"
+    }
+   },
+   "keys": [
+    "week",
+    "day"
+   ],
+   "groupBy": "week",
+   "pageCounts": {
+    "up-math-g3": 144
+   },
+   "sections": [
+    {
+     "doc": "up-math-g3",
+     "pages": [
+      18,
+      18
+     ],
+     "title": {
+      "hi": "सप्ताह 1-12: साप्ताहिक उद्देश्य",
+      "en": "Weeks 1–12: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g3",
+     "pages": [
+      67,
+      67
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 13)",
+      "en": "Periodic revision (week 13)"
+     }
+    },
+    {
+     "doc": "up-math-g3",
+     "pages": [
+      68,
+      68
+     ],
+     "title": {
+      "hi": "सप्ताह 14 से 19: साप्ताहिक उद्देश्य",
+      "en": "Weeks 14–19: weekly objectives"
+     }
+    },
+    {
+     "doc": "up-math-g3",
+     "pages": [
+      93,
+      93
+     ],
+     "title": {
+      "hi": "सावधिक पुनरावृत्ति (सप्ताह 20)",
+      "en": "Periodic revision (week 20)"
+     }
+    },
+    {
+     "doc": "up-math-g3",
+     "pages": [
+      94,
+      94
+     ],
+     "title": {
+      "hi": "सप्ताह 21 से 25: साप्ताहिक उद्देश्य",
+      "en": "Weeks 21–25: weekly objectives"
+     }
+    },
+    {
+     "title": {
+      "hi": "वार्षिक / अकादमिक योजना",
+      "en": "Annual / academic plan"
+     },
+     "doc": "up-math-g3",
+     "pages": [
+      8,
+      15
+     ]
+    },
+    {
+     "title": {
+      "hi": "पूरी संदर्शिका, पहले पृष्ठ से",
+      "en": "Whole guide from the first page"
+     },
+     "doc": "up-math-g3",
+     "pages": [
+      1,
+      144
+     ]
+    }
+   ],
+   "lessonCount": 138,
+   "file": "data/up-math-g3.json",
+   "bands": [
+    {
+     "color": "#ffcc00",
+     "tint": "#fff6cc",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#ffcc00",
+     "tint": "#fff6cc",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#ccbda2",
+     "tint": "#f4efe6",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#c86f58",
+     "tint": "#edcfc8",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#809e0d",
+     "tint": "#eef3d9",
+     "on": "#0f1f33"
+    },
+    {
+     "color": "#3379ab",
+     "tint": "#e6eff6",
+     "on": "#ffffff"
+    }
+   ],
+   "lessonBand": {
+    "color": "#357bad",
+    "on": "#ffffff"
+   }
+  }
+ ]
+}
